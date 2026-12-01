@@ -1,2 +1,38 @@
-# jugglejapan
-A experimental repository to learn Japanese thru an innovative approach.
+# JuggleJapan
+
+Japanese, one pattern at a time. 日本語を、もっと楽しく。
+
+An experimental, personal Japanese learning laboratory: a living knowledge base
+for discovering patterns through real contexts, rather than a fixed curriculum.
+The three worlds share the same records. The numbers shown are actual content
+counts, not progress towards a course.
+
+## Run in GitHub Codespaces
+
+Open the repository in a Codespace, then in the terminal at the repository root:
+
+```sh
+python3 scripts/build_index.py
+python3 scripts/validate_content.py
+python3 -m http.server 8000
+```
+
+In the **Ports** tab, open the forwarded port 8000 in a browser (or use the
+Codespaces notification to open it). Locally, visit `http://localhost:8000/`.
+Use an HTTP server rather than opening `index.html` directly: browsers generally
+block local-file fetches. Hash links work under a static hosting subpath and
+survive refresh. This project does not deploy itself.
+
+## Add a discovery
+
+Read [the content guide](docs/CONTENT_GUIDE.md), search the existing records,
+and extend a related note or add a new structured JSON record. Add only genuine
+examples and learning history; link existing IDs instead of duplicating records.
+Rebuild and validate the index with the commands above. No homepage or
+navigation edits should be necessary for a new note.
+
+Display preferences are saved in browser local storage where available. English
+explanations are available by hover, keyboard focus, or tap on annotated phrases.
+Speech requires a Japanese voice installed in the browser or operating system.
+MathJax is loaded optionally from a CDN for LaTeX; when offline or blocked the
+original formula text remains readable. No API key or account is required.

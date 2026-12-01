@@ -1,0 +1,13 @@
+[
+  {"id":"writing","title":"Writing","description":"Japanese scripts and pronunciation."},
+  {"id":"grammar","title":"Grammar","description":"Sentence structure, particles, and inflection."},
+  {"id":"vocabulary","title":"Vocabulary","description":"Words and expressions in context."},
+  {"id":"kana","title":"Kana","description":"Hiragana and katakana."},
+  {"id":"particles","title":"Particles","description":"Markers of grammatical relationships."},
+  {"id":"sentences","title":"Sentences","description":"Combining phrases into utterances."},
+  {"id":"verbs","title":"Verbs","description":"Verb forms and their uses."},
+  {"id":"operators","title":"Grammar operators","description":"Elements that modify meaning or grammatical relationships."},
+  {"id":"time","title":"Time","description":"Days, weeks, and time expressions."},
+  {"id":"adjectives","title":"Adjectives","description":"い-adjectives and な-adjectives."},
+  {"id":"register","title":"Register","description":"Plain and polite styles."}
+]

@@ -1,0 +1,6 @@
+[
+  {"id":"kana-matrix","title":"Kana matrix","description":"Explore kana by consonant and vowel."},
+  {"id":"sentence-builder","title":"Sentence builder","description":"Arrange phrases and particles into sentences."},
+  {"id":"verb-matrix","title":"Verb matrix","description":"Compare verb forms and their meanings."},
+  {"id":"grammar-operators","title":"Grammar operators","description":"Compare grammatical markers and inflectional operators."}
+]

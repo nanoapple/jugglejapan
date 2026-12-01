@@ -1,0 +1,460 @@
+[
+  {
+    "id": "daily-coffee-001",
+    "japanese": "私はコーヒーを飲みました。",
+    "english": "I drank coffee.",
+    "chinese": "我喝了咖啡。",
+    "register": "polite",
+    "worlds": [
+      "explorer",
+      "manga"
+    ],
+    "segments": [
+      {
+        "text": "私は",
+        "reading": "わたしわ",
+        "romaji": "watashi wa",
+        "english": "I (topic)",
+        "role": "topic",
+        "ruby": [
+          {
+            "base": "私",
+            "reading": "わたし"
+          },
+          {
+            "base": "は",
+            "reading": "わ"
+          }
+        ]
+      },
+      {
+        "text": "コーヒーを",
+        "reading": "こーひーお",
+        "romaji": "koohii o",
+        "english": "coffee (object)",
+        "role": "object",
+        "ruby": [
+          {
+            "base": "コーヒー",
+            "reading": "こーひー"
+          },
+          {
+            "base": "を",
+            "reading": "お"
+          }
+        ]
+      },
+      {
+        "text": "飲みました",
+        "reading": "のみました",
+        "romaji": "nomimashita",
+        "english": "drank",
+        "role": "predicate",
+        "ruby": [
+          {
+            "base": "飲",
+            "reading": "の"
+          },
+          {
+            "base": "みました",
+            "reading": "みました"
+          }
+        ]
+      },
+      {
+        "text": "。",
+        "reading": "",
+        "romaji": "",
+        "english": "",
+        "role": "punctuation",
+        "ruby": []
+      }
+    ],
+    "knowledge_ids": [
+      "sentence-basics"
+    ]
+  },
+  {
+    "id": "daily-film-001",
+    "japanese": "私は映画を見ました。",
+    "english": "I watched a film.",
+    "chinese": "我看了电影。",
+    "register": "polite",
+    "worlds": [
+      "explorer",
+      "manga"
+    ],
+    "segments": [
+      {
+        "text": "私は",
+        "reading": "わたしわ",
+        "romaji": "watashi wa",
+        "english": "I (topic)",
+        "role": "topic",
+        "ruby": [
+          {
+            "base": "私",
+            "reading": "わたし"
+          },
+          {
+            "base": "は",
+            "reading": "わ"
+          }
+        ]
+      },
+      {
+        "text": "映画を",
+        "reading": "えいがお",
+        "romaji": "eiga o",
+        "english": "film (object)",
+        "role": "object",
+        "ruby": [
+          {
+            "base": "映画",
+            "reading": "えいが"
+          },
+          {
+            "base": "を",
+            "reading": "お"
+          }
+        ]
+      },
+      {
+        "text": "見ました",
+        "reading": "みました",
+        "romaji": "mimashita",
+        "english": "watched",
+        "role": "predicate",
+        "ruby": [
+          {
+            "base": "見",
+            "reading": "み"
+          },
+          {
+            "base": "ました",
+            "reading": "ました"
+          }
+        ]
+      },
+      {
+        "text": "。",
+        "reading": "",
+        "romaji": "",
+        "english": "",
+        "role": "punctuation",
+        "ruby": []
+      }
+    ],
+    "knowledge_ids": [
+      "sentence-basics"
+    ]
+  },
+  {
+    "id": "daily-apple-001",
+    "japanese": "私はりんごを買いました。",
+    "english": "I bought an apple.",
+    "chinese": "我买了苹果。",
+    "register": "polite",
+    "worlds": [
+      "explorer",
+      "manga"
+    ],
+    "segments": [
+      {
+        "text": "私は",
+        "reading": "わたしわ",
+        "romaji": "watashi wa",
+        "english": "I (topic)",
+        "role": "topic",
+        "ruby": [
+          {
+            "base": "私",
+            "reading": "わたし"
+          },
+          {
+            "base": "は",
+            "reading": "わ"
+          }
+        ]
+      },
+      {
+        "text": "りんごを",
+        "reading": "りんごお",
+        "romaji": "ringo o",
+        "english": "apple (object)",
+        "role": "object",
+        "ruby": [
+          {
+            "base": "りんご",
+            "reading": "りんご"
+          },
+          {
+            "base": "を",
+            "reading": "お"
+          }
+        ]
+      },
+      {
+        "text": "買いました",
+        "reading": "かいました",
+        "romaji": "kaimashita",
+        "english": "bought",
+        "role": "predicate",
+        "ruby": [
+          {
+            "base": "買",
+            "reading": "か"
+          },
+          {
+            "base": "いました",
+            "reading": "いました"
+          }
+        ]
+      },
+      {
+        "text": "。",
+        "reading": "",
+        "romaji": "",
+        "english": "",
+        "role": "punctuation",
+        "ruby": []
+      }
+    ],
+    "knowledge_ids": [
+      "sentence-basics"
+    ]
+  },
+  {
+    "id": "daily-song-001",
+    "japanese": "私は曲を聞きました。",
+    "english": "I listened to a song.",
+    "chinese": "我听了歌曲。",
+    "register": "polite",
+    "worlds": [
+      "explorer",
+      "manga"
+    ],
+    "segments": [
+      {
+        "text": "私は",
+        "reading": "わたしわ",
+        "romaji": "watashi wa",
+        "english": "I (topic)",
+        "role": "topic",
+        "ruby": [
+          {
+            "base": "私",
+            "reading": "わたし"
+          },
+          {
+            "base": "は",
+            "reading": "わ"
+          }
+        ]
+      },
+      {
+        "text": "曲を",
+        "reading": "きょくお",
+        "romaji": "kyoku o",
+        "english": "song (object)",
+        "role": "object",
+        "ruby": [
+          {
+            "base": "曲",
+            "reading": "きょく"
+          },
+          {
+            "base": "を",
+            "reading": "お"
+          }
+        ]
+      },
+      {
+        "text": "聞きました",
+        "reading": "ききました",
+        "romaji": "kikimashita",
+        "english": "listened to",
+        "role": "predicate",
+        "ruby": [
+          {
+            "base": "聞",
+            "reading": "き"
+          },
+          {
+            "base": "きました",
+            "reading": "きました"
+          }
+        ]
+      },
+      {
+        "text": "。",
+        "reading": "",
+        "romaji": "",
+        "english": "",
+        "role": "punctuation",
+        "ruby": []
+      }
+    ],
+    "knowledge_ids": [
+      "sentence-basics"
+    ]
+  },
+  {
+    "id": "daily-living-room-001",
+    "japanese": "私はリビングを掃除しました。",
+    "english": "I cleaned the living room.",
+    "chinese": "我打扫了客厅。",
+    "register": "polite",
+    "worlds": [
+      "explorer",
+      "manga"
+    ],
+    "segments": [
+      {
+        "text": "私は",
+        "reading": "わたしわ",
+        "romaji": "watashi wa",
+        "english": "I (topic)",
+        "role": "topic",
+        "ruby": [
+          {
+            "base": "私",
+            "reading": "わたし"
+          },
+          {
+            "base": "は",
+            "reading": "わ"
+          }
+        ]
+      },
+      {
+        "text": "リビングを",
+        "reading": "りびんぐお",
+        "romaji": "ribingu o",
+        "english": "living room (object)",
+        "role": "object",
+        "ruby": [
+          {
+            "base": "リビング",
+            "reading": "りびんぐ"
+          },
+          {
+            "base": "を",
+            "reading": "お"
+          }
+        ]
+      },
+      {
+        "text": "掃除しました",
+        "reading": "そうじしました",
+        "romaji": "soujishimashita",
+        "english": "cleaned",
+        "role": "predicate",
+        "ruby": [
+          {
+            "base": "掃除",
+            "reading": "そうじ"
+          },
+          {
+            "base": "しました",
+            "reading": "しました"
+          }
+        ]
+      },
+      {
+        "text": "。",
+        "reading": "",
+        "romaji": "",
+        "english": "",
+        "role": "punctuation",
+        "ruby": []
+      }
+    ],
+    "knowledge_ids": [
+      "sentence-basics"
+    ]
+  },
+  {
+    "id": "daily-dinner-001",
+    "japanese": "私は晩ご飯を作りました。",
+    "english": "I made dinner.",
+    "chinese": "我做了晚饭。",
+    "register": "polite",
+    "worlds": [
+      "explorer",
+      "manga"
+    ],
+    "segments": [
+      {
+        "text": "私は",
+        "reading": "わたしわ",
+        "romaji": "watashi wa",
+        "english": "I (topic)",
+        "role": "topic",
+        "ruby": [
+          {
+            "base": "私",
+            "reading": "わたし"
+          },
+          {
+            "base": "は",
+            "reading": "わ"
+          }
+        ]
+      },
+      {
+        "text": "晩ご飯を",
+        "reading": "ばんごはんお",
+        "romaji": "bangohan o",
+        "english": "dinner (object)",
+        "role": "object",
+        "ruby": [
+          {
+            "base": "晩",
+            "reading": "ばん"
+          },
+          {
+            "base": "ご",
+            "reading": "ご"
+          },
+          {
+            "base": "飯",
+            "reading": "はん"
+          },
+          {
+            "base": "を",
+            "reading": "お"
+          }
+        ]
+      },
+      {
+        "text": "作りました",
+        "reading": "つくりました",
+        "romaji": "tsukurimashita",
+        "english": "made",
+        "role": "predicate",
+        "ruby": [
+          {
+            "base": "作",
+            "reading": "つく"
+          },
+          {
+            "base": "りました",
+            "reading": "りました"
+          }
+        ]
+      },
+      {
+        "text": "。",
+        "reading": "",
+        "romaji": "",
+        "english": "",
+        "role": "punctuation",
+        "ruby": []
+      }
+    ],
+    "knowledge_ids": [
+      "sentence-basics"
+    ]
+  }
+]

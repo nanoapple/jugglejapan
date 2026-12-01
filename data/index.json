@@ -1,0 +1,1744 @@
+{
+  "knowledge": [
+    {
+      "id": "days-and-weeks",
+      "title": {
+        "en": "Japanese Days of the Week",
+        "zh": "日语星期与周的表达"
+      },
+      "created_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "categories": [
+        "vocabulary",
+        "grammar"
+      ],
+      "tags": [
+        "time",
+        "particles"
+      ],
+      "worlds": [
+        "explorer"
+      ],
+      "summary": "Combine a week offset and weekday to locate a day.",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Japanese",
+            "Kana",
+            "English"
+          ],
+          "rows": [
+            [
+              "月曜日",
+              "げつようび",
+              "Monday"
+            ],
+            [
+              "火曜日",
+              "かようび",
+              "Tuesday"
+            ],
+            [
+              "水曜日",
+              "すいようび",
+              "Wednesday"
+            ],
+            [
+              "木曜日",
+              "もくようび",
+              "Thursday"
+            ],
+            [
+              "金曜日",
+              "きんようび",
+              "Friday"
+            ],
+            [
+              "土曜日",
+              "どようび",
+              "Saturday"
+            ],
+            [
+              "日曜日",
+              "にちようび",
+              "Sunday"
+            ],
+            [
+              "何曜日",
+              "なんようび",
+              "What day of the week?"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Japanese",
+            "Reading",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "先々週",
+              "せんせんしゅう",
+              "the week before last"
+            ],
+            [
+              "先週",
+              "せんしゅう",
+              "last week"
+            ],
+            [
+              "今週",
+              "こんしゅう",
+              "this week"
+            ],
+            [
+              "来週",
+              "らいしゅう",
+              "next week"
+            ],
+            [
+              "再来週",
+              "さらいしゅう",
+              "the week after next"
+            ],
+            [
+              "毎週",
+              "まいしゅう",
+              "every week"
+            ],
+            [
+              "週末",
+              "しゅうまつ",
+              "weekend"
+            ],
+            [
+              "平日",
+              "へいじつ",
+              "weekday"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "text": "W = f(week offset, day)"
+        },
+        {
+          "type": "paragraph",
+          "text": "For example 来週の月曜日 is next Monday. Specific weekdays can take に, as in 月曜日に; relative expressions such as 来週 usually do not. The seven weekday names reflect the traditional seven luminaries, associated with the sun, moon and five visible planets in ancient astronomy."
+        },
+        {
+          "type": "paragraph",
+          "text": "月曜日到日曜日依次是星期一到星期日；何曜日用于询问星期几。来週の月曜日是下周一，星期几与相对周可以组合表达日期。"
+        },
+        {
+          "type": "paragraph",
+          "text": "先々週、先週、今週、来週、再来週依次表示上上周至下下周；毎週是每周，週末是周末，平日是工作日。七曜名称与古代天文学中的日月及五颗可见行星有关。"
+        }
+      ],
+      "related_ids": [
+        "sentence-basics"
+      ],
+      "vocabulary_ids": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday",
+        "what-day",
+        "two-weeks-ago",
+        "last-week",
+        "this-week",
+        "next-week",
+        "in-two-weeks",
+        "every-week",
+        "weekend",
+        "weekday"
+      ],
+      "example_ids": [],
+      "lab_ids": [
+        "sentence-builder"
+      ],
+      "references": []
+    },
+    {
+      "id": "godan-verb-transformation",
+      "title": {
+        "en": "Godan Verb Transformation Matrix",
+        "zh": "五段动词变形矩阵"
+      },
+      "created_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "categories": [
+        "grammar"
+      ],
+      "tags": [
+        "verbs"
+      ],
+      "worlds": [
+        "explorer",
+        "manga"
+      ],
+      "summary": "The final sound of a godan dictionary form shifts across the a, i, u, e and o rows before different endings.",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Verb",
+            "A row",
+            "I row",
+            "U row",
+            "E row",
+            "O row"
+          ],
+          "rows": [
+            [
+              "使う",
+              "使わ",
+              "使い",
+              "使う",
+              "使え",
+              "使お"
+            ],
+            [
+              "書く",
+              "書か",
+              "書き",
+              "書く",
+              "書け",
+              "書こ"
+            ],
+            [
+              "読む",
+              "読ま",
+              "読み",
+              "読む",
+              "読め",
+              "読も"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For 使う, the a-row form is 使わ, not 使あ. Common combinations include 使わない, 使います, 使える and 使おう. A-row forms can also combine with れる and せる: 使われる and 使わせる."
+        },
+        {
+          "type": "paragraph",
+          "text": "An ichidan verb such as 食べる removes る before many endings: 食べない, 食べます. Not every verb ending in る is ichidan; 帰る is godan. する and 来る are irregular."
+        },
+        {
+          "type": "paragraph",
+          "text": "Te and past forms have sound changes: 書く → 書いて / 書いた, 読む → 読んで / 読んだ, and 使う → 使って / 使った. 行く is exceptional: 行って / 行った."
+        },
+        {
+          "type": "paragraph",
+          "text": "五段动词的词尾会随所接形式在あ、い、う、え、お段之间变化。例如使う的未然形是使わ，不是使あ；使わない表示“不使用”，使います是礼貌体。"
+        },
+        {
+          "type": "paragraph",
+          "text": "一段动词如食べる通常去掉る再接词尾；する和来る是不规则动词。て形和た形还涉及音变：書いて、読んで、使って；行く则是例外，变成行って。"
+        }
+      ],
+      "related_ids": [
+        "tense-polarity-formality",
+        "stem-compatibility"
+      ],
+      "vocabulary_ids": [
+        "use",
+        "eat"
+      ],
+      "example_ids": [],
+      "lab_ids": [
+        "verb-matrix"
+      ],
+      "references": []
+    },
+    {
+      "id": "kana-writing-matrix",
+      "title": {
+        "en": "Kana Matrix",
+        "zh": "假名矩阵"
+      },
+      "created_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "categories": [
+        "writing"
+      ],
+      "tags": [
+        "kana"
+      ],
+      "worlds": [
+        "explorer",
+        "manga"
+      ],
+      "summary": "Hiragana and katakana represent the same basic Japanese sounds.",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Vowel",
+            "Hiragana",
+            "Katakana"
+          ],
+          "rows": [
+            [
+              "a",
+              "あ",
+              "ア"
+            ],
+            [
+              "i",
+              "い",
+              "イ"
+            ],
+            [
+              "u",
+              "う",
+              "ウ"
+            ],
+            [
+              "e",
+              "え",
+              "エ"
+            ],
+            [
+              "o",
+              "お",
+              "オ"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The gojūon organizes basic kana by consonant and vowel. Hiragana commonly writes grammatical endings and native words; katakana commonly writes loanwords. Small ゃ, ゅ and ょ combine with a preceding kana, and small っ marks a following consonant closure."
+        },
+        {
+          "type": "paragraph",
+          "text": "Spoken long vowels take extra time. The particles は and を are pronounced wa and o respectively, even though their written kana normally represent ha and wo."
+        },
+        {
+          "type": "paragraph",
+          "text": "平假名和片假名表示相同的基本音节；五十音图按辅音与元音排列。平假名常用于语法词尾和日本本土词汇，片假名常用于外来语。"
+        },
+        {
+          "type": "paragraph",
+          "text": "小ゃ、ゅ、ょ与前面的假名组合，小っ表示后续辅音的停顿；长音需要额外时长。助词は和を分别读作 wa 和 o。"
+        }
+      ],
+      "related_ids": [
+        "sentence-basics"
+      ],
+      "vocabulary_ids": [
+        "coffee"
+      ],
+      "example_ids": [],
+      "lab_ids": [
+        "kana-matrix"
+      ],
+      "references": []
+    },
+    {
+      "id": "negation-intention",
+      "title": {
+        "en": "Negation & Intention Scope",
+        "zh": "否定与意图的作用范围"
+      },
+      "created_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "categories": [
+        "grammar"
+      ],
+      "tags": [
+        "operators",
+        "verbs"
+      ],
+      "worlds": [
+        "inner-voice"
+      ],
+      "summary": "Negating an intention is structurally different from intending a negated action.",
+      "blocks": [
+        {
+          "type": "formula",
+          "text": "I(N(V)) = 食べないつもりだ; N(I(V)) = 食べるつもりはない"
+        },
+        {
+          "type": "paragraph",
+          "text": "I and N are simplified conceptual operators for intention and negation, not a complete formal grammar. I(N(V)) means “intend not to eat”; N(I(V)) means “do not intend to eat.” They can be used in similar situations, but do not have identical scope."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Expression",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "食べなければならない",
+              "must eat"
+            ],
+            [
+              "食べなくてもいい",
+              "need not eat / may go without eating"
+            ],
+            [
+              "食べてはいけない",
+              "must not eat"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Not having to eat is permission to omit eating; it is not the same as a prohibition. The obligation, permission and prohibition constructions should not be interchanged."
+        },
+        {
+          "type": "paragraph",
+          "text": "食べないつもりだ可简化为 I(N(V))，即“打算不吃”；食べるつもりはない可简化为 N(I(V))，即“没有吃的打算”。两个表达实际含义可能接近，但否定作用的范围不同。"
+        },
+        {
+          "type": "paragraph",
+          "text": "食べなければならない是“必须吃”；食べなくてもいい是“不吃也可以”；食べてはいけない是“禁止吃”。不必做与不许做不能混为一谈。"
+        }
+      ],
+      "related_ids": [
+        "wont-eat-this",
+        "stem-compatibility"
+      ],
+      "vocabulary_ids": [
+        "eat"
+      ],
+      "example_ids": [],
+      "lab_ids": [
+        "grammar-operators"
+      ],
+      "references": []
+    },
+    {
+      "id": "sentence-basics",
+      "title": {
+        "en": "Basic Japanese Sentence Structure",
+        "zh": "日语基本句子结构"
+      },
+      "created_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "categories": [
+        "grammar"
+      ],
+      "tags": [
+        "sentences",
+        "particles"
+      ],
+      "worlds": [
+        "explorer",
+        "manga"
+      ],
+      "summary": "A topic, object and predicate can form a simple Japanese sentence.",
+      "blocks": [
+        {
+          "type": "formula",
+          "text": "topic + は + object + を + predicate"
+        },
+        {
+          "type": "paragraph",
+          "text": "私はコーヒーを飲みました means “I drank coffee.” 私 is the topic, コーヒー the object and 飲みました the polite past predicate. は marks the topic and is pronounced wa; を marks the object and is pronounced o."
+        },
+        {
+          "type": "paragraph",
+          "text": "The predicate normally comes last. The topic or subject may be omitted when understood; other phrases can change order, with their particles marking their functions."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the sentence builder, distinguish topic, object and predicate by grammatical role; particles are markers, not part of the verb."
+        },
+        {
+          "type": "paragraph",
+          "text": "日语的基本语序是「话题＋は＋宾语＋を＋谓语」。は标记话题，读作 wa；を标记动作的宾语，读作 o。谓语通常位于句末。"
+        },
+        {
+          "type": "paragraph",
+          "text": "例如「私はコーヒーを飲みました」中，私は是话题，コーヒーを是宾语，飲みました是礼貌体过去式。语境明确时，主语或话题可以省略。"
+        }
+      ],
+      "related_ids": [
+        "godan-verb-transformation",
+        "tense-polarity-formality"
+      ],
+      "vocabulary_ids": [
+        "coffee",
+        "film",
+        "apple",
+        "song",
+        "living-room",
+        "dinner"
+      ],
+      "example_ids": [
+        "daily-coffee-001",
+        "daily-film-001",
+        "daily-apple-001",
+        "daily-song-001",
+        "daily-living-room-001",
+        "daily-dinner-001"
+      ],
+      "lab_ids": [
+        "sentence-builder"
+      ],
+      "references": []
+    },
+    {
+      "id": "stem-compatibility",
+      "title": {
+        "en": "Why 使わません Is Incorrect",
+        "zh": "为什么使わません不正确"
+      },
+      "created_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "categories": [
+        "grammar"
+      ],
+      "tags": [
+        "verbs",
+        "operators"
+      ],
+      "worlds": [
+        "explorer",
+        "inner-voice"
+      ],
+      "summary": "The negative and polite endings select different godan stem forms.",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Stem",
+            "ない",
+            "ません"
+          ],
+          "rows": [
+            [
+              "使わ",
+              "使わない — valid",
+              "使わません — invalid"
+            ],
+            [
+              "使い",
+              "使いない — invalid",
+              "使いません — valid"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "使う is godan. Its a-row stem is 使わ, not 使あ; final う changes to わ in this row. 使わ + ない gives 使わない, while 使い + ます gives 使います and 使い + ません gives 使いません."
+        },
+        {
+          "type": "paragraph",
+          "text": "This matrix compares only the specified stems and suffixes; it is not a complete model of Japanese grammar. The a-row stem also combines with other suitable auxiliaries, including れる and せる: 使われる and 使わせる."
+        },
+        {
+          "type": "paragraph",
+          "text": "使う是否定时使用あ段词干使わ，接ない成为使わない；礼貌词尾ません则要接い段词干使い，成为使いません。使わません和使いない都不符合这两种搭配。"
+        },
+        {
+          "type": "paragraph",
+          "text": "这个兼容矩阵只比较所列词干与后缀，不代表所有语法。使わ也可与其他合适的助动词结合，例如使われる和使わせる。"
+        }
+      ],
+      "related_ids": [
+        "godan-verb-transformation",
+        "tense-polarity-formality"
+      ],
+      "vocabulary_ids": [
+        "use"
+      ],
+      "example_ids": [],
+      "lab_ids": [
+        "verb-matrix",
+        "grammar-operators"
+      ],
+      "references": []
+    },
+    {
+      "id": "tense-polarity-formality",
+      "title": {
+        "en": "Tense, Polarity & Formality",
+        "zh": "时态、肯定否定与礼貌程度"
+      },
+      "created_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "categories": [
+        "grammar"
+      ],
+      "tags": [
+        "verbs",
+        "register"
+      ],
+      "worlds": [
+        "explorer",
+        "inner-voice"
+      ],
+      "summary": "Three independent dimensions yield eight common finite forms for each verb.",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Tense",
+            "Polarity",
+            "Style",
+            "食べる",
+            "使う"
+          ],
+          "rows": [
+            [
+              "Non-past",
+              "Positive",
+              "Plain",
+              "食べる",
+              "使う"
+            ],
+            [
+              "Non-past",
+              "Positive",
+              "Polite",
+              "食べます",
+              "使います"
+            ],
+            [
+              "Non-past",
+              "Negative",
+              "Plain",
+              "食べない",
+              "使わない"
+            ],
+            [
+              "Non-past",
+              "Negative",
+              "Polite",
+              "食べません",
+              "使いません"
+            ],
+            [
+              "Past",
+              "Positive",
+              "Plain",
+              "食べた",
+              "使った"
+            ],
+            [
+              "Past",
+              "Positive",
+              "Polite",
+              "食べました",
+              "使いました"
+            ],
+            [
+              "Past",
+              "Negative",
+              "Plain",
+              "食べなかった",
+              "使わなかった"
+            ],
+            [
+              "Past",
+              "Negative",
+              "Polite",
+              "食べませんでした",
+              "使いませんでした"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The table is a two-dimensional view of a three-dimensional state space: tense × polarity × formality. Each row selects one value of each dimension. Non-past can refer to present or future according to context."
+        },
+        {
+          "type": "paragraph",
+          "text": "时态（过去／非过去）、肯定否定、礼貌程度（普通体／礼貌体）三个维度组合成八种常见形式。二维表格是三维状态空间的一种展开方式。"
+        },
+        {
+          "type": "paragraph",
+          "text": "食べる是普通体非过去肯定，食べません是礼貌体非过去否定；使った是普通体过去肯定，使いませんでした是礼貌体过去否定。非过去式可以根据语境表示现在或将来。"
+        }
+      ],
+      "related_ids": [
+        "godan-verb-transformation",
+        "stem-compatibility",
+        "wont-eat-this"
+      ],
+      "vocabulary_ids": [
+        "eat",
+        "use"
+      ],
+      "example_ids": [],
+      "lab_ids": [
+        "verb-matrix"
+      ],
+      "references": []
+    },
+    {
+      "id": "wont-eat-this",
+      "title": {
+        "en": "I Won’t Eat This",
+        "zh": "我不会吃这个"
+      },
+      "created_at": "2026-12-01",
+      "updated_at": "2026-12-01",
+      "categories": [
+        "grammar"
+      ],
+      "tags": [
+        "verbs",
+        "operators"
+      ],
+      "worlds": [
+        "inner-voice",
+        "manga"
+      ],
+      "summary": "Distinguish a negative statement, intention, emphasis, inference and inability.",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Japanese",
+            "Meaning or nuance"
+          ],
+          "rows": [
+            [
+              "これは食べない。",
+              "I will not eat this (plain)."
+            ],
+            [
+              "これは食べないよ。",
+              "I will not eat this, you know / I am telling you."
+            ],
+            [
+              "これは食べませんよ。",
+              "I will not eat this (polite, with よ)."
+            ],
+            [
+              "これは食べるつもりはない。",
+              "I do not intend to eat this."
+            ],
+            [
+              "これは食べないつもりだ。",
+              "I intend not to eat this."
+            ],
+            [
+              "これは絶対に食べない。",
+              "I absolutely will not eat this."
+            ],
+            [
+              "これは食べないと思う。",
+              "I think I will not eat this."
+            ],
+            [
+              "これは食べられない。",
+              "I cannot eat this (or, in context, it cannot be eaten)."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Non-past negative can refer to the future. よ presents information or emphasis to the listener; it is not a fixed equivalent of Chinese sentence-final 的. 食べる means eat, while 食べに行く explicitly means go somewhere to eat; colloquial Chinese 去吃 does not always require the latter."
+        },
+        {
+          "type": "paragraph",
+          "text": "食べるつもりはない negates intention, while 食べないつもりだ expresses an intention not to eat. Their practical implications can overlap, but their scope differs."
+        },
+        {
+          "type": "paragraph",
+          "text": "「これは食べない」表示不吃这个，可依语境指将来；「絶対に食べない」加强决心，「食べないと思う」表示推测，而「食べられない」通常表示不能吃。"
+        },
+        {
+          "type": "paragraph",
+          "text": "「食べないつもりだ」表示打算不吃；「食べるつもりはない」是否定吃的打算。よ用于向听者提示或强调，并非中文句末“的”的固定对应词。食べに行く明确表示去某处吃，不能把中文“去吃”一律这样翻译。"
+        }
+      ],
+      "related_ids": [
+        "negation-intention",
+        "tense-polarity-formality"
+      ],
+      "vocabulary_ids": [
+        "eat"
+      ],
+      "example_ids": [],
+      "lab_ids": [
+        "grammar-operators"
+      ],
+      "references": []
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "apple",
+      "japanese": "りんご",
+      "reading": "りんご",
+      "romaji": "ringo",
+      "english": "apple",
+      "chinese": "苹果",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "book",
+      "japanese": "本",
+      "reading": "ほん",
+      "romaji": "hon",
+      "english": "book",
+      "chinese": "书",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "coffee",
+      "japanese": "コーヒー",
+      "reading": "こーひー",
+      "romaji": "koohii",
+      "english": "coffee",
+      "chinese": "咖啡",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "dinner",
+      "japanese": "晩ご飯",
+      "reading": "ばんごはん",
+      "romaji": "bangohan",
+      "english": "dinner",
+      "chinese": "晚饭",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "eat",
+      "japanese": "食べる",
+      "reading": "たべる",
+      "romaji": "taberu",
+      "english": "to eat",
+      "chinese": "吃",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "every-week",
+      "japanese": "毎週",
+      "reading": "まいしゅう",
+      "romaji": "maishuu",
+      "english": "every week",
+      "chinese": "每周",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "film",
+      "japanese": "映画",
+      "reading": "えいが",
+      "romaji": "eiga",
+      "english": "film",
+      "chinese": "电影",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "friday",
+      "japanese": "金曜日",
+      "reading": "きんようび",
+      "romaji": "kinyoubi",
+      "english": "Friday",
+      "chinese": "星期五",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "in-two-weeks",
+      "japanese": "再来週",
+      "reading": "さらいしゅう",
+      "romaji": "saraishuu",
+      "english": "the week after next",
+      "chinese": "下下周",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "last-week",
+      "japanese": "先週",
+      "reading": "せんしゅう",
+      "romaji": "senshuu",
+      "english": "last week",
+      "chinese": "上周",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "library",
+      "japanese": "図書館",
+      "reading": "としょかん",
+      "romaji": "toshokan",
+      "english": "library",
+      "chinese": "图书馆",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "living-room",
+      "japanese": "リビング",
+      "reading": "りびんぐ",
+      "romaji": "ribingu",
+      "english": "living room",
+      "chinese": "客厅",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "monday",
+      "japanese": "月曜日",
+      "reading": "げつようび",
+      "romaji": "getsuyoubi",
+      "english": "Monday",
+      "chinese": "星期一",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "next-week",
+      "japanese": "来週",
+      "reading": "らいしゅう",
+      "romaji": "raishuu",
+      "english": "next week",
+      "chinese": "下周",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "quiet",
+      "japanese": "静か",
+      "reading": "しずか",
+      "romaji": "shizuka",
+      "english": "quiet",
+      "chinese": "安静",
+      "worlds": [
+        "inner-voice",
+        "explorer"
+      ]
+    },
+    {
+      "id": "read",
+      "japanese": "読む",
+      "reading": "よむ",
+      "romaji": "yomu",
+      "english": "to read",
+      "chinese": "读",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "saturday",
+      "japanese": "土曜日",
+      "reading": "どようび",
+      "romaji": "doyoubi",
+      "english": "Saturday",
+      "chinese": "星期六",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "school",
+      "japanese": "学校",
+      "reading": "がっこう",
+      "romaji": "gakkou",
+      "english": "school",
+      "chinese": "学校",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "song",
+      "japanese": "曲",
+      "reading": "きょく",
+      "romaji": "kyoku",
+      "english": "song or piece of music",
+      "chinese": "歌曲或乐曲",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "student",
+      "japanese": "学生",
+      "reading": "がくせい",
+      "romaji": "gakusei",
+      "english": "student",
+      "chinese": "学生",
+      "worlds": [
+        "explorer",
+        "manga"
+      ]
+    },
+    {
+      "id": "study",
+      "japanese": "勉強する",
+      "reading": "べんきょうする",
+      "romaji": "benkyou suru",
+      "english": "to study",
+      "chinese": "学习",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "sunday",
+      "japanese": "日曜日",
+      "reading": "にちようび",
+      "romaji": "nichiyoubi",
+      "english": "Sunday",
+      "chinese": "星期日",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "this-week",
+      "japanese": "今週",
+      "reading": "こんしゅう",
+      "romaji": "konshuu",
+      "english": "this week",
+      "chinese": "本周",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "thursday",
+      "japanese": "木曜日",
+      "reading": "もくようび",
+      "romaji": "mokuyoubi",
+      "english": "Thursday",
+      "chinese": "星期四",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "today",
+      "japanese": "今日",
+      "reading": "きょう",
+      "romaji": "kyou",
+      "english": "today",
+      "chinese": "今天",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "japanese": "明日",
+      "reading": "あした",
+      "romaji": "ashita",
+      "english": "tomorrow",
+      "chinese": "明天",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "tuesday",
+      "japanese": "火曜日",
+      "reading": "かようび",
+      "romaji": "kayoubi",
+      "english": "Tuesday",
+      "chinese": "星期二",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "two-weeks-ago",
+      "japanese": "先々週",
+      "reading": "せんせんしゅう",
+      "romaji": "sensenshuu",
+      "english": "the week before last",
+      "chinese": "上上周",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "use",
+      "japanese": "使う",
+      "reading": "つかう",
+      "romaji": "tsukau",
+      "english": "to use",
+      "chinese": "使用",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "wednesday",
+      "japanese": "水曜日",
+      "reading": "すいようび",
+      "romaji": "suiyoubi",
+      "english": "Wednesday",
+      "chinese": "星期三",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "weekday",
+      "japanese": "平日",
+      "reading": "へいじつ",
+      "romaji": "heijitsu",
+      "english": "weekday",
+      "chinese": "工作日",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "weekend",
+      "japanese": "週末",
+      "reading": "しゅうまつ",
+      "romaji": "shuumatsu",
+      "english": "weekend",
+      "chinese": "周末",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "what-day",
+      "japanese": "何曜日",
+      "reading": "なんようび",
+      "romaji": "nanyoubi",
+      "english": "what day of the week",
+      "chinese": "星期几",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "write",
+      "japanese": "書く",
+      "reading": "かく",
+      "romaji": "kaku",
+      "english": "to write",
+      "chinese": "写",
+      "worlds": [
+        "explorer"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "id": "daily-apple-001",
+      "japanese": "私はりんごを買いました。",
+      "english": "I bought an apple.",
+      "chinese": "我买了苹果。",
+      "register": "polite",
+      "worlds": [
+        "explorer",
+        "manga"
+      ],
+      "segments": [
+        {
+          "text": "私は",
+          "reading": "わたしわ",
+          "romaji": "watashi wa",
+          "english": "I (topic)",
+          "role": "topic",
+          "ruby": [
+            {
+              "base": "私",
+              "reading": "わたし"
+            },
+            {
+              "base": "は",
+              "reading": "わ"
+            }
+          ]
+        },
+        {
+          "text": "りんごを",
+          "reading": "りんごお",
+          "romaji": "ringo o",
+          "english": "apple (object)",
+          "role": "object",
+          "ruby": [
+            {
+              "base": "りんご",
+              "reading": "りんご"
+            },
+            {
+              "base": "を",
+              "reading": "お"
+            }
+          ]
+        },
+        {
+          "text": "買いました",
+          "reading": "かいました",
+          "romaji": "kaimashita",
+          "english": "bought",
+          "role": "predicate",
+          "ruby": [
+            {
+              "base": "買",
+              "reading": "か"
+            },
+            {
+              "base": "いました",
+              "reading": "いました"
+            }
+          ]
+        },
+        {
+          "text": "。",
+          "reading": "",
+          "romaji": "",
+          "english": "",
+          "role": "punctuation",
+          "ruby": []
+        }
+      ],
+      "knowledge_ids": [
+        "sentence-basics"
+      ]
+    },
+    {
+      "id": "daily-coffee-001",
+      "japanese": "私はコーヒーを飲みました。",
+      "english": "I drank coffee.",
+      "chinese": "我喝了咖啡。",
+      "register": "polite",
+      "worlds": [
+        "explorer",
+        "manga"
+      ],
+      "segments": [
+        {
+          "text": "私は",
+          "reading": "わたしわ",
+          "romaji": "watashi wa",
+          "english": "I (topic)",
+          "role": "topic",
+          "ruby": [
+            {
+              "base": "私",
+              "reading": "わたし"
+            },
+            {
+              "base": "は",
+              "reading": "わ"
+            }
+          ]
+        },
+        {
+          "text": "コーヒーを",
+          "reading": "こーひーお",
+          "romaji": "koohii o",
+          "english": "coffee (object)",
+          "role": "object",
+          "ruby": [
+            {
+              "base": "コーヒー",
+              "reading": "こーひー"
+            },
+            {
+              "base": "を",
+              "reading": "お"
+            }
+          ]
+        },
+        {
+          "text": "飲みました",
+          "reading": "のみました",
+          "romaji": "nomimashita",
+          "english": "drank",
+          "role": "predicate",
+          "ruby": [
+            {
+              "base": "飲",
+              "reading": "の"
+            },
+            {
+              "base": "みました",
+              "reading": "みました"
+            }
+          ]
+        },
+        {
+          "text": "。",
+          "reading": "",
+          "romaji": "",
+          "english": "",
+          "role": "punctuation",
+          "ruby": []
+        }
+      ],
+      "knowledge_ids": [
+        "sentence-basics"
+      ]
+    },
+    {
+      "id": "daily-dinner-001",
+      "japanese": "私は晩ご飯を作りました。",
+      "english": "I made dinner.",
+      "chinese": "我做了晚饭。",
+      "register": "polite",
+      "worlds": [
+        "explorer",
+        "manga"
+      ],
+      "segments": [
+        {
+          "text": "私は",
+          "reading": "わたしわ",
+          "romaji": "watashi wa",
+          "english": "I (topic)",
+          "role": "topic",
+          "ruby": [
+            {
+              "base": "私",
+              "reading": "わたし"
+            },
+            {
+              "base": "は",
+              "reading": "わ"
+            }
+          ]
+        },
+        {
+          "text": "晩ご飯を",
+          "reading": "ばんごはんお",
+          "romaji": "bangohan o",
+          "english": "dinner (object)",
+          "role": "object",
+          "ruby": [
+            {
+              "base": "晩",
+              "reading": "ばん"
+            },
+            {
+              "base": "ご",
+              "reading": "ご"
+            },
+            {
+              "base": "飯",
+              "reading": "はん"
+            },
+            {
+              "base": "を",
+              "reading": "お"
+            }
+          ]
+        },
+        {
+          "text": "作りました",
+          "reading": "つくりました",
+          "romaji": "tsukurimashita",
+          "english": "made",
+          "role": "predicate",
+          "ruby": [
+            {
+              "base": "作",
+              "reading": "つく"
+            },
+            {
+              "base": "りました",
+              "reading": "りました"
+            }
+          ]
+        },
+        {
+          "text": "。",
+          "reading": "",
+          "romaji": "",
+          "english": "",
+          "role": "punctuation",
+          "ruby": []
+        }
+      ],
+      "knowledge_ids": [
+        "sentence-basics"
+      ]
+    },
+    {
+      "id": "daily-film-001",
+      "japanese": "私は映画を見ました。",
+      "english": "I watched a film.",
+      "chinese": "我看了电影。",
+      "register": "polite",
+      "worlds": [
+        "explorer",
+        "manga"
+      ],
+      "segments": [
+        {
+          "text": "私は",
+          "reading": "わたしわ",
+          "romaji": "watashi wa",
+          "english": "I (topic)",
+          "role": "topic",
+          "ruby": [
+            {
+              "base": "私",
+              "reading": "わたし"
+            },
+            {
+              "base": "は",
+              "reading": "わ"
+            }
+          ]
+        },
+        {
+          "text": "映画を",
+          "reading": "えいがお",
+          "romaji": "eiga o",
+          "english": "film (object)",
+          "role": "object",
+          "ruby": [
+            {
+              "base": "映画",
+              "reading": "えいが"
+            },
+            {
+              "base": "を",
+              "reading": "お"
+            }
+          ]
+        },
+        {
+          "text": "見ました",
+          "reading": "みました",
+          "romaji": "mimashita",
+          "english": "watched",
+          "role": "predicate",
+          "ruby": [
+            {
+              "base": "見",
+              "reading": "み"
+            },
+            {
+              "base": "ました",
+              "reading": "ました"
+            }
+          ]
+        },
+        {
+          "text": "。",
+          "reading": "",
+          "romaji": "",
+          "english": "",
+          "role": "punctuation",
+          "ruby": []
+        }
+      ],
+      "knowledge_ids": [
+        "sentence-basics"
+      ]
+    },
+    {
+      "id": "daily-living-room-001",
+      "japanese": "私はリビングを掃除しました。",
+      "english": "I cleaned the living room.",
+      "chinese": "我打扫了客厅。",
+      "register": "polite",
+      "worlds": [
+        "explorer",
+        "manga"
+      ],
+      "segments": [
+        {
+          "text": "私は",
+          "reading": "わたしわ",
+          "romaji": "watashi wa",
+          "english": "I (topic)",
+          "role": "topic",
+          "ruby": [
+            {
+              "base": "私",
+              "reading": "わたし"
+            },
+            {
+              "base": "は",
+              "reading": "わ"
+            }
+          ]
+        },
+        {
+          "text": "リビングを",
+          "reading": "りびんぐお",
+          "romaji": "ribingu o",
+          "english": "living room (object)",
+          "role": "object",
+          "ruby": [
+            {
+              "base": "リビング",
+              "reading": "りびんぐ"
+            },
+            {
+              "base": "を",
+              "reading": "お"
+            }
+          ]
+        },
+        {
+          "text": "掃除しました",
+          "reading": "そうじしました",
+          "romaji": "soujishimashita",
+          "english": "cleaned",
+          "role": "predicate",
+          "ruby": [
+            {
+              "base": "掃除",
+              "reading": "そうじ"
+            },
+            {
+              "base": "しました",
+              "reading": "しました"
+            }
+          ]
+        },
+        {
+          "text": "。",
+          "reading": "",
+          "romaji": "",
+          "english": "",
+          "role": "punctuation",
+          "ruby": []
+        }
+      ],
+      "knowledge_ids": [
+        "sentence-basics"
+      ]
+    },
+    {
+      "id": "daily-song-001",
+      "japanese": "私は曲を聞きました。",
+      "english": "I listened to a song.",
+      "chinese": "我听了歌曲。",
+      "register": "polite",
+      "worlds": [
+        "explorer",
+        "manga"
+      ],
+      "segments": [
+        {
+          "text": "私は",
+          "reading": "わたしわ",
+          "romaji": "watashi wa",
+          "english": "I (topic)",
+          "role": "topic",
+          "ruby": [
+            {
+              "base": "私",
+              "reading": "わたし"
+            },
+            {
+              "base": "は",
+              "reading": "わ"
+            }
+          ]
+        },
+        {
+          "text": "曲を",
+          "reading": "きょくお",
+          "romaji": "kyoku o",
+          "english": "song (object)",
+          "role": "object",
+          "ruby": [
+            {
+              "base": "曲",
+              "reading": "きょく"
+            },
+            {
+              "base": "を",
+              "reading": "お"
+            }
+          ]
+        },
+        {
+          "text": "聞きました",
+          "reading": "ききました",
+          "romaji": "kikimashita",
+          "english": "listened to",
+          "role": "predicate",
+          "ruby": [
+            {
+              "base": "聞",
+              "reading": "き"
+            },
+            {
+              "base": "きました",
+              "reading": "きました"
+            }
+          ]
+        },
+        {
+          "text": "。",
+          "reading": "",
+          "romaji": "",
+          "english": "",
+          "role": "punctuation",
+          "ruby": []
+        }
+      ],
+      "knowledge_ids": [
+        "sentence-basics"
+      ]
+    }
+  ],
+  "journal": [
+    {
+      "id": "initial-seed",
+      "date": "2026-12-01",
+      "title": "Beginning a mathematical approach to Japanese",
+      "observations": [
+        "The project begins by exploring mathematical approaches to learning Japanese.",
+        "The initial study compares verb transformation matrices and the compatibility of negative stems with polite endings.",
+        "It also considers the scope of intention and negation and learns expressions for days and weeks.",
+        "JuggleJapan is positioned around three contexts: Explorer, Manga, and Inner Voice."
+      ],
+      "knowledge_ids": [
+        "godan-verb-transformation",
+        "stem-compatibility",
+        "negation-intention",
+        "days-and-weeks"
+      ],
+      "lab_ids": [
+        "verb-matrix",
+        "grammar-operators"
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "id": "stem-suffix-compatibility",
+      "date": "2026-12-01",
+      "incorrect": "使わません",
+      "correct": "使いません",
+      "english": "do not use (polite)",
+      "category": "Stem-suffix compatibility",
+      "explanation": "使う is a godan verb: 使わ combines with ない to form 使わない, but polite ません combines with the i-row stem 使い, producing 使いません. 使わ is the a-row form, not 使あ.",
+      "knowledge_ids": [
+        "stem-compatibility",
+        "godan-verb-transformation"
+      ]
+    }
+  ],
+  "taxonomy": [
+    {
+      "id": "adjectives",
+      "title": "Adjectives",
+      "description": "い-adjectives and な-adjectives."
+    },
+    {
+      "id": "grammar",
+      "title": "Grammar",
+      "description": "Sentence structure, particles, and inflection."
+    },
+    {
+      "id": "kana",
+      "title": "Kana",
+      "description": "Hiragana and katakana."
+    },
+    {
+      "id": "operators",
+      "title": "Grammar operators",
+      "description": "Elements that modify meaning or grammatical relationships."
+    },
+    {
+      "id": "particles",
+      "title": "Particles",
+      "description": "Markers of grammatical relationships."
+    },
+    {
+      "id": "register",
+      "title": "Register",
+      "description": "Plain and polite styles."
+    },
+    {
+      "id": "sentences",
+      "title": "Sentences",
+      "description": "Combining phrases into utterances."
+    },
+    {
+      "id": "time",
+      "title": "Time",
+      "description": "Days, weeks, and time expressions."
+    },
+    {
+      "id": "verbs",
+      "title": "Verbs",
+      "description": "Verb forms and their uses."
+    },
+    {
+      "id": "vocabulary",
+      "title": "Vocabulary",
+      "description": "Words and expressions in context."
+    },
+    {
+      "id": "writing",
+      "title": "Writing",
+      "description": "Japanese scripts and pronunciation."
+    }
+  ],
+  "worlds": [
+    {
+      "id": "explorer",
+      "title": "Explorer",
+      "description": "Practical Japanese for navigating everyday situations."
+    },
+    {
+      "id": "inner-voice",
+      "title": "Inner voice",
+      "description": "Words and grammar for describing thoughts, experiences, and feelings."
+    },
+    {
+      "id": "manga",
+      "title": "Manga",
+      "description": "Language foundations useful for reading Japanese stories and dialogue."
+    }
+  ],
+  "labs": [
+    {
+      "id": "grammar-operators",
+      "title": "Grammar operators",
+      "description": "Compare grammatical markers and inflectional operators."
+    },
+    {
+      "id": "kana-matrix",
+      "title": "Kana matrix",
+      "description": "Explore kana by consonant and vowel."
+    },
+    {
+      "id": "sentence-builder",
+      "title": "Sentence builder",
+      "description": "Arrange phrases and particles into sentences."
+    },
+    {
+      "id": "verb-matrix",
+      "title": "Verb matrix",
+      "description": "Compare verb forms and their meanings."
+    }
+  ]
+}

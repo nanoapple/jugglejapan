@@ -1,0 +1,23 @@
+[
+  {
+    "id": "initial-seed",
+    "date": "2026-12-01",
+    "title": "Beginning a mathematical approach to Japanese",
+    "observations": [
+      "The project begins by exploring mathematical approaches to learning Japanese.",
+      "The initial study compares verb transformation matrices and the compatibility of negative stems with polite endings.",
+      "It also considers the scope of intention and negation and learns expressions for days and weeks.",
+      "JuggleJapan is positioned around three contexts: Explorer, Manga, and Inner Voice."
+    ],
+    "knowledge_ids": [
+      "godan-verb-transformation",
+      "stem-compatibility",
+      "negation-intention",
+      "days-and-weeks"
+    ],
+    "lab_ids": [
+      "verb-matrix",
+      "grammar-operators"
+    ]
+  }
+]
