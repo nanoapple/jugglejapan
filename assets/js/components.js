@@ -1,3 +1,5 @@
+import { icon } from './icons.js';
+
 export function el(tag, attrs = {}, ...children) {
   const node = document.createElement(tag);
   for (const [key, value] of Object.entries(attrs)) {
@@ -33,6 +35,28 @@ export function setupPreferences() {
     for (const key of Object.keys(defaults)) document.body.classList.toggle(`hide-${key}`, !prefs[key]);
   }
   apply();
+  container.append(speedControl());
+}
+
+// Speech speed. 1 is the browser's normal pace, which is hard to follow while
+// learning, so the default is noticeably slower. The choice is remembered.
+const RATE_KEY = 'jugglejapan-speech-rate';
+const DEFAULT_RATE = 0.7;
+const rates = [[0.5, 'とてもゆっくり · Very slow'], [0.6, 'もっとゆっくり · Slower'], [0.7, 'ゆっくり · Slow'], [0.85, 'すこしゆっくり · A little slow'], [1, 'ふつう · Normal']];
+export function getSpeechRate() {
+  let value = NaN;
+  try { value = Number(localStorage.getItem(RATE_KEY)); } catch (_) { /* storage is optional */ }
+  return rates.some(([rate]) => rate === value) ? value : DEFAULT_RATE;
+}
+function speedControl() {
+  const select = el('select', { id: 'speech-rate' }, rates.map(([rate, label]) => el('option', { value: String(rate) }, label)));
+  select.value = String(getSpeechRate());
+  select.addEventListener('change', () => {
+    try { localStorage.setItem(RATE_KEY, select.value); } catch (_) { /* storage is optional */ }
+  });
+  return el('span', { className: 'speed-control' },
+    el('label', { for: 'speech-rate' }, icon('furin', { size: 18 }), ' 話す速さ · Voice speed '), select,
+    speech('こんにちは。ゆっくり話しますね。', 'Try'));
 }
 
 export function setupTooltip() {
@@ -83,22 +107,26 @@ export function setupTooltip() {
 }
 
 const synth = window.speechSynthesis;
+function setSpeechLabel(button, text) {
+  button.querySelector('.speech-label').textContent = text;
+}
 function refreshSpeech(button) {
   if (!synth || !window.SpeechSynthesisUtterance) {
     button.disabled = true;
-    button.textContent = 'Speech unavailable';
+    setSpeechLabel(button, 'Speech unavailable');
     button.title = 'Speech is not supported on this device.';
     return;
   }
   const voice = synth?.getVoices().find(v => /^ja(?:-|$)/i.test(v.lang));
   button.disabled = !voice;
-  button.textContent = voice ? '♪ Listen' : 'Japanese voice unavailable';
+  setSpeechLabel(button, voice ? button.dataset.label : 'Japanese voice unavailable');
   button.title = voice ? 'Read aloud in Japanese' : 'No Japanese voice is available on this device.';
 }
 if (synth?.addEventListener) synth.addEventListener('voiceschanged', () => document.querySelectorAll('[data-japanese-speech]').forEach(refreshSpeech));
 
-export function speech(text) {
-  const button = el('button', { type: 'button', 'aria-label': `Read aloud: ${text}`, 'data-japanese-speech': '' }, '♪ Listen');
+export function speech(text, label = 'Listen') {
+  const button = el('button', { type: 'button', className: 'speech-button', 'aria-label': `Read aloud: ${text}`, 'data-japanese-speech': '', 'data-label': label },
+    icon('furin', { size: 18 }), el('span', { className: 'speech-label' }, label));
   refreshSpeech(button);
   if (!synth || !window.SpeechSynthesisUtterance) return button;
   button.addEventListener('click', () => {
@@ -107,7 +135,13 @@ export function speech(text) {
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.lang = 'ja-JP';
     utterance.voice = voice;
+    utterance.rate = getSpeechRate();
+    document.querySelectorAll('.speech-button.speaking').forEach(node => node.classList.remove('speaking'));
+    const done = () => button.classList.remove('speaking');
+    utterance.addEventListener('end', done);
+    utterance.addEventListener('error', done);
     synth.cancel();
+    button.classList.add('speaking');
     synth.speak(utterance);
   });
   return button;

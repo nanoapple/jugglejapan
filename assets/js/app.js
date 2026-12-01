@@ -2,6 +2,7 @@ import { el, sentence, speech, annotated, setupPreferences, setupTooltip } from 
 import { renderLab } from './labs.js';
 import { renderCompatibility } from './compatibility.js';
 import { renderBuilderModel } from './builder-model.js';
+import { icon, hydrateIcons } from './icons.js';
 
 const app = document.getElementById('app');
 const search = document.getElementById('search');
@@ -9,55 +10,61 @@ let data;
 const title = value => typeof value === 'string' ? value : value?.en || value?.zh || '';
 const link = (path, label) => el('a', { href: `#/${path}` }, label);
 const byId = (kind, id) => data[kind].find(item => item.id === id);
-const section = (heading, content, more) => el('section', { className: 'section' },
-  el('div', { className: 'section-heading' }, el('h2', {}, heading), more || ''), content);
+const worldIcons = { explorer: 'torii', manga: 'cat', 'inner-voice': 'moon' };
+const labIcons = { 'kana-matrix': 'fan', 'sentence-builder': 'bento', 'verb-matrix': 'dango', 'grammar-operators': 'lantern' };
+const pageTitle = (text, name) => el('h1', { className: 'page-title' }, icon(name, { size: 52 }), el('span', {}, text));
+const section = (heading, content, more, name) => el('section', { className: 'section' },
+  el('div', { className: 'section-heading' }, el('h2', {}, name ? icon(name, { size: 30 }) : '', heading), more || ''), content);
 const grid = nodes => el('div', { className: 'grid' }, nodes);
-const noteCard = note => el('article', { className: 'card' },
-  el('h3', {}, link(`knowledge/${encodeURIComponent(note.id)}`, title(note.title))),
+const noteCard = note => el('article', { className: 'card note-card' },
+  el('h3', {}, icon('sakura', { size: 20 }), link(`knowledge/${encodeURIComponent(note.id)}`, title(note.title))),
   note.title?.zh ? el('p', {}, note.title.zh) : '',
   el('p', { className: 'meta' }, note.summary || ''),
   el('p', { className: 'meta' }, `Updated ${note.updated_at || note.created_at}`));
-const labCard = lab => el('article', { className: 'card' }, el('h3', {}, link(`labs/${encodeURIComponent(lab.id)}`, title(lab.title))), el('p', {}, lab.description || ''));
-const journalCard = entry => el('article', { className: 'card' }, el('p', { className: 'eyebrow' }, entry.date), el('h3', {}, link(`journal/${encodeURIComponent(entry.id)}`, title(entry.title))));
+const labCard = lab => el('article', { className: 'card lab-card' }, el('div', { className: 'card-icon' }, icon(labIcons[lab.id] || 'sparkle', { size: 56 })), el('h3', {}, link(`labs/${encodeURIComponent(lab.id)}`, title(lab.title))), el('p', {}, lab.description || ''));
+const journalCard = entry => el('article', { className: 'card journal-card' }, icon('brush', { size: 30, className: 'corner-icon' }), el('p', { className: 'eyebrow' }, entry.date), el('h3', {}, link(`journal/${encodeURIComponent(entry.id)}`, title(entry.title))));
 const sorted = items => [...items].sort((a, b) => (b.updated_at || b.created_at || b.date || '').localeCompare(a.updated_at || a.created_at || a.date || '') || a.id.localeCompare(b.id));
 const matchesWorld = (item, id) => (item.worlds || []).includes(id);
 function worldCard(world) {
   const notes = data.knowledge.filter(item => matchesWorld(item, world.id)).length;
   const examples = data.examples.filter(item => matchesWorld(item, world.id)).length;
-  return el('article', { className: `card world-${world.id}` },
+  return el('article', { className: `card world-card world-${world.id}` },
+    el('div', { className: 'card-icon' }, icon(worldIcons[world.id] || 'sparkle', { size: 64 })),
     el('h3', {}, link(`worlds/${encodeURIComponent(world.id)}`, title(world.title))),
     el('p', {}, world.description || ''), el('p', { className: 'meta' }, `${notes} knowledge notes · ${examples} examples`));
 }
 function home() {
   const fragment = document.createDocumentFragment();
   fragment.append(el('div', { className: 'hero' },
+    el('div', { className: 'hero-art', 'aria-hidden': 'true' }, icon('onigiri', { size: 120, className: 'hero-mascot' }),
+      icon('sakura', { size: 40, className: 'float f1' }), icon('sakura', { size: 26, className: 'float f2' }), icon('sparkle', { size: 22, className: 'float f3' })),
     el('p', { className: 'eyebrow' }, 'A personal Japanese learning laboratory'),
     el('h1', {}, 'Japanese, one pattern at a time.'),
     el('p', {}, '日本語を、もっと楽しく。'),
     el('p', {}, '理解结构，发现规律，建立语感。探索真实生活、漫画与内心世界，让知识随着发现自然生长。'),
-    link('knowledge', 'Explore the knowledge base →')));
+    el('a', { href: '#/knowledge', className: 'button-link' }, 'Explore the knowledge base →')));
   if (data.examples.length) {
     const example = data.examples[Math.floor(Date.now() / 86400000) % data.examples.length];
     const panel = el('div', { className: 'panel' }, sentence(example), roleKey());
     const related = data.knowledge.filter(note => (note.example_ids || []).includes(example.id) || (example.knowledge_ids || []).includes(note.id));
     if (related.length) panel.append(el('p', {}, 'Explore: ', ...related.flatMap((note, i) => [i ? ' · ' : '', link(`knowledge/${encodeURIComponent(note.id)}`, title(note.title))])));
-    fragment.append(section('一日一文 · One sentence a day', panel));
+    fragment.append(section('一日一文 · One sentence a day', panel, '', 'furin'));
   }
   fragment.append(section('Knowledge accumulation', el('div', { className: 'stats' },
-    ...[['Knowledge Notes', data.knowledge.length], ['Vocabulary', data.vocabulary.length], ['Example Sentences', data.examples.length], ['Interactive Labs', data.labs.length]]
-      .map(([label, count]) => el('div', { className: 'stat' }, el('strong', {}, count), el('span', {}, label)))),
-    el('span', { className: 'meta' }, 'A growing collection, not a completion score.')));
-  fragment.append(section('Three worlds, one knowledge base', grid(data.worlds.map(worldCard)), link('worlds', 'All worlds →')));
-  fragment.append(section('Recently discovered', grid(sorted(data.knowledge).slice(0, 3).map(noteCard)), link('knowledge', 'All notes →')));
-  fragment.append(section('Grammar playground', grid(data.labs.map(labCard)), link('labs', 'All labs →')));
-  fragment.append(section('Recent journal', data.journal.length ? grid(sorted(data.journal).slice(0, 3).map(journalCard)) : el('p', { className: 'empty' }, 'Your learning journal will grow here.'), link('journal', 'Journal →')));
+    ...[['Knowledge Notes', data.knowledge.length, 'scroll'], ['Vocabulary', data.vocabulary.length, 'sakura'], ['Example Sentences', data.examples.length, 'furin'], ['Interactive Labs', data.labs.length, 'dango']]
+      .map(([label, count, name]) => el('div', { className: 'stat' }, icon(name, { size: 34 }), el('strong', {}, count), el('span', {}, label)))),
+    el('span', { className: 'meta' }, 'A growing collection, not a completion score.'), 'sparkle'));
+  fragment.append(section('Three worlds, one knowledge base', grid(data.worlds.map(worldCard)), link('worlds', 'All worlds →'), 'torii'));
+  fragment.append(section('Recently discovered', grid(sorted(data.knowledge).slice(0, 3).map(noteCard)), link('knowledge', 'All notes →'), 'scroll'));
+  fragment.append(section('Grammar playground', grid(data.labs.map(labCard)), link('labs', 'All labs →'), 'dango'));
+  fragment.append(section('Recent journal', data.journal.length ? grid(sorted(data.journal).slice(0, 3).map(journalCard)) : el('p', { className: 'empty' }, 'Your learning journal will grow here.'), link('journal', 'Journal →'), 'brush'));
   return fragment;
 }
 function roleKey() {
   return el('div', { className: 'role-key' }, el('span', { className: 'topic' }, '● Topic'), el('span', { className: 'object' }, '● Object'), el('span', { className: 'predicate' }, '● Predicate'), 'Select a highlighted phrase for its English explanation.');
 }
 function knowledgeList() {
-  const root = el('div', {}, el('p', { className: 'eyebrow' }, 'A living knowledge base'), el('h1', {}, 'Knowledge'), el('p', {}, 'Browse by category, not by course order.'));
+  const root = el('div', {}, el('p', { className: 'eyebrow' }, 'A living knowledge base'), pageTitle('Knowledge', 'scroll'), el('p', {}, 'Browse by category, not by course order.'));
   const select = el('select', { id: 'category-filter' }, el('option', { value: '' }, 'All categories'));
   for (const cat of data.taxonomy) select.append(el('option', { value: cat.id }, title(cat.title)));
   const results = el('div', { className: 'grid' });
@@ -99,7 +106,7 @@ function renderBlock(block) {
 }
 function knowledgeDetail(note) {
   const root = el('article', {}, link('knowledge', '← Knowledge'), el('p', { className: 'eyebrow' }, 'Knowledge note'),
-    el('h1', {}, title(note.title)), note.title?.zh ? el('p', {}, note.title.zh) : '',
+    pageTitle(title(note.title), 'scroll'), note.title?.zh ? el('p', {}, note.title.zh) : '',
     el('p', { className: 'meta' }, `Created ${note.created_at} · Updated ${note.updated_at}`),
     el('div', { className: 'tags' }, ...(note.categories || []).concat(note.tags || []).map(tag => el('span', { className: 'tag' }, tag))),
     el('p', {}, note.summary || ''));
@@ -126,12 +133,12 @@ function knowledgeDetail(note) {
 function worldDetail(world) {
   const notes = data.knowledge.filter(item => matchesWorld(item, world.id));
   const examples = data.examples.filter(item => matchesWorld(item, world.id));
-  return el('div', {}, link('worlds', '← Worlds'), el('p', { className: 'eyebrow' }, 'A view into shared knowledge'), el('h1', {}, title(world.title)), el('p', {}, world.description || ''),
+  return el('div', {}, link('worlds', '← Worlds'), el('p', { className: 'eyebrow' }, 'A view into shared knowledge'), pageTitle(title(world.title), worldIcons[world.id] || 'sparkle'), el('p', {}, world.description || ''),
     section('Knowledge', notes.length ? grid(notes.map(noteCard)) : el('p', { className: 'empty' }, 'No notes yet.')),
     section('Examples', examples.length ? el('div', { className: 'panel' }, roleKey(), ...examples.map(sentence)) : el('p', { className: 'empty' }, 'No examples yet.')));
 }
 function journalDetail(entry) {
-  const root = el('article', {}, link('journal', '← Journal'), el('p', { className: 'eyebrow' }, entry.date), el('h1', {}, title(entry.title)));
+  const root = el('article', {}, link('journal', '← Journal'), el('p', { className: 'eyebrow' }, entry.date), pageTitle(title(entry.title), 'brush'));
   const observations = Array.isArray(entry.observations) ? entry.observations : [entry.observations].filter(Boolean);
   root.append(el('ul', {}, observations.map(text => el('li', {}, text))));
   for (const [heading, value] of [['Questions', entry.questions], ['Reflections', entry.reflections]]) {
@@ -147,7 +154,7 @@ function journalDetail(entry) {
   return root;
 }
 function errorsPage() {
-  return el('div', {}, link('journal', '← Journal'), el('h1', {}, 'Error notebook'), ...data.errors.map(error =>
+  return el('div', {}, link('journal', '← Journal'), pageTitle('Error notebook', 'daruma'), el('p', { lang: 'ja' }, '七転び八起き · Fall seven times, get up eight.'), ...data.errors.map(error =>
     el('article', { className: 'panel section' }, el('p', { className: 'eyebrow' }, `${error.category} · ${error.date}`),
       el('h2', {}, `${error.incorrect} → ${error.correct}`), el('p', {}, error.english), el('p', {}, error.explanation),
       ...(error.knowledge_ids || []).map(id => byId('knowledge', id)).filter(Boolean).map(note => el('p', {}, link(`knowledge/${encodeURIComponent(note.id)}`, title(note.title)))))));
@@ -155,7 +162,7 @@ function errorsPage() {
 const normalize = text => String(text).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 function searchPage(query) {
   const needle = normalize(query.trim());
-  const root = el('div', {}, el('p', { className: 'eyebrow' }, 'Local search'), el('h1', {}, 'Search'), el('p', {}, `Results for “${query}”`));
+  const root = el('div', {}, el('p', { className: 'eyebrow' }, 'Local search'), pageTitle('Search', 'search'), el('p', {}, `Results for “${query}”`));
   if (!needle) { root.append(el('p', {}, 'Enter a word or phrase to search.')); return root; }
   const matchingVocabulary = new Set(data.vocabulary.filter(item => normalize(JSON.stringify(item)).includes(needle)).map(item => item.id));
   const matchingExamples = new Set(data.examples.filter(item => normalize(JSON.stringify(item)).includes(needle)).map(item => item.id));
@@ -181,23 +188,29 @@ function route() {
   if (!page) view = home();
   else if (page === 'knowledge' && !id) view = knowledgeList();
   else if (page === 'knowledge' && byId('knowledge', id)) view = knowledgeDetail(byId('knowledge', id));
-  else if (page === 'worlds' && !id) view = el('div', {}, el('h1', {}, 'Three Worlds'), el('p', {}, 'Three perspectives on the same growing knowledge base.'), grid(data.worlds.map(worldCard)));
+  else if (page === 'worlds' && !id) view = el('div', {}, pageTitle('Three Worlds', 'torii'), el('p', {}, 'Three perspectives on the same growing knowledge base.'), grid(data.worlds.map(worldCard)));
   else if (page === 'worlds' && byId('worlds', id)) view = worldDetail(byId('worlds', id));
-  else if (page === 'labs' && !id) view = el('div', {}, el('h1', {}, 'Lab'), el('p', {}, 'Explore patterns with these interactive experiments.'), grid(data.labs.map(labCard)));
+  else if (page === 'labs' && !id) view = el('div', {}, pageTitle('Lab', 'dango'), el('p', {}, 'Explore patterns with these interactive experiments.'), grid(data.labs.map(labCard)));
   else if (page === 'labs' && byId('labs', id)) {
-    view = el('div', {}, link('labs', '← All labs'), el('h1', {}, title(byId('labs', id).title)));
+    view = el('div', {}, link('labs', '← All labs'), pageTitle(title(byId('labs', id).title), labIcons[id] || 'sparkle'));
     renderLab(id, view, { el, sentence, speech });
     if (id === 'verb-matrix') renderCompatibility(view);
     if (id === 'sentence-builder') renderBuilderModel(view);
-  } else if (page === 'journal' && !id) view = el('div', {}, el('h1', {}, 'Journal'), el('p', {}, 'Notes from actual discoveries, not a progress tracker.'), link('errors', 'Open error notebook →'), section('Entries', grid(sorted(data.journal).map(journalCard))));
+  } else if (page === 'journal' && !id) view = el('div', {}, pageTitle('Journal', 'brush'), el('p', {}, 'Notes from actual discoveries, not a progress tracker.'), link('errors', 'Open error notebook →'), section('Entries', grid(sorted(data.journal).map(journalCard))));
   else if (page === 'journal' && byId('journal', id)) view = journalDetail(byId('journal', id));
   else if (page === 'errors') view = errorsPage();
   else if (page === 'search') { search.value = id || ''; view = searchPage(id || ''); }
-  else view = el('div', {}, el('h1', {}, 'Page not found'), link('', 'Return home'));
+  else view = el('div', {}, pageTitle('Page not found', 'cat'), link('', 'Return home'));
   app.replaceChildren(view);
+  const current = { knowledge: 'knowledge', worlds: 'worlds', labs: 'labs', journal: 'journal', errors: 'journal' }[page] || (page ? '' : 'home');
+  for (const navLink of document.querySelectorAll('nav [data-nav]')) {
+    if (navLink.dataset.nav === current) navLink.setAttribute('aria-current', 'page');
+    else navLink.removeAttribute('aria-current');
+  }
   if (window.MathJax?.typesetPromise) window.MathJax.typesetPromise([app]).catch(() => {});
   window.scrollTo(0, 0);
 }
+hydrateIcons();
 setupPreferences();
 setupTooltip();
 document.getElementById('search-form').addEventListener('submit', event => { event.preventDefault(); location.hash = `#/search/${encodeURIComponent(search.value.trim())}`; });

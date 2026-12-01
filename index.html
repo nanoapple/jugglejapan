@@ -3,36 +3,36 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf5eb">
+  <meta name="theme-color" content="#FFF7F2">
   <title>JuggleJapan — Japanese, one pattern at a time.</title>
-  <link rel="icon" href="data:,">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 6C27 6 29 8 31 11L41 29C44 35 41 41 34 41H14C7 41 4 35 7 29L17 11C19 8 21 6 24 6Z' fill='%23fff' stroke='%235B4048' stroke-width='2.4'/%3E%3Cpath d='M16 31H32V41H16Z' fill='%233F4A4E'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="#/" aria-label="JuggleJapan home">
-        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="brand-mark" aria-hidden="true" data-icon="onigiri" data-icon-size="46"></span>
         <span><strong>JuggleJapan</strong><small>Japanese, one pattern at a time.</small></span>
       </a>
       <nav aria-label="Main navigation">
-        <a href="#/">Home</a><a href="#/knowledge">Knowledge</a><a href="#/worlds">Worlds</a><a href="#/labs">Lab</a><a href="#/journal">Journal</a>
+        <a href="#/" data-nav="home" data-icon="sakura">Home</a><a href="#/knowledge" data-nav="knowledge" data-icon="scroll">Knowledge</a><a href="#/worlds" data-nav="worlds" data-icon="torii">Worlds</a><a href="#/labs" data-nav="labs" data-icon="dango">Lab</a><a href="#/journal" data-nav="journal" data-icon="brush">Journal</a>
       </nav>
       <form id="search-form" role="search">
         <label class="sr-only" for="search">Search the knowledge base</label>
         <input id="search" type="search" placeholder="Search / 検索" autocomplete="off">
-        <button type="submit">Search</button>
+        <button type="submit" data-icon="search" data-icon-size="18">Search</button>
       </form>
     </div>
   </header>
   <div class="preferences-wrap">
     <details class="preferences">
-      <summary>Reading preferences · 表示設定</summary>
+      <summary data-icon="fan" data-icon-size="18">Reading &amp; voice · 表示と音声</summary>
       <div id="preferences"></div>
     </details>
   </div>
   <main id="app" class="container" tabindex="-1"><p>Loading your learning notebook…</p></main>
-  <footer class="site-footer"><div class="container">少しずつ、毎日。 <span>Little by little, every day.</span></div></footer>
+  <footer class="site-footer"><div class="container"><span data-icon="sakura" data-icon-size="20" lang="ja">少しずつ、毎日。</span> <span>Little by little, every day.</span></div></footer>
   <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
   <script>
     window.MathJax = { tex: { packages: ['base'], inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, options: { enableMenu: false } };
