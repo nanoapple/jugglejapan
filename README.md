@@ -34,5 +34,6 @@ navigation edits should be necessary for a new note.
 Display preferences are saved in browser local storage where available. English
 explanations are available by hover, keyboard focus, or tap on annotated phrases.
 Speech requires a Japanese voice installed in the browser or operating system.
+Its speed (slow by default) can be changed under “Reading & voice” and is remembered.
 MathJax is loaded optionally from a CDN for LaTeX; when offline or blocked the
 original formula text remains readable. No API key or account is required.
