@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#faf5eb">
   <title>JuggleJapan — Japanese, one pattern at a time.</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
@@ -33,6 +34,10 @@
   <main id="app" class="container" tabindex="-1"><p>Loading your learning notebook…</p></main>
   <footer class="site-footer"><div class="container">少しずつ、毎日。 <span>Little by little, every day.</span></div></footer>
   <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+  <script>
+    window.MathJax = { tex: { packages: ['base'], inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, options: { enableMenu: false } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
   <script type="module" src="assets/js/app.js"></script>
 </body>
 </html>

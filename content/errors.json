@@ -1,9 +1,15 @@
 [
   {
-    "id":"copula-compatibility","date":"2026-12-01",
-    "incorrect":"私は学生だです。","correct":"私は学生です。","english":"I am a student.",
-    "category":"compatibility",
-    "explanation":"In this affirmative noun predicate, だ and です are alternative plain and polite copulas. Do not stack them; use 学生だ in plain style or 学生です in polite style.",
-    "knowledge_ids":["sentence-basics","politeness-and-copula"]
+    "id": "stem-suffix-compatibility",
+    "date": "2026-12-01",
+    "incorrect": "使わません",
+    "correct": "使いません",
+    "english": "do not use (polite)",
+    "category": "Stem-suffix compatibility",
+    "explanation": "使う is a godan verb: 使わ combines with ない to form 使わない, but polite ません combines with the i-row stem 使い, producing 使いません. 使わ is the a-row form, not 使あ.",
+    "knowledge_ids": [
+      "stem-compatibility",
+      "godan-verb-transformation"
+    ]
   }
 ]

@@ -34,14 +34,28 @@ def _float(value):
     return number
 
 
+def _check_unicode(value):
+    if isinstance(value, str):
+        value.encode("utf-8")
+    elif isinstance(value, list):
+        for item in value:
+            _check_unicode(item)
+    elif isinstance(value, dict):
+        for key, item in value.items():
+            _check_unicode(key)
+            _check_unicode(item)
+
+
 def read_json(path):
     """Read strict UTF-8 JSON, rejecting duplicate keys and non-finite numbers."""
-    return json.loads(
+    value = json.loads(
         path.read_text(encoding="utf-8"),
         object_pairs_hook=_object,
         parse_constant=_invalid_constant,
         parse_float=_float,
     )
+    _check_unicode(value)
+    return value
 
 
 def _sort_key(record):
@@ -80,12 +94,18 @@ def load_sources(root=ROOT):
 
     for key in CONTENT_KEYS:
         directory = root / "content" / key
+        legacy = root / "content" / f"{key}.json"
         try:
-            if not directory.is_dir():
-                errors.append(f"{directory}: missing directory")
-                continue
-            for path in sorted(directory.glob("*.json")):
-                load(path, key, False)
+            found = False
+            if directory.is_dir():
+                found = True
+                for path in sorted(directory.glob("*.json")):
+                    load(path, key, False)
+            if legacy.is_file():
+                found = True
+                load(legacy, key, True)
+            if not found:
+                errors.append(f"{directory}: missing directory (or {legacy})")
         except OSError as exc:
             errors.append(f"{directory}: {exc}")
     for key in DATA_KEYS:

@@ -75,7 +75,7 @@ p { margin: .5rem 0 1rem; }
 .tooltip { position: fixed; z-index: 100; width: min(290px, calc(100vw - 24px)); padding: .8rem; border-radius: 6px; background: var(--text-primary); color: white; box-shadow: 0 3px 12px #192b3830; font-size: .85rem; line-height: 1.5; pointer-events: auto; }
 .tooltip p { margin: .15rem 0; }
 .tooltip[hidden] { display: none; }
-.hide-furigana rt, .hide-romaji .romaji, .hide-chinese .translation-zh, .hide-english .translation-en { display: none !important; }
+.hide-furigana rt, .hide-furigana .furigana, .hide-romaji .romaji, .hide-chinese .translation-zh, .hide-english .translation-en { display: none !important; }
 .tags { display: flex; flex-wrap: wrap; gap: .4rem; margin: .8rem 0; }
 .tag { border: 1px solid var(--border); border-radius: 3px; color: var(--text-secondary); font-size: .75rem; padding: .1rem .4rem; }
 .table-wrap { max-width: 100%; overflow-x: auto; margin: 1rem 0; }

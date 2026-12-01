@@ -69,31 +69,41 @@ export function setupTooltip() {
   document.addEventListener('focusin', event => {
     const target = event.target.closest('[data-meaning]');
     if (target) open(target);
+    else if (!tooltip.contains(event.target)) close();
   });
   document.addEventListener('click', event => {
     const target = event.target.closest('[data-meaning]');
-    if (target) { if (active === target && event.detail !== 0 && !tooltip.hidden) close(); else open(target); }
+    if (target) open(target);
     else if (!tooltip.contains(event.target)) close();
   });
   document.addEventListener('keydown', event => { if (event.key === 'Escape') close(); });
   window.addEventListener('scroll', close, true);
   window.addEventListener('resize', close);
+  window.addEventListener('hashchange', close);
 }
 
+const synth = window.speechSynthesis;
+function refreshSpeech(button) {
+  if (!synth || !window.SpeechSynthesisUtterance) {
+    button.disabled = true;
+    button.textContent = 'Speech unavailable';
+    button.title = 'Speech is not supported on this device.';
+    return;
+  }
+  const voice = synth?.getVoices().find(v => /^ja(?:-|$)/i.test(v.lang));
+  button.disabled = !voice;
+  button.textContent = voice ? '♪ Listen' : 'Japanese voice unavailable';
+  button.title = voice ? 'Read aloud in Japanese' : 'No Japanese voice is available on this device.';
+}
+if (synth?.addEventListener) synth.addEventListener('voiceschanged', () => document.querySelectorAll('[data-japanese-speech]').forEach(refreshSpeech));
+
 export function speech(text) {
-  const button = el('button', { type: 'button', 'aria-label': `Read aloud: ${text}` }, '♪ Listen');
-  const synth = window.speechSynthesis;
-  const refresh = () => {
-    const voice = synth?.getVoices().find(v => /^ja(?:-|$)/i.test(v.lang));
-    button.disabled = !voice;
-    button.title = voice ? 'Read aloud in Japanese' : 'No Japanese voice is available on this device.';
-  };
-  if (!synth || !window.SpeechSynthesisUtterance) { button.disabled = true; button.title = 'Speech is not supported on this device.'; return button; }
-  refresh();
-  synth.addEventListener('voiceschanged', refresh, { once: true });
+  const button = el('button', { type: 'button', 'aria-label': `Read aloud: ${text}`, 'data-japanese-speech': '' }, '♪ Listen');
+  refreshSpeech(button);
+  if (!synth || !window.SpeechSynthesisUtterance) return button;
   button.addEventListener('click', () => {
     const voice = synth.getVoices().find(v => /^ja(?:-|$)/i.test(v.lang));
-    if (!voice) { refresh(); return; }
+    if (!voice) { refreshSpeech(button); return; }
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.lang = 'ja-JP';
     utterance.voice = voice;
@@ -103,12 +113,10 @@ export function speech(text) {
   return button;
 }
 
-export function sentence(item) {
-  const line = el('div', { className: 'japanese', lang: 'ja' });
-  for (const part of item.segments || []) {
-    if (!part.english) { line.append(document.createTextNode(part.text)); continue; }
+export function annotated(part, register) {
+    if (!part.english) return document.createTextNode(part.text);
     const button = el('button', { type: 'button', className: `segment ${part.role || ''}`, 'data-meaning': part.english,
-      'data-reading': part.reading, 'data-romaji': part.romaji, 'data-role': part.role, 'data-register': part.register || item.register,
+      'data-reading': part.reading, 'data-romaji': part.romaji, 'data-role': part.role, 'data-register': part.register || register,
       'data-explanation': part.explanation });
     if (part.ruby?.length) {
       for (const piece of part.ruby) {
@@ -118,7 +126,25 @@ export function sentence(item) {
     } else button.append(document.createTextNode(part.text));
     const wrap = el('span', { className: 'segment-wrap' }, button);
     if (part.romaji) wrap.append(el('span', { className: 'romaji' }, part.romaji));
-    line.append(wrap);
+    return wrap;
+}
+
+export function sentence(item) {
+  const line = el('div', { className: 'japanese', lang: 'ja' });
+  const parts = [];
+  for (const segment of item.segments || []) {
+    const part = { ...segment, role: segment.role === 'verb' ? 'predicate' : segment.role };
+    const previous = parts[parts.length - 1];
+    if (part.role === 'particle' && previous && ((previous.role === 'topic' && part.text === 'は') || (previous.role === 'object' && part.text === 'を'))) {
+      previous.ruby = [...(previous.ruby?.length ? previous.ruby : [{ base: previous.text }]), { base: part.text }];
+      previous.text += part.text;
+      previous.reading = `${previous.reading || ''}${part.reading || part.text}`;
+      previous.romaji = `${previous.romaji || ''} ${part.romaji || ''}`.trim();
+      previous.english = `${previous.english || ''} · ${part.english || ''}`;
+    } else parts.push(part);
+  }
+  for (const part of parts) {
+    line.append(annotated(part, item.register));
   }
   if (!item.segments?.length) line.textContent = item.japanese || '';
   const result = el('div', { className: 'sentence' }, line);

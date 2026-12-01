@@ -1,112 +1,770 @@
 [
   {
-    "id":"kana-and-sound",
-    "title":{"en":"Kana and Japanese sounds","zh":"假名与日语发音"},
-    "created_at":"2026-12-01","updated_at":"2026-12-01",
-    "categories":["writing"],"tags":["kana"],"worlds":["foundations"],
-    "summary":"Hiragana and katakana represent the same basic sound units, while kanji primarily represent meaningful elements.",
-    "blocks":[
-      {"type":"paragraph","text":"Hiragana is used for grammatical endings and many native words; katakana commonly writes loanwords and emphasis. Kanji usually carry lexical meaning and can have more than one reading."},
-      {"type":"table","headers":["Sound","Hiragana","Katakana"],"rows":[["a","あ","ア"],["i","い","イ"],["u","う","ウ"],["e","え","エ"],["o","お","オ"],["ka","か","カ"],["ki","き","キ"],["ku","く","ク"],["ke","け","ケ"],["ko","こ","コ"]]},
-      {"type":"paragraph","text":"Small ゃ, ゅ, and ょ combine with a preceding kana, as in きゃ (kya). Small っ marks a following consonant closure, as in きって (kitte). Long vowels occupy extra timing: おばさん and おばあさん are different words."},
-      {"type":"callout","text":"The particles は and へ are normally pronounced wa and e respectively, despite their usual kana readings."}
+    "id": "sentence-basics",
+    "title": {
+      "en": "Basic Japanese Sentence Structure",
+      "zh": "日语基本句子结构"
+    },
+    "created_at": "2026-12-01",
+    "updated_at": "2026-12-01",
+    "categories": [
+      "grammar"
     ],
-    "related_ids":["particles-in-context","sentence-basics"],"vocabulary_ids":["today","tomorrow"],"example_ids":["ex-student","ex-school"],"lab_ids":["kana-matrix"],"references":[]
+    "tags": [
+      "sentences",
+      "particles"
+    ],
+    "worlds": [
+      "explorer",
+      "manga"
+    ],
+    "summary": "A topic, object and predicate can form a simple Japanese sentence.",
+    "blocks": [
+      {
+        "type": "formula",
+        "text": "topic + は + object + を + predicate"
+      },
+      {
+        "type": "paragraph",
+        "text": "私はコーヒーを飲みました means “I drank coffee.” 私 is the topic, コーヒー the object and 飲みました the polite past predicate. は marks the topic and is pronounced wa; を marks the object and is pronounced o."
+      },
+      {
+        "type": "paragraph",
+        "text": "The predicate normally comes last. The topic or subject may be omitted when understood; other phrases can change order, with their particles marking their functions."
+      },
+      {
+        "type": "paragraph",
+        "text": "In the sentence builder, distinguish topic, object and predicate by grammatical role; particles are markers, not part of the verb."
+      },
+      {
+        "type": "paragraph",
+        "text": "日语的基本语序是「话题＋は＋宾语＋を＋谓语」。は标记话题，读作 wa；を标记动作的宾语，读作 o。谓语通常位于句末。"
+      },
+      {
+        "type": "paragraph",
+        "text": "例如「私はコーヒーを飲みました」中，私は是话题，コーヒーを是宾语，飲みました是礼貌体过去式。语境明确时，主语或话题可以省略。"
+      }
+    ],
+    "related_ids": [
+      "godan-verb-transformation",
+      "tense-polarity-formality"
+    ],
+    "vocabulary_ids": [
+      "coffee",
+      "film",
+      "apple",
+      "song",
+      "living-room",
+      "dinner"
+    ],
+    "example_ids": [
+      "daily-coffee-001",
+      "daily-film-001",
+      "daily-apple-001",
+      "daily-song-001",
+      "daily-living-room-001",
+      "daily-dinner-001"
+    ],
+    "lab_ids": [
+      "sentence-builder"
+    ],
+    "references": []
   },
   {
-    "id":"sentence-basics",
-    "title":{"en":"Building a basic sentence","zh":"构建基本句子"},
-    "created_at":"2026-12-01","updated_at":"2026-12-01",
-    "categories":["grammar"],"tags":["sentences","register"],"worlds":["foundations","expression"],
-    "summary":"Japanese commonly places the predicate last; particles mark the roles of the phrases before it.",
-    "blocks":[
-      {"type":"formula","text":"topic + は + complement + です"},
-      {"type":"paragraph","text":"私は学生です means 'I am a student.' は introduces the topic, 学生 is the complement, and です supplies a polite ending. A topic or subject can be omitted when recoverable from context."},
-      {"type":"formula","text":"topic + は + object + を + verb"},
-      {"type":"paragraph","text":"私は本を読みます means 'I read a book.' The predicate 読みます comes last. Japanese word order before the predicate is flexible, but the particles remain important."},
-      {"type":"callout","text":"Plain 学生だ and polite 学生です are alternatives in an ordinary affirmative sentence; do not combine them as 学生だです."}
+    "id": "godan-verb-transformation",
+    "title": {
+      "en": "Godan Verb Transformation Matrix",
+      "zh": "五段动词变形矩阵"
+    },
+    "created_at": "2026-12-01",
+    "updated_at": "2026-12-01",
+    "categories": [
+      "grammar"
     ],
-    "related_ids":["particles-in-context","grammar-operator-types","adjectives-and-description"],"vocabulary_ids":["student","book","read"],"example_ids":["ex-student","ex-book"],"lab_ids":["sentence-builder"],"references":[]
+    "tags": [
+      "verbs"
+    ],
+    "worlds": [
+      "explorer",
+      "manga"
+    ],
+    "summary": "The final sound of a godan dictionary form shifts across the a, i, u, e and o rows before different endings.",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Verb",
+          "A row",
+          "I row",
+          "U row",
+          "E row",
+          "O row"
+        ],
+        "rows": [
+          [
+            "使う",
+            "使わ",
+            "使い",
+            "使う",
+            "使え",
+            "使お"
+          ],
+          [
+            "書く",
+            "書か",
+            "書き",
+            "書く",
+            "書け",
+            "書こ"
+          ],
+          [
+            "読む",
+            "読ま",
+            "読み",
+            "読む",
+            "読め",
+            "読も"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For 使う, the a-row form is 使わ, not 使あ. Common combinations include 使わない, 使います, 使える and 使おう. A-row forms can also combine with れる and せる: 使われる and 使わせる."
+      },
+      {
+        "type": "paragraph",
+        "text": "An ichidan verb such as 食べる removes る before many endings: 食べない, 食べます. Not every verb ending in る is ichidan; 帰る is godan. する and 来る are irregular."
+      },
+      {
+        "type": "paragraph",
+        "text": "Te and past forms have sound changes: 書く → 書いて / 書いた, 読む → 読んで / 読んだ, and 使う → 使って / 使った. 行く is exceptional: 行って / 行った."
+      },
+      {
+        "type": "paragraph",
+        "text": "五段动词的词尾会随所接形式在あ、い、う、え、お段之间变化。例如使う的未然形是使わ，不是使あ；使わない表示“不使用”，使います是礼貌体。"
+      },
+      {
+        "type": "paragraph",
+        "text": "一段动词如食べる通常去掉る再接词尾；する和来る是不规则动词。て形和た形还涉及音变：書いて、読んで、使って；行く则是例外，变成行って。"
+      }
+    ],
+    "related_ids": [
+      "tense-polarity-formality",
+      "stem-compatibility"
+    ],
+    "vocabulary_ids": [
+      "use",
+      "eat"
+    ],
+    "example_ids": [],
+    "lab_ids": [
+      "verb-matrix"
+    ],
+    "references": []
   },
   {
-    "id":"particles-in-context",
-    "title":{"en":"Core particles in context","zh":"语境中的核心助词"},
-    "created_at":"2026-12-01","updated_at":"2026-12-01",
-    "categories":["grammar"],"tags":["particles","operators"],"worlds":["foundations","daily-life"],
-    "summary":"Particles attach to phrases to mark topics, subjects, objects, locations, and other relationships.",
-    "blocks":[
-      {"type":"table","headers":["Particle","Common function","Example"],"rows":[["は","topic or contrast","私は学生です"],["が","subject, often identifying or introducing it","猫がいます"],["を","direct object or route traversed","本を読みます"],["に","destination, existence location, or specific time","学校に行きます"],["で","location of an action or means","図書館で勉強します"],["の","links nouns, including possession","私の本"],["も","also or too","私も行きます"]]},
-      {"type":"paragraph","text":"は marks what is being discussed and can signal contrast; が marks a subject and can highlight which entity is involved. Their choice depends on context, not a simple topic-equals-subject rule."},
-      {"type":"paragraph","text":"に marks the destination in 学校に行きます and the location of existence in 学校にいます. で marks where an action takes place in 学校で勉強します. These are common uses, not exhaustive definitions."}
+    "id": "tense-polarity-formality",
+    "title": {
+      "en": "Tense, Polarity & Formality",
+      "zh": "时态、肯定否定与礼貌程度"
+    },
+    "created_at": "2026-12-01",
+    "updated_at": "2026-12-01",
+    "categories": [
+      "grammar"
     ],
-    "related_ids":["sentence-basics","grammar-operator-types","days-and-weeks"],"vocabulary_ids":["school","library","study"],"example_ids":["ex-school","ex-library","ex-cat"],"lab_ids":["grammar-operators","sentence-builder"],"references":[]
+    "tags": [
+      "verbs",
+      "register"
+    ],
+    "worlds": [
+      "explorer",
+      "inner-voice"
+    ],
+    "summary": "Three independent dimensions yield eight common finite forms for each verb.",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Tense",
+          "Polarity",
+          "Style",
+          "食べる",
+          "使う"
+        ],
+        "rows": [
+          [
+            "Non-past",
+            "Positive",
+            "Plain",
+            "食べる",
+            "使う"
+          ],
+          [
+            "Non-past",
+            "Positive",
+            "Polite",
+            "食べます",
+            "使います"
+          ],
+          [
+            "Non-past",
+            "Negative",
+            "Plain",
+            "食べない",
+            "使わない"
+          ],
+          [
+            "Non-past",
+            "Negative",
+            "Polite",
+            "食べません",
+            "使いません"
+          ],
+          [
+            "Past",
+            "Positive",
+            "Plain",
+            "食べた",
+            "使った"
+          ],
+          [
+            "Past",
+            "Positive",
+            "Polite",
+            "食べました",
+            "使いました"
+          ],
+          [
+            "Past",
+            "Negative",
+            "Plain",
+            "食べなかった",
+            "使わなかった"
+          ],
+          [
+            "Past",
+            "Negative",
+            "Polite",
+            "食べませんでした",
+            "使いませんでした"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The table is a two-dimensional view of a three-dimensional state space: tense × polarity × formality. Each row selects one value of each dimension. Non-past can refer to present or future according to context."
+      },
+      {
+        "type": "paragraph",
+        "text": "时态（过去／非过去）、肯定否定、礼貌程度（普通体／礼貌体）三个维度组合成八种常见形式。二维表格是三维状态空间的一种展开方式。"
+      },
+      {
+        "type": "paragraph",
+        "text": "食べる是普通体非过去肯定，食べません是礼貌体非过去否定；使った是普通体过去肯定，使いませんでした是礼貌体过去否定。非过去式可以根据语境表示现在或将来。"
+      }
+    ],
+    "related_ids": [
+      "godan-verb-transformation",
+      "stem-compatibility",
+      "wont-eat-this"
+    ],
+    "vocabulary_ids": [
+      "eat",
+      "use"
+    ],
+    "example_ids": [],
+    "lab_ids": [
+      "verb-matrix"
+    ],
+    "references": []
   },
   {
-    "id":"verb-forms",
-    "title":{"en":"Eight useful verb forms","zh":"八种实用动词形式"},
-    "created_at":"2026-12-01","updated_at":"2026-12-01",
-    "categories":["grammar"],"tags":["verbs","register"],"worlds":["foundations","daily-life"],
-    "summary":"Compare eight forms of the godan verb 書く and the ichidan verb 食べる; each form has a distinct grammatical role.",
-    "blocks":[
-      {"type":"table","headers":["Form","書く (write)","食べる (eat)","Typical use"],"rows":[["Dictionary","書く","食べる","Plain non-past; dictionary form"],["Polite","書きます","食べます","Polite non-past"],["Negative","書かない","食べない","Plain non-past negation"],["Past","書いた","食べた","Plain affirmative past"],["Te-form","書いて","食べて","Connects clauses or combines with auxiliaries"],["Potential","書ける","食べられる","Ability or possibility"],["Passive","書かれる","食べられる","An action received or described from its affected side"],["Causative","書かせる","食べさせる","Causing or letting someone act"]]},
-      {"type":"paragraph","text":"書く is godan: its final kana changes across the row. 食べる is ichidan: remove る before adding these endings. 食べられる can be potential or passive; context distinguishes them. Colloquial 食べれる occurs, but 食べられる is the standard potential form."},
-      {"type":"paragraph","text":"The te-form is not itself a tense or a complete request in every context: 書いています means 'is writing,' while 書いてください means 'please write.' Non-past forms can describe the present or future according to context."},
-      {"type":"callout","text":"する and 来る (くる) are irregular; their forms do not follow the two patterns shown here."}
+    "id": "stem-compatibility",
+    "title": {
+      "en": "Why 使わません Is Incorrect",
+      "zh": "为什么使わません不正确"
+    },
+    "created_at": "2026-12-01",
+    "updated_at": "2026-12-01",
+    "categories": [
+      "grammar"
     ],
-    "related_ids":["grammar-operator-types","sentence-basics"],"vocabulary_ids":["write","eat","read"],"example_ids":["ex-book","ex-dinner"],"lab_ids":["verb-matrix","grammar-operators"],"references":[]
+    "tags": [
+      "verbs",
+      "operators"
+    ],
+    "worlds": [
+      "explorer",
+      "inner-voice"
+    ],
+    "summary": "The negative and polite endings select different godan stem forms.",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Stem",
+          "ない",
+          "ません"
+        ],
+        "rows": [
+          [
+            "使わ",
+            "使わない — valid",
+            "使わません — invalid"
+          ],
+          [
+            "使い",
+            "使いない — invalid",
+            "使いません — valid"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "使う is godan. Its a-row stem is 使わ, not 使あ; final う changes to わ in this row. 使わ + ない gives 使わない, while 使い + ます gives 使います and 使い + ません gives 使いません."
+      },
+      {
+        "type": "paragraph",
+        "text": "This matrix compares only the specified stems and suffixes; it is not a complete model of Japanese grammar. The a-row stem also combines with other suitable auxiliaries, including れる and せる: 使われる and 使わせる."
+      },
+      {
+        "type": "paragraph",
+        "text": "使う是否定时使用あ段词干使わ，接ない成为使わない；礼貌词尾ません则要接い段词干使い，成为使いません。使わません和使いない都不符合这两种搭配。"
+      },
+      {
+        "type": "paragraph",
+        "text": "这个兼容矩阵只比较所列词干与后缀，不代表所有语法。使わ也可与其他合适的助动词结合，例如使われる和使わせる。"
+      }
+    ],
+    "related_ids": [
+      "godan-verb-transformation",
+      "tense-polarity-formality"
+    ],
+    "vocabulary_ids": [
+      "use"
+    ],
+    "example_ids": [],
+    "lab_ids": [
+      "verb-matrix",
+      "grammar-operators"
+    ],
+    "references": []
   },
   {
-    "id":"grammar-operator-types",
-    "title":{"en":"Particles and inflectional operators","zh":"助词与活用语法成分"},
-    "created_at":"2026-12-01","updated_at":"2026-12-01",
-    "categories":["grammar"],"tags":["operators","particles","verbs"],"worlds":["foundations"],
-    "summary":"Phrase-level particles and forms attached to predicates do different jobs, even when both change a sentence's meaning.",
-    "blocks":[
-      {"type":"heading","text":"Different attachment, different role"},
-      {"type":"paragraph","text":"Particles such as は, が, を, に, and で follow phrases and mark their discourse or grammatical relationship. For example, 本を marks a book as the object of 読みます."},
-      {"type":"paragraph","text":"Inflectional endings and auxiliaries such as ない, た, and ます combine with a predicate to express properties such as negation, past, or politeness: 読まない, 読んだ, 読みます. The te-form links a predicate to another construction, as in 読んでいます."},
-      {"type":"table","headers":["Construction","What changes","Example"],"rows":[["Phrase particle","Role or discourse relationship of a phrase","本を読む"],["Predicate inflection or auxiliary","Form or meaning of the predicate","本を読まない"],["Te-form construction","Connects the predicate to another element","本を読んでいます"]]},
-      {"type":"callout","text":"These labels are a learning distinction, not a claim that every Japanese grammatical element fits neatly into only one category."}
+    "id": "wont-eat-this",
+    "title": {
+      "en": "I Won’t Eat This",
+      "zh": "我不会吃这个"
+    },
+    "created_at": "2026-12-01",
+    "updated_at": "2026-12-01",
+    "categories": [
+      "grammar"
     ],
-    "related_ids":["particles-in-context","verb-forms","sentence-basics"],"vocabulary_ids":["book","read"],"example_ids":["ex-book","ex-library"],"lab_ids":["grammar-operators","verb-matrix"],"references":[]
+    "tags": [
+      "verbs",
+      "operators"
+    ],
+    "worlds": [
+      "inner-voice",
+      "manga"
+    ],
+    "summary": "Distinguish a negative statement, intention, emphasis, inference and inability.",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Japanese",
+          "Meaning or nuance"
+        ],
+        "rows": [
+          [
+            "これは食べない。",
+            "I will not eat this (plain)."
+          ],
+          [
+            "これは食べないよ。",
+            "I will not eat this, you know / I am telling you."
+          ],
+          [
+            "これは食べませんよ。",
+            "I will not eat this (polite, with よ)."
+          ],
+          [
+            "これは食べるつもりはない。",
+            "I do not intend to eat this."
+          ],
+          [
+            "これは食べないつもりだ。",
+            "I intend not to eat this."
+          ],
+          [
+            "これは絶対に食べない。",
+            "I absolutely will not eat this."
+          ],
+          [
+            "これは食べないと思う。",
+            "I think I will not eat this."
+          ],
+          [
+            "これは食べられない。",
+            "I cannot eat this (or, in context, it cannot be eaten)."
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Non-past negative can refer to the future. よ presents information or emphasis to the listener; it is not a fixed equivalent of Chinese sentence-final 的. 食べる means eat, while 食べに行く explicitly means go somewhere to eat; colloquial Chinese 去吃 does not always require the latter."
+      },
+      {
+        "type": "paragraph",
+        "text": "食べるつもりはない negates intention, while 食べないつもりだ expresses an intention not to eat. Their practical implications can overlap, but their scope differs."
+      },
+      {
+        "type": "paragraph",
+        "text": "「これは食べない」表示不吃这个，可依语境指将来；「絶対に食べない」加强决心，「食べないと思う」表示推测，而「食べられない」通常表示不能吃。"
+      },
+      {
+        "type": "paragraph",
+        "text": "「食べないつもりだ」表示打算不吃；「食べるつもりはない」是否定吃的打算。よ用于向听者提示或强调，并非中文句末“的”的固定对应词。食べに行く明确表示去某处吃，不能把中文“去吃”一律这样翻译。"
+      }
+    ],
+    "related_ids": [
+      "negation-intention",
+      "tense-polarity-formality"
+    ],
+    "vocabulary_ids": [
+      "eat"
+    ],
+    "example_ids": [],
+    "lab_ids": [
+      "grammar-operators"
+    ],
+    "references": []
   },
   {
-    "id":"days-and-weeks",
-    "title":{"en":"Days and weeks","zh":"星期与周的表达"},
-    "created_at":"2026-12-01","updated_at":"2026-12-01",
-    "categories":["vocabulary","grammar"],"tags":["time","particles"],"worlds":["daily-life"],
-    "summary":"Name the days of the week and locate events in the previous, current, or following week.",
-    "blocks":[
-      {"type":"table","headers":["Japanese","Reading","English"],"rows":[["月曜日","げつようび","Monday"],["火曜日","かようび","Tuesday"],["水曜日","すいようび","Wednesday"],["木曜日","もくようび","Thursday"],["金曜日","きんようび","Friday"],["土曜日","どようび","Saturday"],["日曜日","にちようび","Sunday"]]},
-      {"type":"paragraph","text":"先週 (せんしゅう) is last week, 今週 (こんしゅう) this week, and 来週 (らいしゅう) next week. 今日 (きょう) is today and 明日 (あした) tomorrow."},
-      {"type":"paragraph","text":"A weekday used as a specific time can take に: 月曜日に勉強します. Relative expressions such as 今日 and 来週 are normally used without に: 来週、学校に行きます. 毎週 means 'every week' and normally does not take に."}
+    "id": "negation-intention",
+    "title": {
+      "en": "Negation & Intention Scope",
+      "zh": "否定与意图的作用范围"
+    },
+    "created_at": "2026-12-01",
+    "updated_at": "2026-12-01",
+    "categories": [
+      "grammar"
     ],
-    "related_ids":["particles-in-context","sentence-basics"],"vocabulary_ids":["monday","tuesday","wednesday","thursday","friday","saturday","sunday","last-week","this-week","next-week","every-week","today","tomorrow"],"example_ids":["ex-school","ex-library"],"lab_ids":["sentence-builder"],"references":[]
+    "tags": [
+      "operators",
+      "verbs"
+    ],
+    "worlds": [
+      "inner-voice"
+    ],
+    "summary": "Negating an intention is structurally different from intending a negated action.",
+    "blocks": [
+      {
+        "type": "formula",
+        "text": "I(N(V)) = 食べないつもりだ; N(I(V)) = 食べるつもりはない"
+      },
+      {
+        "type": "paragraph",
+        "text": "I and N are simplified conceptual operators for intention and negation, not a complete formal grammar. I(N(V)) means “intend not to eat”; N(I(V)) means “do not intend to eat.” They can be used in similar situations, but do not have identical scope."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Expression",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "食べなければならない",
+            "must eat"
+          ],
+          [
+            "食べなくてもいい",
+            "need not eat / may go without eating"
+          ],
+          [
+            "食べてはいけない",
+            "must not eat"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Not having to eat is permission to omit eating; it is not the same as a prohibition. The obligation, permission and prohibition constructions should not be interchanged."
+      },
+      {
+        "type": "paragraph",
+        "text": "食べないつもりだ可简化为 I(N(V))，即“打算不吃”；食べるつもりはない可简化为 N(I(V))，即“没有吃的打算”。两个表达实际含义可能接近，但否定作用的范围不同。"
+      },
+      {
+        "type": "paragraph",
+        "text": "食べなければならない是“必须吃”；食べなくてもいい是“不吃也可以”；食べてはいけない是“禁止吃”。不必做与不许做不能混为一谈。"
+      }
+    ],
+    "related_ids": [
+      "wont-eat-this",
+      "stem-compatibility"
+    ],
+    "vocabulary_ids": [
+      "eat"
+    ],
+    "example_ids": [],
+    "lab_ids": [
+      "grammar-operators"
+    ],
+    "references": []
   },
   {
-    "id":"adjectives-and-description",
-    "title":{"en":"Describing with adjectives","zh":"使用形容词描述"},
-    "created_at":"2026-12-01","updated_at":"2026-12-01",
-    "categories":["grammar"],"tags":["adjectives","register"],"worlds":["expression","daily-life"],
-    "summary":"い-adjectives inflect directly; な-adjectives use な before a noun and a copula as predicates.",
-    "blocks":[
-      {"type":"table","headers":["Pattern","Example","Meaning"],"rows":[["い-adjective before noun","高い山","a high mountain"],["い-adjective predicate","山は高いです","The mountain is high"],["い-adjective negative","高くない","not high"],["い-adjective past","高かった","was high"],["な-adjective before noun","静かな図書館","a quiet library"],["な-adjective predicate","図書館は静かです","The library is quiet"],["な-adjective negative","静かではありません","is not quiet (polite)"],["な-adjective past","静かでした","was quiet (polite)"]]},
-      {"type":"paragraph","text":"For い-adjectives, replace the final い with くない for the plain negative or かった for the plain past. The common adjective いい has irregular forms such as よくない and よかった."},
-      {"type":"paragraph","text":"A な-adjective takes な when directly modifying a noun, but not before です. The polite ending です can follow an い-adjective predicate too, as in 高いです."}
+    "id": "days-and-weeks",
+    "title": {
+      "en": "Japanese Days of the Week",
+      "zh": "日语星期与周的表达"
+    },
+    "created_at": "2026-12-01",
+    "updated_at": "2026-12-01",
+    "categories": [
+      "vocabulary",
+      "grammar"
     ],
-    "related_ids":["sentence-basics","particles-in-context"],"vocabulary_ids":["quiet","library"],"example_ids":["ex-library"],"lab_ids":["sentence-builder"],"references":[]
+    "tags": [
+      "time",
+      "particles"
+    ],
+    "worlds": [
+      "explorer"
+    ],
+    "summary": "Combine a week offset and weekday to locate a day.",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Japanese",
+          "Kana",
+          "English"
+        ],
+        "rows": [
+          [
+            "月曜日",
+            "げつようび",
+            "Monday"
+          ],
+          [
+            "火曜日",
+            "かようび",
+            "Tuesday"
+          ],
+          [
+            "水曜日",
+            "すいようび",
+            "Wednesday"
+          ],
+          [
+            "木曜日",
+            "もくようび",
+            "Thursday"
+          ],
+          [
+            "金曜日",
+            "きんようび",
+            "Friday"
+          ],
+          [
+            "土曜日",
+            "どようび",
+            "Saturday"
+          ],
+          [
+            "日曜日",
+            "にちようび",
+            "Sunday"
+          ],
+          [
+            "何曜日",
+            "なんようび",
+            "What day of the week?"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Japanese",
+          "Reading",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "先々週",
+            "せんせんしゅう",
+            "the week before last"
+          ],
+          [
+            "先週",
+            "せんしゅう",
+            "last week"
+          ],
+          [
+            "今週",
+            "こんしゅう",
+            "this week"
+          ],
+          [
+            "来週",
+            "らいしゅう",
+            "next week"
+          ],
+          [
+            "再来週",
+            "さらいしゅう",
+            "the week after next"
+          ],
+          [
+            "毎週",
+            "まいしゅう",
+            "every week"
+          ],
+          [
+            "週末",
+            "しゅうまつ",
+            "weekend"
+          ],
+          [
+            "平日",
+            "へいじつ",
+            "weekday"
+          ]
+        ]
+      },
+      {
+        "type": "formula",
+        "text": "W = f(week offset, day)"
+      },
+      {
+        "type": "paragraph",
+        "text": "For example 来週の月曜日 is next Monday. Specific weekdays can take に, as in 月曜日に; relative expressions such as 来週 usually do not. The seven weekday names reflect the traditional seven luminaries, associated with the sun, moon and five visible planets in ancient astronomy."
+      },
+      {
+        "type": "paragraph",
+        "text": "月曜日到日曜日依次是星期一到星期日；何曜日用于询问星期几。来週の月曜日是下周一，星期几与相对周可以组合表达日期。"
+      },
+      {
+        "type": "paragraph",
+        "text": "先々週、先週、今週、来週、再来週依次表示上上周至下下周；毎週是每周，週末是周末，平日是工作日。七曜名称与古代天文学中的日月及五颗可见行星有关。"
+      }
+    ],
+    "related_ids": [
+      "sentence-basics"
+    ],
+    "vocabulary_ids": [
+      "monday",
+      "tuesday",
+      "wednesday",
+      "thursday",
+      "friday",
+      "saturday",
+      "sunday",
+      "what-day",
+      "two-weeks-ago",
+      "last-week",
+      "this-week",
+      "next-week",
+      "in-two-weeks",
+      "every-week",
+      "weekend",
+      "weekday"
+    ],
+    "example_ids": [],
+    "lab_ids": [
+      "sentence-builder"
+    ],
+    "references": []
   },
   {
-    "id":"politeness-and-copula",
-    "title":{"en":"Politeness and the copula","zh":"礼貌表达与判断词"},
-    "created_at":"2026-12-01","updated_at":"2026-12-01",
-    "categories":["grammar"],"tags":["register","sentences"],"worlds":["expression","foundations"],
-    "summary":"Keep plain and polite predicate endings compatible rather than stacking alternative copulas.",
-    "blocks":[
-      {"type":"table","headers":["Style","Noun predicate","Verb predicate"],"rows":[["Plain","学生だ","読む"],["Polite","学生です","読みます"],["Plain past","学生だった","読んだ"],["Polite past","学生でした","読みました"]]},
-      {"type":"paragraph","text":"In a simple affirmative noun predicate, 学生だ is plain and 学生です is polite. They are alternative endings, so 学生だです is not a valid way to make the sentence polite."},
-      {"type":"paragraph","text":"A verb uses its own polite ending: 読みます, not 読むです. Adjectives behave differently: 高いです is a normal polite predicate. The choice of register depends on the relationship and situation."}
+    "id": "kana-writing-matrix",
+    "title": {
+      "en": "Kana Matrix",
+      "zh": "假名矩阵"
+    },
+    "created_at": "2026-12-01",
+    "updated_at": "2026-12-01",
+    "categories": [
+      "writing"
     ],
-    "related_ids":["sentence-basics","verb-forms","adjectives-and-description"],"vocabulary_ids":["student","read"],"example_ids":["ex-student","ex-book"],"lab_ids":["grammar-operators","sentence-builder"],"references":[]
+    "tags": [
+      "kana"
+    ],
+    "worlds": [
+      "explorer",
+      "manga"
+    ],
+    "summary": "Hiragana and katakana represent the same basic Japanese sounds.",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Vowel",
+          "Hiragana",
+          "Katakana"
+        ],
+        "rows": [
+          [
+            "a",
+            "あ",
+            "ア"
+          ],
+          [
+            "i",
+            "い",
+            "イ"
+          ],
+          [
+            "u",
+            "う",
+            "ウ"
+          ],
+          [
+            "e",
+            "え",
+            "エ"
+          ],
+          [
+            "o",
+            "お",
+            "オ"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The gojūon organizes basic kana by consonant and vowel. Hiragana commonly writes grammatical endings and native words; katakana commonly writes loanwords. Small ゃ, ゅ and ょ combine with a preceding kana, and small っ marks a following consonant closure."
+      },
+      {
+        "type": "paragraph",
+        "text": "Spoken long vowels take extra time. The particles は and を are pronounced wa and o respectively, even though their written kana normally represent ha and wo."
+      },
+      {
+        "type": "paragraph",
+        "text": "平假名和片假名表示相同的基本音节；五十音图按辅音与元音排列。平假名常用于语法词尾和日本本土词汇，片假名常用于外来语。"
+      },
+      {
+        "type": "paragraph",
+        "text": "小ゃ、ゅ、ょ与前面的假名组合，小っ表示后续辅音的停顿；长音需要额外时长。助词は和を分别读作 wa 和 o。"
+      }
+    ],
+    "related_ids": [
+      "sentence-basics"
+    ],
+    "vocabulary_ids": [
+      "coffee"
+    ],
+    "example_ids": [],
+    "lab_ids": [
+      "kana-matrix"
+    ],
+    "references": []
   }
 ]

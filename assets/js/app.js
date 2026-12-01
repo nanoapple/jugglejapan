@@ -1,5 +1,7 @@
-import { el, sentence, speech, setupPreferences, setupTooltip } from './components.js';
+import { el, sentence, speech, annotated, setupPreferences, setupTooltip } from './components.js';
 import { renderLab } from './labs.js';
+import { renderCompatibility } from './compatibility.js';
+import { renderBuilderModel } from './builder-model.js';
 
 const app = document.getElementById('app');
 const search = document.getElementById('search');
@@ -66,15 +68,28 @@ function knowledgeList() {
   return root;
 }
 function table(headers = [], rows = []) {
+  const japaneseIndex = headers.findIndex(header => /^(Japanese|Verb)$/i.test(header));
+  const readingIndex = headers.findIndex(header => /^(Kana|Reading)$/i.test(header));
+  const englishIndex = headers.findIndex(header => /^(English|Meaning|Meaning or nuance)$/i.test(header));
   return el('div', { className: 'table-wrap' }, el('table', {},
     el('thead', {}, el('tr', {}, headers.map(cell => el('th', { scope: 'col' }, String(cell))))),
-    el('tbody', {}, rows.map(row => el('tr', {}, row.map(cell => el('td', {}, String(cell))))))));
+    el('tbody', {}, rows.map(row => el('tr', {}, row.map((cell, index) => {
+      if (cell instanceof Node) return el('td', {}, cell);
+      if (index === japaneseIndex && typeof cell === 'string') {
+        const vocab = data.vocabulary.find(item => item.japanese === cell);
+        const meaning = vocab?.english || (englishIndex >= 0 ? row[englishIndex] : '');
+        if (meaning && /[\u3040-\u30ff\u3400-\u9fff]/.test(cell)) {
+          return el('td', {}, annotated({ text: cell, english: meaning, reading: vocab?.reading || row[readingIndex], romaji: vocab?.romaji, ruby: vocab?.ruby }));
+        }
+      }
+      return el('td', {}, String(cell));
+    }))))));
 }
 function renderBlock(block) {
   switch (block.type) {
     case 'heading': return el('h2', { className: 'section' }, block.text || '');
     case 'paragraph': return el('p', {}, block.text || '');
-    case 'formula': return el('div', { className: 'formula' }, el('strong', {}, 'Simplified learning model · '), block.text || '');
+    case 'formula': return el('div', { className: 'formula' }, el('strong', {}, 'Simplified learning model · '), block.latex ? `\\[${block.latex}\\]` : block.text || '');
     case 'callout': case 'common_mistake': return el('div', { className: 'callout' }, block.text || '');
     case 'table': case 'matrix': return table(block.headers, block.rows);
     case 'sentence': return sentence(block);
@@ -92,7 +107,10 @@ function knowledgeDetail(note) {
   const examples = (note.example_ids || []).map(id => byId('examples', id)).filter(Boolean);
   if (examples.length) root.append(section('Examples · 例文', el('div', { className: 'panel' }, roleKey(), ...examples.map(sentence))));
   const vocabulary = (note.vocabulary_ids || []).map(id => byId('vocabulary', id)).filter(Boolean);
-  if (vocabulary.length) root.append(section('Related vocabulary', table(['Japanese', 'Reading', 'Romaji', 'English', '中文'], vocabulary.map(v => [v.japanese, v.reading, v.romaji, v.english, v.chinese]))));
+  if (vocabulary.length) root.append(section('Related vocabulary', table(['Japanese', 'Reading', 'Romaji', 'English', '中文'], vocabulary.map(v => [
+    annotated({ text: v.japanese, reading: v.reading, romaji: v.romaji, english: v.english, ruby: v.ruby }), v.reading,
+    el('span', { className: 'romaji' }, v.romaji), el('span', { className: 'translation-en' }, v.english), el('span', { className: 'translation-zh' }, v.chinese)
+  ]))));
   const refs = [
     ['Related knowledge', 'knowledge', note.related_ids],
     ['Related labs', 'labs', note.lab_ids],
@@ -116,6 +134,12 @@ function journalDetail(entry) {
   const root = el('article', {}, link('journal', '← Journal'), el('p', { className: 'eyebrow' }, entry.date), el('h1', {}, title(entry.title)));
   const observations = Array.isArray(entry.observations) ? entry.observations : [entry.observations].filter(Boolean);
   root.append(el('ul', {}, observations.map(text => el('li', {}, text))));
+  for (const [heading, value] of [['Questions', entry.questions], ['Reflections', entry.reflections]]) {
+    const items = Array.isArray(value) ? value : [value].filter(Boolean);
+    if (items.length) root.append(section(heading, el('ul', {}, items.map(text => el('li', {}, text)))));
+  }
+  const personal = entry.sentences || entry.personal_sentences || [];
+  if (personal.length) root.append(section('Personal sentences', el('div', { className: 'panel' }, personal.map(item => typeof item === 'string' ? el('p', { lang: 'ja' }, item) : sentence(item)))));
   for (const [heading, kind, ids] of [['Related knowledge', 'knowledge', entry.knowledge_ids], ['Related labs', 'labs', entry.lab_ids]]) {
     const items = (ids || []).map(id => byId(kind, id)).filter(Boolean);
     if (items.length) root.append(section(heading, el('ul', {}, items.map(item => el('li', {}, link(`${kind}/${encodeURIComponent(item.id)}`, title(item.title)))))));
@@ -133,14 +157,17 @@ function searchPage(query) {
   const needle = normalize(query.trim());
   const root = el('div', {}, el('p', { className: 'eyebrow' }, 'Local search'), el('h1', {}, 'Search'), el('p', {}, `Results for “${query}”`));
   if (!needle) { root.append(el('p', {}, 'Enter a word or phrase to search.')); return root; }
+  const matchingVocabulary = new Set(data.vocabulary.filter(item => normalize(JSON.stringify(item)).includes(needle)).map(item => item.id));
+  const matchingExamples = new Set(data.examples.filter(item => normalize(JSON.stringify(item)).includes(needle)).map(item => item.id));
   for (const [kind, label] of [['knowledge', 'Knowledge'], ['vocabulary', 'Vocabulary'], ['examples', 'Examples'], ['journal', 'Journal']]) {
-    const results = data[kind].filter(item => normalize(JSON.stringify(item)).includes(needle));
+    const results = data[kind].filter(item => normalize(JSON.stringify(item)).includes(needle) ||
+      (kind === 'knowledge' && ((item.vocabulary_ids || []).some(id => matchingVocabulary.has(id)) || (item.example_ids || []).some(id => matchingExamples.has(id)))));
     if (!results.length) continue;
     let nodes;
     if (kind === 'knowledge') nodes = results.map(noteCard);
     else if (kind === 'journal') nodes = results.map(journalCard);
     else if (kind === 'examples') nodes = results.map(item => el('div', { className: 'card' }, sentence(item)));
-    else nodes = results.map(item => el('div', { className: 'card' }, el('h3', { lang: 'ja' }, item.japanese), el('p', {}, `${item.reading} · ${item.romaji}`), el('p', {}, `${item.english} · ${item.chinese}`)));
+    else nodes = results.map(item => el('div', { className: 'card' }, el('h3', { lang: 'ja' }, annotated({ text: item.japanese, reading: item.reading, romaji: item.romaji, english: item.english, ruby: item.ruby })), el('p', {}, item.reading), el('p', { className: 'translation-en' }, item.english), el('p', { className: 'translation-zh' }, item.chinese)));
     root.append(section(label, grid(nodes)));
   }
   if (root.children.length === 3) root.append(el('p', { className: 'empty' }, 'No results found. Try another spelling or language.'));
@@ -160,12 +187,15 @@ function route() {
   else if (page === 'labs' && byId('labs', id)) {
     view = el('div', {}, link('labs', '← All labs'), el('h1', {}, title(byId('labs', id).title)));
     renderLab(id, view, { el, sentence, speech });
+    if (id === 'verb-matrix') renderCompatibility(view);
+    if (id === 'sentence-builder') renderBuilderModel(view);
   } else if (page === 'journal' && !id) view = el('div', {}, el('h1', {}, 'Journal'), el('p', {}, 'Notes from actual discoveries, not a progress tracker.'), link('errors', 'Open error notebook →'), section('Entries', grid(sorted(data.journal).map(journalCard))));
   else if (page === 'journal' && byId('journal', id)) view = journalDetail(byId('journal', id));
   else if (page === 'errors') view = errorsPage();
   else if (page === 'search') { search.value = id || ''; view = searchPage(id || ''); }
   else view = el('div', {}, el('h1', {}, 'Page not found'), link('', 'Return home'));
   app.replaceChildren(view);
+  if (window.MathJax?.typesetPromise) window.MathJax.typesetPromise([app]).catch(() => {});
   window.scrollTo(0, 0);
 }
 setupPreferences();

@@ -2,6 +2,7 @@
 """Validate source content, references, annotations and the generated index."""
 
 import argparse
+import json
 import math
 import re
 import sys
@@ -110,7 +111,7 @@ def _check_segments(record, where, errors):
             bases.append(part["base"])
             if "reading" in part and not isinstance(part["reading"], str):
                 errors.append(f"{part_loc}.reading: expected a string")
-        if valid_bases and isinstance(text, str) and "".join(bases) != text:
+        if ruby and valid_bases and isinstance(text, str) and "".join(bases) != text:
             errors.append(f"{loc}.ruby: base text does not join to segment text")
     if valid_texts and isinstance(japanese, str) and "".join(texts) != japanese:
         errors.append(f"{where}.segments: text does not join to japanese")
@@ -192,7 +193,7 @@ def validate_content(root=build_index.ROOT):
     except (OSError, UnicodeError, ValueError, RecursionError) as exc:
         errors.append(f"{path}: {exc}")
     else:
-        if sources_loaded and generated != index:
+        if sources_loaded and json.dumps(generated, sort_keys=True) != json.dumps(index, sort_keys=True):
             errors.append(f"{path}: generated index does not match source content")
     return errors
 

@@ -1,72 +1,460 @@
 [
   {
-    "id":"ex-student","japanese":"私は学生です。","english":"I am a student.","chinese":"我是学生。","register":"polite","worlds":["foundations","expression"],
-    "segments":[
-      {"text":"私","reading":"わたし","romaji":"watashi","english":"I","role":"topic noun","ruby":[{"base":"私","reading":"わたし"}]},
-      {"text":"は","reading":"わ","romaji":"wa","english":"as for","role":"topic particle","ruby":[]},
-      {"text":"学生","reading":"がくせい","romaji":"gakusei","english":"student","role":"noun predicate","ruby":[{"base":"学生","reading":"がくせい"}]},
-      {"text":"です","reading":"です","romaji":"desu","english":"am","role":"polite copula","ruby":[]},
-      {"text":"。","reading":"","romaji":"","english":"","role":"punctuation","ruby":[]}
+    "id": "daily-coffee-001",
+    "japanese": "私はコーヒーを飲みました。",
+    "english": "I drank coffee.",
+    "chinese": "我喝了咖啡。",
+    "register": "polite",
+    "worlds": [
+      "explorer",
+      "manga"
     ],
-    "knowledge_ids":["sentence-basics","politeness-and-copula"]
+    "segments": [
+      {
+        "text": "私は",
+        "reading": "わたしわ",
+        "romaji": "watashi wa",
+        "english": "I (topic)",
+        "role": "topic",
+        "ruby": [
+          {
+            "base": "私",
+            "reading": "わたし"
+          },
+          {
+            "base": "は",
+            "reading": "わ"
+          }
+        ]
+      },
+      {
+        "text": "コーヒーを",
+        "reading": "こーひーお",
+        "romaji": "koohii o",
+        "english": "coffee (object)",
+        "role": "object",
+        "ruby": [
+          {
+            "base": "コーヒー",
+            "reading": "こーひー"
+          },
+          {
+            "base": "を",
+            "reading": "お"
+          }
+        ]
+      },
+      {
+        "text": "飲みました",
+        "reading": "のみました",
+        "romaji": "nomimashita",
+        "english": "drank",
+        "role": "predicate",
+        "ruby": [
+          {
+            "base": "飲",
+            "reading": "の"
+          },
+          {
+            "base": "みました",
+            "reading": "みました"
+          }
+        ]
+      },
+      {
+        "text": "。",
+        "reading": "",
+        "romaji": "",
+        "english": "",
+        "role": "punctuation",
+        "ruby": []
+      }
+    ],
+    "knowledge_ids": [
+      "sentence-basics"
+    ]
   },
   {
-    "id":"ex-book","japanese":"私は本を読みます。","english":"I read a book.","chinese":"我读书。","register":"polite","worlds":["foundations","daily-life"],
-    "segments":[
-      {"text":"私","reading":"わたし","romaji":"watashi","english":"I","role":"topic noun","ruby":[{"base":"私","reading":"わたし"}]},
-      {"text":"は","reading":"わ","romaji":"wa","english":"as for","role":"topic particle","ruby":[]},
-      {"text":"本","reading":"ほん","romaji":"hon","english":"book","role":"object noun","ruby":[{"base":"本","reading":"ほん"}]},
-      {"text":"を","reading":"お","romaji":"o","english":"","role":"object particle","ruby":[]},
-      {"text":"読みます","reading":"よみます","romaji":"yomimasu","english":"read","role":"polite verb","ruby":[{"base":"読","reading":"よ"}]},
-      {"text":"。","reading":"","romaji":"","english":"","role":"punctuation","ruby":[]}
+    "id": "daily-film-001",
+    "japanese": "私は映画を見ました。",
+    "english": "I watched a film.",
+    "chinese": "我看了电影。",
+    "register": "polite",
+    "worlds": [
+      "explorer",
+      "manga"
     ],
-    "knowledge_ids":["sentence-basics","particles-in-context","verb-forms","grammar-operator-types","politeness-and-copula"]
+    "segments": [
+      {
+        "text": "私は",
+        "reading": "わたしわ",
+        "romaji": "watashi wa",
+        "english": "I (topic)",
+        "role": "topic",
+        "ruby": [
+          {
+            "base": "私",
+            "reading": "わたし"
+          },
+          {
+            "base": "は",
+            "reading": "わ"
+          }
+        ]
+      },
+      {
+        "text": "映画を",
+        "reading": "えいがお",
+        "romaji": "eiga o",
+        "english": "film (object)",
+        "role": "object",
+        "ruby": [
+          {
+            "base": "映画",
+            "reading": "えいが"
+          },
+          {
+            "base": "を",
+            "reading": "お"
+          }
+        ]
+      },
+      {
+        "text": "見ました",
+        "reading": "みました",
+        "romaji": "mimashita",
+        "english": "watched",
+        "role": "predicate",
+        "ruby": [
+          {
+            "base": "見",
+            "reading": "み"
+          },
+          {
+            "base": "ました",
+            "reading": "ました"
+          }
+        ]
+      },
+      {
+        "text": "。",
+        "reading": "",
+        "romaji": "",
+        "english": "",
+        "role": "punctuation",
+        "ruby": []
+      }
+    ],
+    "knowledge_ids": [
+      "sentence-basics"
+    ]
   },
   {
-    "id":"ex-school","japanese":"来週、学校に行きます。","english":"I will go to school next week.","chinese":"我下周去学校。","register":"polite","worlds":["daily-life"],
-    "segments":[
-      {"text":"来週","reading":"らいしゅう","romaji":"raishuu","english":"next week","role":"time expression","ruby":[{"base":"来週","reading":"らいしゅう"}]},
-      {"text":"、","reading":"","romaji":"","english":"","role":"punctuation","ruby":[]},
-      {"text":"学校","reading":"がっこう","romaji":"gakkou","english":"school","role":"destination noun","ruby":[{"base":"学校","reading":"がっこう"}]},
-      {"text":"に","reading":"に","romaji":"ni","english":"to","role":"destination particle","ruby":[]},
-      {"text":"行きます","reading":"いきます","romaji":"ikimasu","english":"go","role":"polite verb","ruby":[{"base":"行","reading":"い"}]},
-      {"text":"。","reading":"","romaji":"","english":"","role":"punctuation","ruby":[]}
+    "id": "daily-apple-001",
+    "japanese": "私はりんごを買いました。",
+    "english": "I bought an apple.",
+    "chinese": "我买了苹果。",
+    "register": "polite",
+    "worlds": [
+      "explorer",
+      "manga"
     ],
-    "knowledge_ids":["particles-in-context","days-and-weeks"]
+    "segments": [
+      {
+        "text": "私は",
+        "reading": "わたしわ",
+        "romaji": "watashi wa",
+        "english": "I (topic)",
+        "role": "topic",
+        "ruby": [
+          {
+            "base": "私",
+            "reading": "わたし"
+          },
+          {
+            "base": "は",
+            "reading": "わ"
+          }
+        ]
+      },
+      {
+        "text": "りんごを",
+        "reading": "りんごお",
+        "romaji": "ringo o",
+        "english": "apple (object)",
+        "role": "object",
+        "ruby": [
+          {
+            "base": "りんご",
+            "reading": "りんご"
+          },
+          {
+            "base": "を",
+            "reading": "お"
+          }
+        ]
+      },
+      {
+        "text": "買いました",
+        "reading": "かいました",
+        "romaji": "kaimashita",
+        "english": "bought",
+        "role": "predicate",
+        "ruby": [
+          {
+            "base": "買",
+            "reading": "か"
+          },
+          {
+            "base": "いました",
+            "reading": "いました"
+          }
+        ]
+      },
+      {
+        "text": "。",
+        "reading": "",
+        "romaji": "",
+        "english": "",
+        "role": "punctuation",
+        "ruby": []
+      }
+    ],
+    "knowledge_ids": [
+      "sentence-basics"
+    ]
   },
   {
-    "id":"ex-library","japanese":"月曜日に静かな図書館で勉強します。","english":"I study at a quiet library on Monday.","chinese":"我星期一在安静的图书馆学习。","register":"polite","worlds":["daily-life","expression"],
-    "segments":[
-      {"text":"月曜日","reading":"げつようび","romaji":"getsuyoubi","english":"Monday","role":"time noun","ruby":[{"base":"月曜日","reading":"げつようび"}]},
-      {"text":"に","reading":"に","romaji":"ni","english":"on","role":"time particle","ruby":[]},
-      {"text":"静かな","reading":"しずかな","romaji":"shizukana","english":"quiet","role":"adjective modifying a noun","ruby":[{"base":"静","reading":"しず"}]},
-      {"text":"図書館","reading":"としょかん","romaji":"toshokan","english":"library","role":"location noun","ruby":[{"base":"図書館","reading":"としょかん"}]},
-      {"text":"で","reading":"で","romaji":"de","english":"at","role":"action-location particle","ruby":[]},
-      {"text":"勉強します","reading":"べんきょうします","romaji":"benkyou shimasu","english":"study","role":"polite verb","ruby":[{"base":"勉強","reading":"べんきょう"}]},
-      {"text":"。","reading":"","romaji":"","english":"","role":"punctuation","ruby":[]}
+    "id": "daily-song-001",
+    "japanese": "私は曲を聞きました。",
+    "english": "I listened to a song.",
+    "chinese": "我听了歌曲。",
+    "register": "polite",
+    "worlds": [
+      "explorer",
+      "manga"
     ],
-    "knowledge_ids":["particles-in-context","days-and-weeks","adjectives-and-description"]
+    "segments": [
+      {
+        "text": "私は",
+        "reading": "わたしわ",
+        "romaji": "watashi wa",
+        "english": "I (topic)",
+        "role": "topic",
+        "ruby": [
+          {
+            "base": "私",
+            "reading": "わたし"
+          },
+          {
+            "base": "は",
+            "reading": "わ"
+          }
+        ]
+      },
+      {
+        "text": "曲を",
+        "reading": "きょくお",
+        "romaji": "kyoku o",
+        "english": "song (object)",
+        "role": "object",
+        "ruby": [
+          {
+            "base": "曲",
+            "reading": "きょく"
+          },
+          {
+            "base": "を",
+            "reading": "お"
+          }
+        ]
+      },
+      {
+        "text": "聞きました",
+        "reading": "ききました",
+        "romaji": "kikimashita",
+        "english": "listened to",
+        "role": "predicate",
+        "ruby": [
+          {
+            "base": "聞",
+            "reading": "き"
+          },
+          {
+            "base": "きました",
+            "reading": "きました"
+          }
+        ]
+      },
+      {
+        "text": "。",
+        "reading": "",
+        "romaji": "",
+        "english": "",
+        "role": "punctuation",
+        "ruby": []
+      }
+    ],
+    "knowledge_ids": [
+      "sentence-basics"
+    ]
   },
   {
-    "id":"ex-cat","japanese":"猫がいます。","english":"There is a cat.","chinese":"有一只猫。","register":"polite","worlds":["foundations","daily-life"],
-    "segments":[
-      {"text":"猫","reading":"ねこ","romaji":"neko","english":"cat","role":"subject noun","ruby":[{"base":"猫","reading":"ねこ"}]},
-      {"text":"が","reading":"が","romaji":"ga","english":"","role":"subject particle","ruby":[]},
-      {"text":"います","reading":"います","romaji":"imasu","english":"exists","role":"polite existence verb for animate beings","ruby":[]},
-      {"text":"。","reading":"","romaji":"","english":"","role":"punctuation","ruby":[]}
+    "id": "daily-living-room-001",
+    "japanese": "私はリビングを掃除しました。",
+    "english": "I cleaned the living room.",
+    "chinese": "我打扫了客厅。",
+    "register": "polite",
+    "worlds": [
+      "explorer",
+      "manga"
     ],
-    "knowledge_ids":["particles-in-context"]
+    "segments": [
+      {
+        "text": "私は",
+        "reading": "わたしわ",
+        "romaji": "watashi wa",
+        "english": "I (topic)",
+        "role": "topic",
+        "ruby": [
+          {
+            "base": "私",
+            "reading": "わたし"
+          },
+          {
+            "base": "は",
+            "reading": "わ"
+          }
+        ]
+      },
+      {
+        "text": "リビングを",
+        "reading": "りびんぐお",
+        "romaji": "ribingu o",
+        "english": "living room (object)",
+        "role": "object",
+        "ruby": [
+          {
+            "base": "リビング",
+            "reading": "りびんぐ"
+          },
+          {
+            "base": "を",
+            "reading": "お"
+          }
+        ]
+      },
+      {
+        "text": "掃除しました",
+        "reading": "そうじしました",
+        "romaji": "soujishimashita",
+        "english": "cleaned",
+        "role": "predicate",
+        "ruby": [
+          {
+            "base": "掃除",
+            "reading": "そうじ"
+          },
+          {
+            "base": "しました",
+            "reading": "しました"
+          }
+        ]
+      },
+      {
+        "text": "。",
+        "reading": "",
+        "romaji": "",
+        "english": "",
+        "role": "punctuation",
+        "ruby": []
+      }
+    ],
+    "knowledge_ids": [
+      "sentence-basics"
+    ]
   },
   {
-    "id":"ex-dinner","japanese":"今日、晩ご飯を食べました。","english":"I ate dinner today.","chinese":"我今天吃了晚饭。","register":"polite","worlds":["daily-life"],
-    "segments":[
-      {"text":"今日","reading":"きょう","romaji":"kyou","english":"today","role":"time expression","ruby":[{"base":"今日","reading":"きょう"}]},
-      {"text":"、","reading":"","romaji":"","english":"","role":"punctuation","ruby":[]},
-      {"text":"晩ご飯","reading":"ばんごはん","romaji":"bangohan","english":"dinner","role":"object noun","ruby":[{"base":"晩","reading":"ばん"},{"base":"飯","reading":"はん"}]},
-      {"text":"を","reading":"お","romaji":"o","english":"","role":"object particle","ruby":[]},
-      {"text":"食べました","reading":"たべました","romaji":"tabemashita","english":"ate","role":"polite past verb","ruby":[{"base":"食","reading":"た"}]},
-      {"text":"。","reading":"","romaji":"","english":"","role":"punctuation","ruby":[]}
+    "id": "daily-dinner-001",
+    "japanese": "私は晩ご飯を作りました。",
+    "english": "I made dinner.",
+    "chinese": "我做了晚饭。",
+    "register": "polite",
+    "worlds": [
+      "explorer",
+      "manga"
     ],
-    "knowledge_ids":["verb-forms","days-and-weeks"]
+    "segments": [
+      {
+        "text": "私は",
+        "reading": "わたしわ",
+        "romaji": "watashi wa",
+        "english": "I (topic)",
+        "role": "topic",
+        "ruby": [
+          {
+            "base": "私",
+            "reading": "わたし"
+          },
+          {
+            "base": "は",
+            "reading": "わ"
+          }
+        ]
+      },
+      {
+        "text": "晩ご飯を",
+        "reading": "ばんごはんお",
+        "romaji": "bangohan o",
+        "english": "dinner (object)",
+        "role": "object",
+        "ruby": [
+          {
+            "base": "晩",
+            "reading": "ばん"
+          },
+          {
+            "base": "ご",
+            "reading": "ご"
+          },
+          {
+            "base": "飯",
+            "reading": "はん"
+          },
+          {
+            "base": "を",
+            "reading": "お"
+          }
+        ]
+      },
+      {
+        "text": "作りました",
+        "reading": "つくりました",
+        "romaji": "tsukurimashita",
+        "english": "made",
+        "role": "predicate",
+        "ruby": [
+          {
+            "base": "作",
+            "reading": "つく"
+          },
+          {
+            "base": "りました",
+            "reading": "りました"
+          }
+        ]
+      },
+      {
+        "text": "。",
+        "reading": "",
+        "romaji": "",
+        "english": "",
+        "role": "punctuation",
+        "ruby": []
+      }
+    ],
+    "knowledge_ids": [
+      "sentence-basics"
+    ]
   }
 ]
