@@ -1,0 +1,11 @@
+[
+  {
+    "id":"initial-seed","date":"2026-12-01","title":"Starting with sentence structure",
+    "observations":[
+      "The initial collection contrasts phrase particles with predicate forms rather than treating them as interchangeable.",
+      "A useful first comparison is 学生だ versus 学生です: both end an affirmative noun predicate, but they represent different registers."
+    ],
+    "knowledge_ids":["sentence-basics","grammar-operator-types","politeness-and-copula"],
+    "lab_ids":["sentence-builder","grammar-operators"]
+  }
+]

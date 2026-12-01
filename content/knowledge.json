@@ -1,0 +1,112 @@
+[
+  {
+    "id":"kana-and-sound",
+    "title":{"en":"Kana and Japanese sounds","zh":"假名与日语发音"},
+    "created_at":"2026-12-01","updated_at":"2026-12-01",
+    "categories":["writing"],"tags":["kana"],"worlds":["foundations"],
+    "summary":"Hiragana and katakana represent the same basic sound units, while kanji primarily represent meaningful elements.",
+    "blocks":[
+      {"type":"paragraph","text":"Hiragana is used for grammatical endings and many native words; katakana commonly writes loanwords and emphasis. Kanji usually carry lexical meaning and can have more than one reading."},
+      {"type":"table","headers":["Sound","Hiragana","Katakana"],"rows":[["a","あ","ア"],["i","い","イ"],["u","う","ウ"],["e","え","エ"],["o","お","オ"],["ka","か","カ"],["ki","き","キ"],["ku","く","ク"],["ke","け","ケ"],["ko","こ","コ"]]},
+      {"type":"paragraph","text":"Small ゃ, ゅ, and ょ combine with a preceding kana, as in きゃ (kya). Small っ marks a following consonant closure, as in きって (kitte). Long vowels occupy extra timing: おばさん and おばあさん are different words."},
+      {"type":"callout","text":"The particles は and へ are normally pronounced wa and e respectively, despite their usual kana readings."}
+    ],
+    "related_ids":["particles-in-context","sentence-basics"],"vocabulary_ids":["today","tomorrow"],"example_ids":["ex-student","ex-school"],"lab_ids":["kana-matrix"],"references":[]
+  },
+  {
+    "id":"sentence-basics",
+    "title":{"en":"Building a basic sentence","zh":"构建基本句子"},
+    "created_at":"2026-12-01","updated_at":"2026-12-01",
+    "categories":["grammar"],"tags":["sentences","register"],"worlds":["foundations","expression"],
+    "summary":"Japanese commonly places the predicate last; particles mark the roles of the phrases before it.",
+    "blocks":[
+      {"type":"formula","text":"topic + は + complement + です"},
+      {"type":"paragraph","text":"私は学生です means 'I am a student.' は introduces the topic, 学生 is the complement, and です supplies a polite ending. A topic or subject can be omitted when recoverable from context."},
+      {"type":"formula","text":"topic + は + object + を + verb"},
+      {"type":"paragraph","text":"私は本を読みます means 'I read a book.' The predicate 読みます comes last. Japanese word order before the predicate is flexible, but the particles remain important."},
+      {"type":"callout","text":"Plain 学生だ and polite 学生です are alternatives in an ordinary affirmative sentence; do not combine them as 学生だです."}
+    ],
+    "related_ids":["particles-in-context","grammar-operator-types","adjectives-and-description"],"vocabulary_ids":["student","book","read"],"example_ids":["ex-student","ex-book"],"lab_ids":["sentence-builder"],"references":[]
+  },
+  {
+    "id":"particles-in-context",
+    "title":{"en":"Core particles in context","zh":"语境中的核心助词"},
+    "created_at":"2026-12-01","updated_at":"2026-12-01",
+    "categories":["grammar"],"tags":["particles","operators"],"worlds":["foundations","daily-life"],
+    "summary":"Particles attach to phrases to mark topics, subjects, objects, locations, and other relationships.",
+    "blocks":[
+      {"type":"table","headers":["Particle","Common function","Example"],"rows":[["は","topic or contrast","私は学生です"],["が","subject, often identifying or introducing it","猫がいます"],["を","direct object or route traversed","本を読みます"],["に","destination, existence location, or specific time","学校に行きます"],["で","location of an action or means","図書館で勉強します"],["の","links nouns, including possession","私の本"],["も","also or too","私も行きます"]]},
+      {"type":"paragraph","text":"は marks what is being discussed and can signal contrast; が marks a subject and can highlight which entity is involved. Their choice depends on context, not a simple topic-equals-subject rule."},
+      {"type":"paragraph","text":"に marks the destination in 学校に行きます and the location of existence in 学校にいます. で marks where an action takes place in 学校で勉強します. These are common uses, not exhaustive definitions."}
+    ],
+    "related_ids":["sentence-basics","grammar-operator-types","days-and-weeks"],"vocabulary_ids":["school","library","study"],"example_ids":["ex-school","ex-library","ex-cat"],"lab_ids":["grammar-operators","sentence-builder"],"references":[]
+  },
+  {
+    "id":"verb-forms",
+    "title":{"en":"Eight useful verb forms","zh":"八种实用动词形式"},
+    "created_at":"2026-12-01","updated_at":"2026-12-01",
+    "categories":["grammar"],"tags":["verbs","register"],"worlds":["foundations","daily-life"],
+    "summary":"Compare eight forms of the godan verb 書く and the ichidan verb 食べる; each form has a distinct grammatical role.",
+    "blocks":[
+      {"type":"table","headers":["Form","書く (write)","食べる (eat)","Typical use"],"rows":[["Dictionary","書く","食べる","Plain non-past; dictionary form"],["Polite","書きます","食べます","Polite non-past"],["Negative","書かない","食べない","Plain non-past negation"],["Past","書いた","食べた","Plain affirmative past"],["Te-form","書いて","食べて","Connects clauses or combines with auxiliaries"],["Potential","書ける","食べられる","Ability or possibility"],["Passive","書かれる","食べられる","An action received or described from its affected side"],["Causative","書かせる","食べさせる","Causing or letting someone act"]]},
+      {"type":"paragraph","text":"書く is godan: its final kana changes across the row. 食べる is ichidan: remove る before adding these endings. 食べられる can be potential or passive; context distinguishes them. Colloquial 食べれる occurs, but 食べられる is the standard potential form."},
+      {"type":"paragraph","text":"The te-form is not itself a tense or a complete request in every context: 書いています means 'is writing,' while 書いてください means 'please write.' Non-past forms can describe the present or future according to context."},
+      {"type":"callout","text":"する and 来る (くる) are irregular; their forms do not follow the two patterns shown here."}
+    ],
+    "related_ids":["grammar-operator-types","sentence-basics"],"vocabulary_ids":["write","eat","read"],"example_ids":["ex-book","ex-dinner"],"lab_ids":["verb-matrix","grammar-operators"],"references":[]
+  },
+  {
+    "id":"grammar-operator-types",
+    "title":{"en":"Particles and inflectional operators","zh":"助词与活用语法成分"},
+    "created_at":"2026-12-01","updated_at":"2026-12-01",
+    "categories":["grammar"],"tags":["operators","particles","verbs"],"worlds":["foundations"],
+    "summary":"Phrase-level particles and forms attached to predicates do different jobs, even when both change a sentence's meaning.",
+    "blocks":[
+      {"type":"heading","text":"Different attachment, different role"},
+      {"type":"paragraph","text":"Particles such as は, が, を, に, and で follow phrases and mark their discourse or grammatical relationship. For example, 本を marks a book as the object of 読みます."},
+      {"type":"paragraph","text":"Inflectional endings and auxiliaries such as ない, た, and ます combine with a predicate to express properties such as negation, past, or politeness: 読まない, 読んだ, 読みます. The te-form links a predicate to another construction, as in 読んでいます."},
+      {"type":"table","headers":["Construction","What changes","Example"],"rows":[["Phrase particle","Role or discourse relationship of a phrase","本を読む"],["Predicate inflection or auxiliary","Form or meaning of the predicate","本を読まない"],["Te-form construction","Connects the predicate to another element","本を読んでいます"]]},
+      {"type":"callout","text":"These labels are a learning distinction, not a claim that every Japanese grammatical element fits neatly into only one category."}
+    ],
+    "related_ids":["particles-in-context","verb-forms","sentence-basics"],"vocabulary_ids":["book","read"],"example_ids":["ex-book","ex-library"],"lab_ids":["grammar-operators","verb-matrix"],"references":[]
+  },
+  {
+    "id":"days-and-weeks",
+    "title":{"en":"Days and weeks","zh":"星期与周的表达"},
+    "created_at":"2026-12-01","updated_at":"2026-12-01",
+    "categories":["vocabulary","grammar"],"tags":["time","particles"],"worlds":["daily-life"],
+    "summary":"Name the days of the week and locate events in the previous, current, or following week.",
+    "blocks":[
+      {"type":"table","headers":["Japanese","Reading","English"],"rows":[["月曜日","げつようび","Monday"],["火曜日","かようび","Tuesday"],["水曜日","すいようび","Wednesday"],["木曜日","もくようび","Thursday"],["金曜日","きんようび","Friday"],["土曜日","どようび","Saturday"],["日曜日","にちようび","Sunday"]]},
+      {"type":"paragraph","text":"先週 (せんしゅう) is last week, 今週 (こんしゅう) this week, and 来週 (らいしゅう) next week. 今日 (きょう) is today and 明日 (あした) tomorrow."},
+      {"type":"paragraph","text":"A weekday used as a specific time can take に: 月曜日に勉強します. Relative expressions such as 今日 and 来週 are normally used without に: 来週、学校に行きます. 毎週 means 'every week' and normally does not take に."}
+    ],
+    "related_ids":["particles-in-context","sentence-basics"],"vocabulary_ids":["monday","tuesday","wednesday","thursday","friday","saturday","sunday","last-week","this-week","next-week","every-week","today","tomorrow"],"example_ids":["ex-school","ex-library"],"lab_ids":["sentence-builder"],"references":[]
+  },
+  {
+    "id":"adjectives-and-description",
+    "title":{"en":"Describing with adjectives","zh":"使用形容词描述"},
+    "created_at":"2026-12-01","updated_at":"2026-12-01",
+    "categories":["grammar"],"tags":["adjectives","register"],"worlds":["expression","daily-life"],
+    "summary":"い-adjectives inflect directly; な-adjectives use な before a noun and a copula as predicates.",
+    "blocks":[
+      {"type":"table","headers":["Pattern","Example","Meaning"],"rows":[["い-adjective before noun","高い山","a high mountain"],["い-adjective predicate","山は高いです","The mountain is high"],["い-adjective negative","高くない","not high"],["い-adjective past","高かった","was high"],["な-adjective before noun","静かな図書館","a quiet library"],["な-adjective predicate","図書館は静かです","The library is quiet"],["な-adjective negative","静かではありません","is not quiet (polite)"],["な-adjective past","静かでした","was quiet (polite)"]]},
+      {"type":"paragraph","text":"For い-adjectives, replace the final い with くない for the plain negative or かった for the plain past. The common adjective いい has irregular forms such as よくない and よかった."},
+      {"type":"paragraph","text":"A な-adjective takes な when directly modifying a noun, but not before です. The polite ending です can follow an い-adjective predicate too, as in 高いです."}
+    ],
+    "related_ids":["sentence-basics","particles-in-context"],"vocabulary_ids":["quiet","library"],"example_ids":["ex-library"],"lab_ids":["sentence-builder"],"references":[]
+  },
+  {
+    "id":"politeness-and-copula",
+    "title":{"en":"Politeness and the copula","zh":"礼貌表达与判断词"},
+    "created_at":"2026-12-01","updated_at":"2026-12-01",
+    "categories":["grammar"],"tags":["register","sentences"],"worlds":["expression","foundations"],
+    "summary":"Keep plain and polite predicate endings compatible rather than stacking alternative copulas.",
+    "blocks":[
+      {"type":"table","headers":["Style","Noun predicate","Verb predicate"],"rows":[["Plain","学生だ","読む"],["Polite","学生です","読みます"],["Plain past","学生だった","読んだ"],["Polite past","学生でした","読みました"]]},
+      {"type":"paragraph","text":"In a simple affirmative noun predicate, 学生だ is plain and 学生です is polite. They are alternative endings, so 学生だです is not a valid way to make the sentence polite."},
+      {"type":"paragraph","text":"A verb uses its own polite ending: 読みます, not 読むです. Adjectives behave differently: 高いです is a normal polite predicate. The choice of register depends on the relationship and situation."}
+    ],
+    "related_ids":["sentence-basics","verb-forms","adjectives-and-description"],"vocabulary_ids":["student","read"],"example_ids":["ex-student","ex-book"],"lab_ids":["grammar-operators","sentence-builder"],"references":[]
+  }
+]

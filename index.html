@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf5eb">
+  <title>JuggleJapan — Japanese, one pattern at a time.</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/" aria-label="JuggleJapan home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span><strong>JuggleJapan</strong><small>Japanese, one pattern at a time.</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#/">Home</a><a href="#/knowledge">Knowledge</a><a href="#/worlds">Worlds</a><a href="#/labs">Lab</a><a href="#/journal">Journal</a>
+      </nav>
+      <form id="search-form" role="search">
+        <label class="sr-only" for="search">Search the knowledge base</label>
+        <input id="search" type="search" placeholder="Search / 検索" autocomplete="off">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </header>
+  <div class="preferences-wrap">
+    <details class="preferences">
+      <summary>Reading preferences · 表示設定</summary>
+      <div id="preferences"></div>
+    </details>
+  </div>
+  <main id="app" class="container" tabindex="-1"><p>Loading your learning notebook…</p></main>
+  <footer class="site-footer"><div class="container">少しずつ、毎日。 <span>Little by little, every day.</span></div></footer>
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
