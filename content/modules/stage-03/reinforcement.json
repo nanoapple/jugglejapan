@@ -1,0 +1,167 @@
+{
+  "id": "j01-s003-reinforcement",
+  "stage_id": "j01-s003",
+  "kind": "reinforcement",
+  "core": true,
+  "title": {
+    "en": "The transformation machine",
+    "zh": "假名变换机"
+  },
+  "summary": "Dakuten as a function, both scripts, じ／ぢ and ず／づ, rendaku preview.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "vocabulary_ids": [
+    "shrink",
+    "continue",
+    "nosebleed",
+    "crescent-moon",
+    "fireworks",
+    "letter",
+    "origami",
+    "people",
+    "spring-breeze"
+  ],
+  "related_knowledge_ids": [
+    "rendaku-sequential-voicing",
+    "kana-writing-matrix"
+  ],
+  "lab_ids": [
+    "dakuten-transform"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Think of ゛ and ゜ as functions that take a kana and return a new one. They only accept inputs from four rows.",
+      "zh": "把 ゛ 和 ゜ 想成函数：输入一个假名，输出一个新假名。它们只接受四行的输入。"
+    },
+    {
+      "type": "formula",
+      "text": "voice(x) = x + ゛   for x in the か, さ, た, は rows\nsemi(x)  = x + ゜   for x in the は row only\n voice(か) = が,  voice(し) = じ,  voice(ほ) = ぼ,  semi(ほ) = ぽ"
+    },
+    {
+      "type": "callout",
+      "text": "A teaching model: the mapping of letters is exact, but the sounds are not a perfect pattern. し → じ is ji (not zi), ち → ぢ and つ → づ sound like じ and ず, and h → b is historical rather than a simple voicing of h.",
+      "zh": "教学模型：字形对应是精确的，但读音并不完全规整。し → じ 读 ji（不是 zi），ち → ぢ、つ → づ 读起来与 じ、ず 相同，h → b 来自历史音变，而非 h 的简单浊化。"
+    },
+    {
+      "type": "lab",
+      "id": "dakuten-transform"
+    },
+    {
+      "type": "heading",
+      "text": "Both scripts side by side"
+    },
+    {
+      "type": "kana-grid",
+      "script": "both",
+      "set": "voiced",
+      "controls": true
+    },
+    {
+      "type": "heading",
+      "text": "Tricky pairs · 易混淆"
+    },
+    {
+      "type": "kana-pairs",
+      "pairs": [
+        {
+          "chars": [
+            "じ",
+            "ぢ"
+          ],
+          "note": "Both are pronounced ji. Write じ almost always; use ぢ only when it continues a ち (ちぢむ, to shrink) or comes from ち in a compound (はなぢ, nosebleed).",
+          "zh": "两者都读 ji。几乎总是写 じ；只有接在 ち 后面（ちぢむ 缩小）或复合词里由 ち 浊化而来（はなぢ 鼻血）时才写 ぢ。"
+        },
+        {
+          "chars": [
+            "ず",
+            "づ"
+          ],
+          "note": "Both are pronounced zu. Write ず almost always; use づ only after a つ (つづく, to continue) or when it comes from つ in a compound (みかづき, crescent moon).",
+          "zh": "两者都读 zu。几乎总是写 ず；只有接在 つ 后面（つづく 继续）或复合词里由 つ 浊化而来（みかづき 月牙）时才写 づ。"
+        },
+        {
+          "chars": [
+            "ば",
+            "ぱ"
+          ],
+          "note": "Dots or circle? ば (ba) has two dots, ぱ (pa) a small circle. At small font sizes, look closely.",
+          "zh": "两点还是圆圈？ば（ba）是两点，ぱ（pa）是小圆圈。字小的时候要看仔细。"
+        },
+        {
+          "chars": [
+            "ブ",
+            "プ"
+          ],
+          "note": "Same check in katakana: ブ (bu) dots, プ (pu) circle. Common in loanwords such as プール (pool).",
+          "zh": "片假名同理：ブ（bu）两点，プ（pu）圆圈。外来词里很常见，如 プール（游泳池）。"
+        },
+        {
+          "chars": [
+            "シ",
+            "ジ",
+            "ツ",
+            "ヅ"
+          ],
+          "note": "The Stage 02 look-alikes keep their difference when voiced: ジ (ji) rises like シ, ヅ (zu) falls like ツ. ヅ is very rare; ズ is the usual katakana zu.",
+          "zh": "第 02 阶段的形近字加点后仍保持区别：ジ 像 シ 往上挑，ヅ 像 ツ 往下撇。ヅ 很少见，片假名 zu 通常写 ズ。"
+        },
+        {
+          "chars": [
+            "ソ",
+            "ゾ",
+            "ン"
+          ],
+          "note": "ソ becomes ゾ (zo). ン never takes a mark, which is one more way to tell it from ソ.",
+          "zh": "ソ 加点变成 ゾ（zo）。ン 永远不加符号，这也是区分它和 ソ 的方法。"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "shrink",
+        "continue",
+        "nosebleed",
+        "crescent-moon"
+      ],
+      "title": "Where ぢ and づ appear"
+    },
+    {
+      "type": "callout",
+      "text": "Typing tip: on a Japanese keyboard ji types じ and zu types ず. For ぢ type di, for づ type du.",
+      "zh": "输入小技巧：日语输入法里 ji 打出 じ、zu 打出 ず；ぢ 要打 di，づ 要打 du。"
+    },
+    {
+      "type": "heading",
+      "text": "Rendaku preview · 连浊预告"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dakuten also appear when words join. In many compounds the second word's first sound becomes voiced. You do not need to master this now; just notice it when you see it.",
+      "zh": "单词组合时也会出现濁点：很多复合词中，后一个词的第一个音会变浊。现在不需要掌握，看到时留意即可。"
+    },
+    {
+      "type": "knowledge",
+      "id": "rendaku-sequential-voicing"
+    },
+    {
+      "type": "heading",
+      "text": "Quick recall"
+    },
+    {
+      "type": "quiz",
+      "mode": "kana-voice",
+      "title": "Add the mark",
+      "count": 10,
+      "script": "hiragana"
+    },
+    {
+      "type": "quiz",
+      "mode": "hira-kata",
+      "title": "Find the katakana partner (voiced)",
+      "count": 10,
+      "set": "voiced"
+    }
+  ]
+}

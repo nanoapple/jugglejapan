@@ -863,5 +863,516 @@
       "explorer"
     ],
     "kanji": "上"
+  },
+  {
+    "id": "persimmon",
+    "japanese": "かき",
+    "reading": "かき",
+    "romaji": "kaki",
+    "english": "Persimmon",
+    "chinese": "柿子",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "柿",
+    "note": "Compare かぎ (key): one ゛ changes the word."
+  },
+  {
+    "id": "key",
+    "japanese": "かぎ",
+    "reading": "かぎ",
+    "romaji": "kagi",
+    "english": "Key",
+    "chinese": "钥匙",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "鍵",
+    "note": "Compare かき (persimmon)."
+  },
+  {
+    "id": "weather",
+    "japanese": "てんき",
+    "reading": "てんき",
+    "romaji": "tenki",
+    "english": "Weather",
+    "chinese": "天气",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "天気",
+    "note": "Compare でんき (electricity)."
+  },
+  {
+    "id": "electricity",
+    "japanese": "でんき",
+    "reading": "でんき",
+    "romaji": "denki",
+    "english": "Electricity; electric light",
+    "chinese": "电；电灯",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "電気",
+    "note": "Also used for the lights in a room: でんきを つける (turn on the light). Compare てんき (weather)."
+  },
+  {
+    "id": "lid",
+    "japanese": "ふた",
+    "reading": "ふた",
+    "romaji": "futa",
+    "english": "Lid",
+    "chinese": "盖子",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "蓋",
+    "note": "Compare ぶた (pig)."
+  },
+  {
+    "id": "pig",
+    "japanese": "ぶた",
+    "reading": "ぶた",
+    "romaji": "buta",
+    "english": "Pig; pork",
+    "chinese": "猪；猪肉",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "豚",
+    "note": "Compare ふた (lid). ぶたにく is pork."
+  },
+  {
+    "id": "bread",
+    "japanese": "パン",
+    "reading": "パン",
+    "romaji": "pan",
+    "english": "Bread",
+    "chinese": "面包",
+    "worlds": [
+      "explorer"
+    ],
+    "note": "From Portuguese pão, one of the oldest loanwords in Japanese."
+  },
+  {
+    "id": "fireworks",
+    "japanese": "はなび",
+    "reading": "はなび",
+    "romaji": "hanabi",
+    "english": "Fireworks",
+    "chinese": "烟花",
+    "worlds": [
+      "explorer",
+      "inner-voice"
+    ],
+    "kanji": "花火",
+    "note": "はな (flower) + ひ (fire) → はなび: ひ is voiced to び (rendaku)."
+  },
+  {
+    "id": "letter",
+    "japanese": "てがみ",
+    "reading": "てがみ",
+    "romaji": "tegami",
+    "english": "Letter (mail)",
+    "chinese": "信",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "手紙",
+    "note": "て (hand) + かみ (paper) → てがみ (rendaku). Not toilet paper, as 手紙 means in Chinese."
+  },
+  {
+    "id": "origami",
+    "japanese": "おりがみ",
+    "reading": "おりがみ",
+    "romaji": "origami",
+    "english": "Origami; folding paper",
+    "chinese": "折纸",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "折り紙",
+    "note": "おり (folding) + かみ (paper) → おりがみ (rendaku)."
+  },
+  {
+    "id": "nosebleed",
+    "japanese": "はなぢ",
+    "reading": "はなぢ",
+    "romaji": "hanaji",
+    "english": "Nosebleed",
+    "chinese": "鼻血",
+    "worlds": [
+      "manga"
+    ],
+    "kanji": "鼻血",
+    "note": "はな (nose) + ち (blood) → はなぢ, written with ぢ because it comes from ち. A classic manga gag for being flustered."
+  },
+  {
+    "id": "crescent-moon",
+    "japanese": "みかづき",
+    "reading": "みかづき",
+    "romaji": "mikazuki",
+    "english": "Crescent moon",
+    "chinese": "月牙；新月",
+    "worlds": [
+      "manga",
+      "inner-voice"
+    ],
+    "kanji": "三日月",
+    "note": "みか (third day) + つき (moon) → みかづき, written with づ because it comes from つ."
+  },
+  {
+    "id": "people",
+    "japanese": "ひとびと",
+    "reading": "ひとびと",
+    "romaji": "hitobito",
+    "english": "People",
+    "chinese": "人们",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "人々",
+    "note": "ひと + ひと → ひとびと: the repeated part is voiced. 々 repeats the previous kanji."
+  },
+  {
+    "id": "spring-breeze",
+    "japanese": "はるかぜ",
+    "reading": "はるかぜ",
+    "romaji": "harukaze",
+    "english": "Spring breeze",
+    "chinese": "春风",
+    "worlds": [
+      "inner-voice"
+    ],
+    "kanji": "春風",
+    "note": "No rendaku: かぜ already contains a voiced sound (ぜ), so its か stays か (Lyman's law, a strong tendency)."
+  },
+  {
+    "id": "shrink",
+    "japanese": "ちぢむ",
+    "reading": "ちぢむ",
+    "romaji": "chijimu",
+    "english": "To shrink",
+    "chinese": "缩小；缩水",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "縮む",
+    "note": "ち followed by its own voiced form, so it is written ぢ, not じ."
+  },
+  {
+    "id": "continue",
+    "japanese": "つづく",
+    "reading": "つづく",
+    "romaji": "tsuzuku",
+    "english": "To continue",
+    "chinese": "继续",
+    "worlds": [
+      "manga",
+      "explorer"
+    ],
+    "kanji": "続く",
+    "note": "つ followed by its own voiced form, so it is written づ. つづく is the “to be continued” at the end of a manga chapter or episode."
+  },
+  {
+    "id": "meal-rice",
+    "japanese": "ごはん",
+    "reading": "ごはん",
+    "romaji": "gohan",
+    "english": "Cooked rice; meal",
+    "chinese": "米饭；饭",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "ご飯",
+    "note": "Both cooked rice and a meal in general: あさごはん is breakfast."
+  },
+  {
+    "id": "map",
+    "japanese": "ちず",
+    "reading": "ちず",
+    "romaji": "chizu",
+    "english": "Map",
+    "chinese": "地图",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "地図"
+  },
+  {
+    "id": "bag",
+    "japanese": "かばん",
+    "reading": "かばん",
+    "romaji": "kaban",
+    "english": "Bag",
+    "chinese": "包",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "鞄"
+  },
+  {
+    "id": "entrance",
+    "japanese": "いりぐち",
+    "reading": "いりぐち",
+    "romaji": "iriguchi",
+    "english": "Entrance",
+    "chinese": "入口",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "入口",
+    "note": "いり (entering) + くち (mouth) → いりぐち (rendaku)."
+  },
+  {
+    "id": "exit",
+    "japanese": "でぐち",
+    "reading": "でぐち",
+    "romaji": "deguchi",
+    "english": "Exit",
+    "chinese": "出口",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "出口",
+    "note": "で (going out) + くち (mouth) → でぐち (rendaku)."
+  },
+  {
+    "id": "bank",
+    "japanese": "ぎんこう",
+    "reading": "ぎんこう",
+    "romaji": "ginkou",
+    "english": "Bank",
+    "chinese": "银行",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "銀行",
+    "note": "こう is a long o sound (Stage 04)."
+  },
+  {
+    "id": "building",
+    "japanese": "ビル",
+    "reading": "ビル",
+    "romaji": "biru",
+    "english": "Building (multi-storey)",
+    "chinese": "大楼",
+    "worlds": [
+      "explorer"
+    ],
+    "note": "Short for ビルディング. Not the English name Bill, and not beer (ビール)."
+  },
+  {
+    "id": "sightseeing-guide",
+    "japanese": "ガイド",
+    "reading": "ガイド",
+    "romaji": "gaido",
+    "english": "Guide",
+    "chinese": "导游；指南",
+    "worlds": [
+      "explorer"
+    ],
+    "note": "A tour guide or a guidebook (ガイドブック)."
+  },
+  {
+    "id": "dokidoki",
+    "japanese": "ドキドキ",
+    "reading": "ドキドキ",
+    "romaji": "dokidoki",
+    "english": "Heart pounding (nerves, excitement, a crush)",
+    "chinese": "心怦怦跳",
+    "worlds": [
+      "manga",
+      "inner-voice"
+    ],
+    "note": "Onomatopoeia; also written どきどき. Used in everyday speech too: ドキドキする."
+  },
+  {
+    "id": "kirakira",
+    "japanese": "キラキラ",
+    "reading": "キラキラ",
+    "romaji": "kirakira",
+    "english": "Twinkling, sparkling (pleasantly)",
+    "chinese": "闪闪发光",
+    "worlds": [
+      "manga"
+    ],
+    "note": "Onomatopoeia (mimetic word). Stars, eyes, a hopeful mood."
+  },
+  {
+    "id": "giragira",
+    "japanese": "ギラギラ",
+    "reading": "ギラギラ",
+    "romaji": "giragira",
+    "english": "Glaring, blazing (harsh or intense)",
+    "chinese": "刺眼地闪耀；目露凶光",
+    "worlds": [
+      "manga"
+    ],
+    "note": "The voiced partner of キラキラ: a burning sun, or eyes full of ambition. Stronger and less pleasant."
+  },
+  {
+    "id": "korokoro",
+    "japanese": "コロコロ",
+    "reading": "コロコロ",
+    "romaji": "korokoro",
+    "english": "Rolling lightly (something small)",
+    "chinese": "骨碌碌（小东西滚动）",
+    "worlds": [
+      "manga"
+    ],
+    "note": "Onomatopoeia: a marble or acorn rolling. Also something round and cute."
+  },
+  {
+    "id": "gorogoro",
+    "japanese": "ゴロゴロ",
+    "reading": "ゴロゴロ",
+    "romaji": "gorogoro",
+    "english": "Rumbling; rolling heavily; lazing around",
+    "chinese": "轰隆隆；（重物）滚动；懒洋洋躺着",
+    "worlds": [
+      "manga",
+      "inner-voice"
+    ],
+    "note": "The voiced partner of コロコロ: rocks rolling, thunder rumbling, or lying around at home doing nothing (casual)."
+  },
+  {
+    "id": "sarasara",
+    "japanese": "サラサラ",
+    "reading": "サラサラ",
+    "romaji": "sarasara",
+    "english": "Smooth and dry; flowing lightly",
+    "chinese": "柔顺；潺潺",
+    "worlds": [
+      "manga"
+    ],
+    "note": "Silky hair, dry sand, a gently flowing stream."
+  },
+  {
+    "id": "zarazara",
+    "japanese": "ザラザラ",
+    "reading": "ザラザラ",
+    "romaji": "zarazara",
+    "english": "Rough, gritty",
+    "chinese": "粗糙；沙沙的",
+    "worlds": [
+      "manga"
+    ],
+    "note": "The voiced partner of サラサラ: sandpaper, a dusty floor."
+  },
+  {
+    "id": "pikapika",
+    "japanese": "ピカピカ",
+    "reading": "ピカピカ",
+    "romaji": "pikapika",
+    "english": "Shiny, sparkling clean; flashing",
+    "chinese": "亮晶晶；闪烁",
+    "worlds": [
+      "manga",
+      "explorer"
+    ],
+    "note": "A brand-new or freshly cleaned thing; also lightning flashing. ぴかぴか in hiragana is common too."
+  },
+  {
+    "id": "gogogo",
+    "japanese": "ゴゴゴ",
+    "reading": "ゴゴゴ",
+    "romaji": "gogogo",
+    "english": "Menacing rumble (manga sound effect)",
+    "chinese": "轰轰轰（漫画音效）",
+    "worlds": [
+      "manga"
+    ],
+    "note": "Manga-specific sound effect for a looming threat or a scary aura. Often drawn as ゴゴゴゴ. Not used in normal conversation."
+  },
+  {
+    "id": "genki",
+    "japanese": "げんき",
+    "reading": "げんき",
+    "romaji": "genki",
+    "english": "Well; energetic; lively",
+    "chinese": "精神；健康",
+    "worlds": [
+      "inner-voice"
+    ],
+    "kanji": "元気",
+    "note": "げんき？ (casual) is “how are you?” between friends; げんきが ない means feeling low."
+  },
+  {
+    "id": "mood",
+    "japanese": "きぶん",
+    "reading": "きぶん",
+    "romaji": "kibun",
+    "english": "Mood; how you feel",
+    "chinese": "心情；身体感觉",
+    "worlds": [
+      "inner-voice"
+    ],
+    "kanji": "気分",
+    "note": "きぶんが いい (I feel good), きぶんが わるい (I feel unwell / in a bad mood)."
+  },
+  {
+    "id": "do-ones-best",
+    "japanese": "がんばる",
+    "reading": "がんばる",
+    "romaji": "ganbaru",
+    "english": "To do one's best; to hang in there",
+    "chinese": "努力；加油",
+    "worlds": [
+      "inner-voice",
+      "manga"
+    ],
+    "kanji": "頑張る",
+    "note": "A verb used for encouragement and self-talk."
+  },
+  {
+    "id": "all-right",
+    "japanese": "だいじょうぶ",
+    "reading": "だいじょうぶ",
+    "romaji": "daijoubu",
+    "english": "All right; OK; no problem",
+    "chinese": "没关系；没事",
+    "worlds": [
+      "inner-voice",
+      "explorer"
+    ],
+    "kanji": "大丈夫",
+    "note": "Asking (だいじょうぶ？) or reassuring (だいじょうぶ。). Also a polite “no thanks” in shops: だいじょうぶです."
+  },
+  {
+    "id": "pity",
+    "japanese": "ざんねん",
+    "reading": "ざんねん",
+    "romaji": "zannen",
+    "english": "What a pity; disappointing",
+    "chinese": "可惜；遗憾",
+    "worlds": [
+      "inner-voice"
+    ],
+    "kanji": "残念"
+  },
+  {
+    "id": "oneself",
+    "japanese": "じぶん",
+    "reading": "じぶん",
+    "romaji": "jibun",
+    "english": "Oneself; myself",
+    "chinese": "自己",
+    "worlds": [
+      "inner-voice"
+    ],
+    "kanji": "自分"
+  },
+  {
+    "id": "absent-minded",
+    "japanese": "ぼんやり",
+    "reading": "ぼんやり",
+    "romaji": "bon'yari",
+    "english": "Absent-minded; dazed; hazy",
+    "chinese": "发呆；模糊",
+    "worlds": [
+      "inner-voice"
+    ],
+    "note": "ぼんやりする: to space out. Also a blurry view or vague memory."
   }
 ]

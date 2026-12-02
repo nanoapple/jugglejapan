@@ -1,0 +1,101 @@
+{
+  "id": "j01-s003-w2-01",
+  "stage_id": "j01-s003",
+  "kind": "world",
+  "world": 2,
+  "sequence": 1,
+  "display_code": "W2.1",
+  "core": true,
+  "title": {
+    "en": "Voiced sound effects",
+    "zh": "浊音拟声词"
+  },
+  "summary": "キラキラ vs ギラギラ: dakuten make sounds heavier and rougher.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "vocabulary_ids": [
+    "kirakira",
+    "giragira",
+    "korokoro",
+    "gorogoro",
+    "sarasara",
+    "zarazara",
+    "dokidoki",
+    "pikapika",
+    "gogogo",
+    "continue"
+  ],
+  "register": "manga",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Manga are full of onomatopoeia, and dakuten change their feel. Original teaching examples, not quoted from any manga.",
+      "zh": "漫画里满是拟声拟态词，加上濁点感觉就变了。以下为原创教学例子，并非引用任何漫画。"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Clear · 清音",
+        "Voiced · 浊音",
+        "Feeling · 感觉"
+      ],
+      "rows": [
+        [
+          "キラキラ  twinkling",
+          "ギラギラ  glaring",
+          "light, pretty → harsh, intense"
+        ],
+        [
+          "コロコロ  small thing rolling",
+          "ゴロゴロ  heavy thing rolling, thunder",
+          "small → big and heavy"
+        ],
+        [
+          "サラサラ  smooth, silky",
+          "ザラザラ  rough, gritty",
+          "clean → rough"
+        ]
+      ]
+    },
+    {
+      "type": "formula",
+      "text": "voice(sound effect) ≈ bigger, heavier, rougher or less pleasant\n キラキラ → ギラギラ,  コロコロ → ゴロゴロ"
+    },
+    {
+      "type": "callout",
+      "text": "A simplified pattern, not a rule: it explains many pairs, but each word still has its own meaning. Learn each word in context.",
+      "zh": "这是简化的规律，不是定律：能解释很多成对的词，但每个词仍有自己的意思，要结合语境学习。"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "kirakira",
+        "giragira",
+        "korokoro",
+        "gorogoro",
+        "sarasara",
+        "zarazara"
+      ],
+      "title": "Pairs · 成对"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "dokidoki",
+        "pikapika",
+        "gogogo"
+      ],
+      "title": "Panel favourites · 常见音效"
+    },
+    {
+      "type": "callout",
+      "text": "Register: ドキドキ, キラキラ and ピカピカ are everyday words too. ゴゴゴ is a manga-only sound effect for a looming threat: you will see it drawn behind a character, but nobody says it in conversation.",
+      "zh": "语域：ドキドキ、キラキラ、ピカピカ 也是日常用语。ゴゴゴ 是漫画专用音效，表示逼近的威胁感：常画在角色身后，但日常对话里没人这么说。"
+    },
+    {
+      "type": "callout",
+      "text": "Sound effects are usually in katakana for impact; hiragana versions (どきどき) feel softer. And つづく at the end of a chapter means “to be continued”, spelled with づ.",
+      "zh": "拟声词常用片假名以增强冲击力；平假名写法（どきどき）感觉更柔和。章节末尾的 つづく 意为“未完待续”，用 づ 拼写。"
+    }
+  ]
+}

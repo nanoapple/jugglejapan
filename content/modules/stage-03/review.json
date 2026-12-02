@@ -1,0 +1,181 @@
+{
+  "id": "j01-s003-review",
+  "stage_id": "j01-s003",
+  "kind": "review",
+  "core": true,
+  "title": {
+    "en": "Voiced sounds check",
+    "zh": "浊音测评"
+  },
+  "summary": "Marks, recognition in both scripts, listening, tricky pairs and rendaku.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Repeat any check as often as you like. Scores are saved on this device only and never lock anything.",
+      "zh": "每项测评都可以反复做。分数只保存在本设备上，不会锁定任何内容。"
+    },
+    {
+      "type": "quiz",
+      "mode": "kana-voice",
+      "title": "Add ゛ or ゜ (hiragana)",
+      "count": 10,
+      "script": "hiragana"
+    },
+    {
+      "type": "quiz",
+      "mode": "kana-voice",
+      "title": "Add ゛ or ゜ (katakana)",
+      "count": 10,
+      "script": "katakana"
+    },
+    {
+      "type": "quiz",
+      "mode": "kana-romaji",
+      "title": "Recognise voiced hiragana",
+      "count": 10,
+      "script": "hiragana",
+      "set": "voiced"
+    },
+    {
+      "type": "quiz",
+      "mode": "kana-romaji",
+      "title": "Recognise voiced katakana",
+      "count": 10,
+      "script": "katakana",
+      "set": "voiced"
+    },
+    {
+      "type": "quiz",
+      "mode": "romaji-kana",
+      "title": "Choose the kana for the sound (all rows)",
+      "count": 10,
+      "script": "hiragana",
+      "set": "all"
+    },
+    {
+      "type": "quiz",
+      "mode": "kata-hira",
+      "title": "Katakana → hiragana (voiced)",
+      "count": 10,
+      "set": "voiced"
+    },
+    {
+      "type": "quiz",
+      "mode": "listen-kana",
+      "title": "Listen and choose",
+      "count": 8,
+      "script": "hiragana",
+      "set": "voiced"
+    },
+    {
+      "type": "quiz",
+      "mode": "word-meaning",
+      "title": "What does this word mean?",
+      "count": 10,
+      "pool": "stage"
+    },
+    {
+      "type": "questions",
+      "title": "Think it through",
+      "items": [
+        {
+          "prompt": "Which rows can take ゛?",
+          "options": [
+            "か, さ, た, は",
+            "か, な, ま, ら",
+            "Every row"
+          ],
+          "answer": 0,
+          "explain": "Only the k, s, t and h rows take dakuten."
+        },
+        {
+          "prompt": "Which row can take ゜?",
+          "options": [
+            "か row",
+            "は row",
+            "た row"
+          ],
+          "answer": 1,
+          "explain": "Only は row: ぱ ぴ ぷ ぺ ぽ."
+        },
+        {
+          "prompt": "かき is a persimmon. What is かぎ?",
+          "options": [
+            "a key",
+            "oysters",
+            "writing"
+          ],
+          "answer": 0,
+          "explain": "One dakuten, a different word: かぎ means key."
+        },
+        {
+          "prompt": "How is ぢ usually pronounced?",
+          "options": [
+            "di",
+            "ji, the same as じ",
+            "chi"
+          ],
+          "answer": 1,
+          "explain": "In standard Japanese ぢ sounds like じ (ji)."
+        },
+        {
+          "prompt": "“To continue” is spelled…",
+          "options": [
+            "つずく",
+            "つづく"
+          ],
+          "answer": 1,
+          "explain": "つ followed by its own voiced form is written づ: つづく."
+        },
+        {
+          "prompt": "て (hand) + かみ (paper) gives…",
+          "options": [
+            "てかみ",
+            "てがみ",
+            "でかみ"
+          ],
+          "answer": 1,
+          "explain": "Rendaku voices the か of かみ: てがみ, a letter."
+        },
+        {
+          "prompt": "Why is it はるかぜ and not はるがぜ?",
+          "options": [
+            "かぜ already has a voiced sound",
+            "はる is a loanword",
+            "Rendaku only happens in katakana"
+          ],
+          "answer": 0,
+          "explain": "Rendaku usually does not happen when the second word already contains a voiced sound (Lyman's law, a strong tendency)."
+        },
+        {
+          "prompt": "Compared with コロコロ, ゴロゴロ suggests something…",
+          "options": [
+            "smaller and lighter",
+            "bigger and heavier",
+            "faster"
+          ],
+          "answer": 1,
+          "explain": "Voiced sound effects often feel bigger, heavier or rougher."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Active recall"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hide the romaji and read every cell aloud, in both scripts. Tap a kana to check yourself.",
+      "zh": "隐藏罗马音，平假名和片假名都逐个读出来。点按假名即可核对。"
+    },
+    {
+      "type": "kana-grid",
+      "script": "both",
+      "set": "voiced",
+      "controls": true,
+      "hide_romaji": true
+    }
+  ]
+}

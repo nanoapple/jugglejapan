@@ -66,6 +66,75 @@ export const kanaRows = [
   ["N (final)", ["ん", "ン", "n"], null, null, null, null],
 ];
 
+// Voiced (゛ dakuten) and semi-voiced (゜ handakuten) rows, with the basic row each comes from.
+// ぢ and づ are pronounced like じ and ず in standard Japanese; their romaji is marked with the
+// spelling (di/du) so quizzes and the grid can tell them apart.
+export const voicedKanaRows = [
+  ["G", ["が", "ガ", "ga"], ["ぎ", "ギ", "gi"], ["ぐ", "グ", "gu"], ["げ", "ゲ", "ge"], ["ご", "ゴ", "go"]],
+  ["Z", ["ざ", "ザ", "za"], ["じ", "ジ", "ji"], ["ず", "ズ", "zu"], ["ぜ", "ゼ", "ze"], ["ぞ", "ゾ", "zo"]],
+  ["D", ["だ", "ダ", "da"], ["ぢ", "ヂ", "ji (di)"], ["づ", "ヅ", "zu (du)"], ["で", "デ", "de"], ["ど", "ド", "do"]],
+  ["B", ["ば", "バ", "ba"], ["び", "ビ", "bi"], ["ぶ", "ブ", "bu"], ["べ", "ベ", "be"], ["ぼ", "ボ", "bo"]],
+  ["P", ["ぱ", "パ", "pa"], ["ぴ", "ピ", "pi"], ["ぷ", "プ", "pu"], ["ぺ", "ペ", "pe"], ["ぽ", "ポ", "po"]],
+];
+const voicingRules = [
+  { from: "K", to: "G", mark: "゛", rule: "k → g", note: "Same mouth position as k; the vocal cords vibrate.", zh: "口型与 k 相同，声带振动。" },
+  { from: "S", to: "Z", mark: "゛", rule: "s → z", note: "し becomes じ (ji), not zi.", zh: "し 变成 じ（ji），不是 zi。" },
+  { from: "T", to: "D", mark: "゛", rule: "t → d", note: "ち and つ become ぢ and づ, which sound the same as じ and ず.", zh: "ち、つ 变成 ぢ、づ，读音与 じ、ず 相同。" },
+  { from: "H", to: "B", mark: "゛", rule: "h → b", note: "Not a pure voicing of h: the h row once sounded closer to p, which explains b and p.", zh: "并非 h 的纯粹浊化：は行古时更接近 p 音，所以对应 b 和 p。" },
+  { from: "H", to: "P", mark: "゜", rule: "h → p", note: "Only the h row takes the small circle ゜.", zh: "只有 は行 能加圆圈 ゜。" },
+];
+
+function renderDakuten(root, { el }) {
+  const findRow = name => [...kanaRows, ...voicedKanaRows].find(([row]) => row === name).slice(1);
+  const tile = (cell, script, extra = "") => el("button", {
+    type: "button", className: `kana-tile ${extra}`, lang: "ja", "data-speak": cell[script], "data-sound": cell[2], "aria-label": `${cell[script]}, ${cell[2]}`,
+  }, cell[script]);
+  const scriptControl = selectControl(el, "Script", [["0", "Hiragana"], ["1", "Katakana"]]);
+  const scriptSelect = scriptControl.querySelector("select");
+  const picker = el("div", { className: "dakuten-picker", role: "group", "aria-label": "Choose a base kana" });
+  const result = el("div", { className: "dakuten-result", "aria-live": "polite" });
+  const table = el("div", {});
+  let chosen = ["K", 0];
+  const show = () => {
+    const script = Number(scriptSelect.value);
+    const [rowName, column] = chosen;
+    const base = findRow(rowName)[column];
+    const steps = voicingRules.filter(rule => rule.from === rowName).map(rule => ({ rule, cell: findRow(rule.to)[column] }));
+    result.replaceChildren(el("div", { className: "dakuten-chain" },
+      tile(base, script, "big"),
+      ...steps.flatMap(({ rule, cell }) => [
+        el("span", { className: "dakuten-arrow" }, `＋${rule.mark} →`),
+        tile(cell, script, "big"),
+      ])),
+    ...steps.map(({ rule, cell }) => el("p", {}, el("strong", {}, `${base[2]} → ${cell[2]} (${rule.rule}). `), rule.note, " ", el("span", { className: "translation-zh", lang: "zh-Hans" }, rule.zh))));
+    picker.querySelectorAll("button").forEach(button => {
+      const [r, c] = button.dataset.key.split(":");
+      button.textContent = findRow(r)[Number(c)][script];
+      button.setAttribute("aria-pressed", String(r === rowName && Number(c) === column));
+    });
+    table.replaceChildren(el("div", { className: "table-wrap" }, el("table", {},
+      el("caption", { textContent: "Every transformation at once" }),
+      el("thead", {}, el("tr", {}, ...["Rule", "Base", "", "Result"].map(text => el("th", { scope: "col", textContent: text })))),
+      el("tbody", {}, ...voicingRules.map(rule => el("tr", {},
+        el("th", { scope: "row", textContent: rule.rule }),
+        el("td", {}, ...findRow(rule.from).map(cell => tile(cell, script, "small"))),
+        el("td", { textContent: `＋${rule.mark}` }),
+        el("td", {}, ...findRow(rule.to).map(cell => tile(cell, script, "small")))))))));
+  };
+  for (const rowName of ["K", "S", "T", "H"]) {
+    picker.append(el("div", { className: "dakuten-row" }, el("span", { className: "meta" }, rowName),
+      ...findRow(rowName).map((cell, column) => {
+        const button = el("button", { type: "button", className: "small-button", lang: "ja", "data-key": `${rowName}:${column}` }, cell[0]);
+        button.addEventListener("click", () => { chosen = [rowName, column]; show(); });
+        return button;
+      })));
+  }
+  scriptSelect.addEventListener("change", show);
+  root.append(el("p", { className: "meta" }, "Pick a kana from the k, s, t or h rows to see what ゛ and ゜ do. Tap any result to hear it."),
+    el("div", { className: "lab-controls" }, scriptControl), picker, result, table);
+  show();
+}
+
 const operators = [
   { name: "Base", ja: "食べる", reading: "たべる", romaji: "taberu", en: "I eat / will eat.", zh: "我吃／會吃。", note: "V: the plain non-past form can refer to a habit or the future." },
   { name: "Negation", ja: "食べない", reading: "たべない", romaji: "tabenai", en: "I do not / will not eat.", zh: "我不吃。", note: "N(V): ない negates eating." },
@@ -288,6 +357,7 @@ export function renderLab(id, root, helpers) {
     "sentence-builder": renderBuilder,
     "verb-matrix": renderVerbMatrix,
     "grammar-operators": renderOperators,
+    "dakuten-transform": renderDakuten,
   };
   const renderer = Object.hasOwn(renderers, id) ? renderers[id] : undefined;
   if (!renderer) return false;

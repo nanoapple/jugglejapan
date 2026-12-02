@@ -417,6 +417,129 @@
       "references": []
     },
     {
+      "id": "rendaku-sequential-voicing",
+      "title": {
+        "en": "Rendaku: sequential voicing",
+        "zh": "连浊"
+      },
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02",
+      "categories": [
+        "writing"
+      ],
+      "tags": [
+        "kana",
+        "dakuten",
+        "rendaku",
+        "compounds"
+      ],
+      "worlds": [
+        "explorer",
+        "manga",
+        "inner-voice"
+      ],
+      "summary": "When two words join, the first sound of the second word is often voiced: て + かみ → てがみ.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rendaku (連濁) is a sound change in compound words: the first consonant of the second part often gains a dakuten. It is very common in native Japanese words and rare in loanwords.",
+          "zh": "连浊（連濁）是复合词中的音变：后一个词的第一个辅音常常变成浊音。日本本土词里很常见，外来词里很少见。"
+        },
+        {
+          "type": "formula",
+          "text": "A + B → A + voice(B)   when B is a native word starting with k, s, t or h\n て + かみ → てがみ    はな + ひ → はなび"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Parts",
+            "Compound",
+            "Reading",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "て + かみ",
+              "手紙",
+              "てがみ",
+              "letter (mail)"
+            ],
+            [
+              "はな + ひ",
+              "花火",
+              "はなび",
+              "fireworks"
+            ],
+            [
+              "おり + かみ",
+              "折り紙",
+              "おりがみ",
+              "origami"
+            ],
+            [
+              "いり + くち",
+              "入口",
+              "いりぐち",
+              "entrance"
+            ],
+            [
+              "で + くち",
+              "出口",
+              "でぐち",
+              "exit"
+            ],
+            [
+              "ひと + ひと",
+              "人々",
+              "ひとびと",
+              "people"
+            ],
+            [
+              "はな + ち",
+              "鼻血",
+              "はなぢ",
+              "nosebleed"
+            ],
+            [
+              "みか + つき",
+              "三日月",
+              "みかづき",
+              "crescent moon"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "A tendency, not a law. Rendaku usually does not happen when the second part already has a voiced sound (はる + かぜ → はるかぜ, not はるがぜ), and many compounds simply never voice. Learn each word's reading; use the pattern to recognise words, not to predict them with certainty.",
+          "zh": "这是倾向而不是定律。后一部分已含浊音时一般不连浊（はる + かぜ → はるかぜ，不是 はるがぜ），也有很多复合词从不连浊。每个词的读音要单独记；规律用来识别，而不是百分之百预测。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Spelling: when the voiced sound comes from ち or つ, it is written ぢ or づ (はなぢ, みかづき). Modern spelling rules write a few words with じ or ず where the compound is no longer felt, such as いなずま (lightning).",
+          "zh": "拼写：由 ち、つ 浊化而来时写作 ぢ、づ（はなぢ、みかづき）。现代假名用法中，一些已不再被视为复合词的词写作 じ、ず，如 いなずま（闪电）。"
+        }
+      ],
+      "related_ids": [
+        "kana-writing-matrix"
+      ],
+      "vocabulary_ids": [
+        "letter",
+        "fireworks",
+        "origami",
+        "entrance",
+        "exit",
+        "people",
+        "nosebleed",
+        "crescent-moon",
+        "spring-breeze"
+      ],
+      "example_ids": [],
+      "lab_ids": [
+        "dakuten-transform"
+      ],
+      "references": []
+    },
+    {
       "id": "sentence-basics",
       "title": {
         "en": "Basic Japanese Sentence Structure",
@@ -783,6 +906,32 @@
       "kanji": "上"
     },
     {
+      "id": "absent-minded",
+      "japanese": "ぼんやり",
+      "reading": "ぼんやり",
+      "romaji": "bon'yari",
+      "english": "Absent-minded; dazed; hazy",
+      "chinese": "发呆；模糊",
+      "worlds": [
+        "inner-voice"
+      ],
+      "note": "ぼんやりする: to space out. Also a blurry view or vague memory."
+    },
+    {
+      "id": "all-right",
+      "japanese": "だいじょうぶ",
+      "reading": "だいじょうぶ",
+      "romaji": "daijoubu",
+      "english": "All right; OK; no problem",
+      "chinese": "没关系；没事",
+      "worlds": [
+        "inner-voice",
+        "explorer"
+      ],
+      "kanji": "大丈夫",
+      "note": "Asking (だいじょうぶ？) or reassuring (だいじょうぶ。). Also a polite “no thanks” in shops: だいじょうぶです."
+    },
+    {
       "id": "anime",
       "japanese": "アニメ",
       "reading": "アニメ",
@@ -806,6 +955,31 @@
       ]
     },
     {
+      "id": "bag",
+      "japanese": "かばん",
+      "reading": "かばん",
+      "romaji": "kaban",
+      "english": "Bag",
+      "chinese": "包",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "鞄"
+    },
+    {
+      "id": "bank",
+      "japanese": "ぎんこう",
+      "reading": "ぎんこう",
+      "romaji": "ginkou",
+      "english": "Bank",
+      "chinese": "银行",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "銀行",
+      "note": "こう is a long o sound (Stage 04)."
+    },
+    {
       "id": "blue",
       "japanese": "あお",
       "reading": "あお",
@@ -827,6 +1001,30 @@
       "worlds": [
         "explorer"
       ]
+    },
+    {
+      "id": "bread",
+      "japanese": "パン",
+      "reading": "パン",
+      "romaji": "pan",
+      "english": "Bread",
+      "chinese": "面包",
+      "worlds": [
+        "explorer"
+      ],
+      "note": "From Portuguese pão, one of the oldest loanwords in Japanese."
+    },
+    {
+      "id": "building",
+      "japanese": "ビル",
+      "reading": "ビル",
+      "romaji": "biru",
+      "english": "Building (multi-storey)",
+      "chinese": "大楼",
+      "worlds": [
+        "explorer"
+      ],
+      "note": "Short for ビルディング. Not the English name Bill, and not beer (ビール)."
     },
     {
       "id": "bus",
@@ -888,6 +1086,34 @@
       "note": "A favourite word in adventure stories: a trusted member of your group."
     },
     {
+      "id": "continue",
+      "japanese": "つづく",
+      "reading": "つづく",
+      "romaji": "tsuzuku",
+      "english": "To continue",
+      "chinese": "继续",
+      "worlds": [
+        "manga",
+        "explorer"
+      ],
+      "kanji": "続く",
+      "note": "つ followed by its own voiced form, so it is written づ. つづく is the “to be continued” at the end of a manga chapter or episode."
+    },
+    {
+      "id": "crescent-moon",
+      "japanese": "みかづき",
+      "reading": "みかづき",
+      "romaji": "mikazuki",
+      "english": "Crescent moon",
+      "chinese": "月牙；新月",
+      "worlds": [
+        "manga",
+        "inner-voice"
+      ],
+      "kanji": "三日月",
+      "note": "みか (third day) + つき (moon) → みかづき, written with づ because it comes from つ."
+    },
+    {
       "id": "dinner",
       "japanese": "晩ご飯",
       "reading": "ばんごはん",
@@ -897,6 +1123,20 @@
       "worlds": [
         "explorer"
       ]
+    },
+    {
+      "id": "do-ones-best",
+      "japanese": "がんばる",
+      "reading": "がんばる",
+      "romaji": "ganbaru",
+      "english": "To do one's best; to hang in there",
+      "chinese": "努力；加油",
+      "worlds": [
+        "inner-voice",
+        "manga"
+      ],
+      "kanji": "頑張る",
+      "note": "A verb used for encouragement and self-talk."
     },
     {
       "id": "dog",
@@ -909,6 +1149,19 @@
         "explorer"
       ],
       "kanji": "犬"
+    },
+    {
+      "id": "dokidoki",
+      "japanese": "ドキドキ",
+      "reading": "ドキドキ",
+      "romaji": "dokidoki",
+      "english": "Heart pounding (nerves, excitement, a crush)",
+      "chinese": "心怦怦跳",
+      "worlds": [
+        "manga",
+        "inner-voice"
+      ],
+      "note": "Onomatopoeia; also written どきどき. Used in everyday speech too: ドキドキする."
     },
     {
       "id": "drama",
@@ -947,6 +1200,32 @@
       ]
     },
     {
+      "id": "electricity",
+      "japanese": "でんき",
+      "reading": "でんき",
+      "romaji": "denki",
+      "english": "Electricity; electric light",
+      "chinese": "电；电灯",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "電気",
+      "note": "Also used for the lights in a room: でんきを つける (turn on the light). Compare てんき (weather)."
+    },
+    {
+      "id": "entrance",
+      "japanese": "いりぐち",
+      "reading": "いりぐち",
+      "romaji": "iriguchi",
+      "english": "Entrance",
+      "chinese": "入口",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "入口",
+      "note": "いり (entering) + くち (mouth) → いりぐち (rendaku)."
+    },
+    {
       "id": "every-week",
       "japanese": "毎週",
       "reading": "まいしゅう",
@@ -956,6 +1235,19 @@
       "worlds": [
         "explorer"
       ]
+    },
+    {
+      "id": "exit",
+      "japanese": "でぐち",
+      "reading": "でぐち",
+      "romaji": "deguchi",
+      "english": "Exit",
+      "chinese": "出口",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "出口",
+      "note": "で (going out) + くち (mouth) → でぐち (rendaku)."
     },
     {
       "id": "face",
@@ -979,6 +1271,20 @@
       "worlds": [
         "explorer"
       ]
+    },
+    {
+      "id": "fireworks",
+      "japanese": "はなび",
+      "reading": "はなび",
+      "romaji": "hanabi",
+      "english": "Fireworks",
+      "chinese": "烟花",
+      "worlds": [
+        "explorer",
+        "inner-voice"
+      ],
+      "kanji": "花火",
+      "note": "はな (flower) + ひ (fire) → はなび: ひ is voiced to び (rendaku)."
     },
     {
       "id": "flower",
@@ -1016,6 +1322,56 @@
       ],
       "kanji": "楽しい",
       "note": "Describes an enjoyable experience; うれしい describes being glad."
+    },
+    {
+      "id": "genki",
+      "japanese": "げんき",
+      "reading": "げんき",
+      "romaji": "genki",
+      "english": "Well; energetic; lively",
+      "chinese": "精神；健康",
+      "worlds": [
+        "inner-voice"
+      ],
+      "kanji": "元気",
+      "note": "げんき？ (casual) is “how are you?” between friends; げんきが ない means feeling low."
+    },
+    {
+      "id": "giragira",
+      "japanese": "ギラギラ",
+      "reading": "ギラギラ",
+      "romaji": "giragira",
+      "english": "Glaring, blazing (harsh or intense)",
+      "chinese": "刺眼地闪耀；目露凶光",
+      "worlds": [
+        "manga"
+      ],
+      "note": "The voiced partner of キラキラ: a burning sun, or eyes full of ambition. Stronger and less pleasant."
+    },
+    {
+      "id": "gogogo",
+      "japanese": "ゴゴゴ",
+      "reading": "ゴゴゴ",
+      "romaji": "gogogo",
+      "english": "Menacing rumble (manga sound effect)",
+      "chinese": "轰轰轰（漫画音效）",
+      "worlds": [
+        "manga"
+      ],
+      "note": "Manga-specific sound effect for a looming threat or a scary aura. Often drawn as ゴゴゴゴ. Not used in normal conversation."
+    },
+    {
+      "id": "gorogoro",
+      "japanese": "ゴロゴロ",
+      "reading": "ゴロゴロ",
+      "romaji": "gorogoro",
+      "english": "Rumbling; rolling heavily; lazing around",
+      "chinese": "轰隆隆；（重物）滚动；懒洋洋躺着",
+      "worlds": [
+        "manga",
+        "inner-voice"
+      ],
+      "note": "The voiced partner of コロコロ: rocks rolling, thunder rumbling, or lying around at home doing nothing (casual)."
     },
     {
       "id": "happy",
@@ -1091,6 +1447,43 @@
       ]
     },
     {
+      "id": "key",
+      "japanese": "かぎ",
+      "reading": "かぎ",
+      "romaji": "kagi",
+      "english": "Key",
+      "chinese": "钥匙",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "鍵",
+      "note": "Compare かき (persimmon)."
+    },
+    {
+      "id": "kirakira",
+      "japanese": "キラキラ",
+      "reading": "キラキラ",
+      "romaji": "kirakira",
+      "english": "Twinkling, sparkling (pleasantly)",
+      "chinese": "闪闪发光",
+      "worlds": [
+        "manga"
+      ],
+      "note": "Onomatopoeia (mimetic word). Stars, eyes, a hopeful mood."
+    },
+    {
+      "id": "korokoro",
+      "japanese": "コロコロ",
+      "reading": "コロコロ",
+      "romaji": "korokoro",
+      "english": "Rolling lightly (something small)",
+      "chinese": "骨碌碌（小东西滚动）",
+      "worlds": [
+        "manga"
+      ],
+      "note": "Onomatopoeia: a marble or acorn rolling. Also something round and cute."
+    },
+    {
       "id": "last-week",
       "japanese": "先週",
       "reading": "せんしゅう",
@@ -1102,6 +1495,19 @@
       ]
     },
     {
+      "id": "letter",
+      "japanese": "てがみ",
+      "reading": "てがみ",
+      "romaji": "tegami",
+      "english": "Letter (mail)",
+      "chinese": "信",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "手紙",
+      "note": "て (hand) + かみ (paper) → てがみ (rendaku). Not toilet paper, as 手紙 means in Chinese."
+    },
+    {
       "id": "library",
       "japanese": "図書館",
       "reading": "としょかん",
@@ -1111,6 +1517,19 @@
       "worlds": [
         "explorer"
       ]
+    },
+    {
+      "id": "lid",
+      "japanese": "ふた",
+      "reading": "ふた",
+      "romaji": "futa",
+      "english": "Lid",
+      "chinese": "盖子",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "蓋",
+      "note": "Compare ぶた (pig)."
     },
     {
       "id": "like",
@@ -1175,6 +1594,31 @@
       "note": "Often written in katakana or as 漫画."
     },
     {
+      "id": "map",
+      "japanese": "ちず",
+      "reading": "ちず",
+      "romaji": "chizu",
+      "english": "Map",
+      "chinese": "地图",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "地図"
+    },
+    {
+      "id": "meal-rice",
+      "japanese": "ごはん",
+      "reading": "ごはん",
+      "romaji": "gohan",
+      "english": "Cooked rice; meal",
+      "chinese": "米饭；饭",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "ご飯",
+      "note": "Both cooked rice and a meal in general: あさごはん is breakfast."
+    },
+    {
       "id": "melody",
       "japanese": "メロディー",
       "reading": "メロディー",
@@ -1197,6 +1641,19 @@
       ]
     },
     {
+      "id": "mood",
+      "japanese": "きぶん",
+      "reading": "きぶん",
+      "romaji": "kibun",
+      "english": "Mood; how you feel",
+      "chinese": "心情；身体感觉",
+      "worlds": [
+        "inner-voice"
+      ],
+      "kanji": "気分",
+      "note": "きぶんが いい (I feel good), きぶんが わるい (I feel unwell / in a bad mood)."
+    },
+    {
       "id": "next-week",
       "japanese": "来週",
       "reading": "らいしゅう",
@@ -1206,6 +1663,108 @@
       "worlds": [
         "explorer"
       ]
+    },
+    {
+      "id": "nosebleed",
+      "japanese": "はなぢ",
+      "reading": "はなぢ",
+      "romaji": "hanaji",
+      "english": "Nosebleed",
+      "chinese": "鼻血",
+      "worlds": [
+        "manga"
+      ],
+      "kanji": "鼻血",
+      "note": "はな (nose) + ち (blood) → はなぢ, written with ぢ because it comes from ち. A classic manga gag for being flustered."
+    },
+    {
+      "id": "oneself",
+      "japanese": "じぶん",
+      "reading": "じぶん",
+      "romaji": "jibun",
+      "english": "Oneself; myself",
+      "chinese": "自己",
+      "worlds": [
+        "inner-voice"
+      ],
+      "kanji": "自分"
+    },
+    {
+      "id": "origami",
+      "japanese": "おりがみ",
+      "reading": "おりがみ",
+      "romaji": "origami",
+      "english": "Origami; folding paper",
+      "chinese": "折纸",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "折り紙",
+      "note": "おり (folding) + かみ (paper) → おりがみ (rendaku)."
+    },
+    {
+      "id": "people",
+      "japanese": "ひとびと",
+      "reading": "ひとびと",
+      "romaji": "hitobito",
+      "english": "People",
+      "chinese": "人们",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "人々",
+      "note": "ひと + ひと → ひとびと: the repeated part is voiced. 々 repeats the previous kanji."
+    },
+    {
+      "id": "persimmon",
+      "japanese": "かき",
+      "reading": "かき",
+      "romaji": "kaki",
+      "english": "Persimmon",
+      "chinese": "柿子",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "柿",
+      "note": "Compare かぎ (key): one ゛ changes the word."
+    },
+    {
+      "id": "pig",
+      "japanese": "ぶた",
+      "reading": "ぶた",
+      "romaji": "buta",
+      "english": "Pig; pork",
+      "chinese": "猪；猪肉",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "豚",
+      "note": "Compare ふた (lid). ぶたにく is pork."
+    },
+    {
+      "id": "pikapika",
+      "japanese": "ピカピカ",
+      "reading": "ピカピカ",
+      "romaji": "pikapika",
+      "english": "Shiny, sparkling clean; flashing",
+      "chinese": "亮晶晶；闪烁",
+      "worlds": [
+        "manga",
+        "explorer"
+      ],
+      "note": "A brand-new or freshly cleaned thing; also lightning flashing. ぴかぴか in hiragana is common too."
+    },
+    {
+      "id": "pity",
+      "japanese": "ざんねん",
+      "reading": "ざんねん",
+      "romaji": "zannen",
+      "english": "What a pity; disappointing",
+      "chinese": "可惜；遗憾",
+      "worlds": [
+        "inner-voice"
+      ],
+      "kanji": "残念"
     },
     {
       "id": "power",
@@ -1304,6 +1863,18 @@
       "note": "An い-adjective (Stage 18)."
     },
     {
+      "id": "sarasara",
+      "japanese": "サラサラ",
+      "reading": "サラサラ",
+      "romaji": "sarasara",
+      "english": "Smooth and dry; flowing lightly",
+      "chinese": "柔顺；潺潺",
+      "worlds": [
+        "manga"
+      ],
+      "note": "Silky hair, dry sand, a gently flowing stream."
+    },
+    {
       "id": "saturday",
       "japanese": "土曜日",
       "reading": "どようび",
@@ -1324,6 +1895,31 @@
       "worlds": [
         "explorer"
       ]
+    },
+    {
+      "id": "shrink",
+      "japanese": "ちぢむ",
+      "reading": "ちぢむ",
+      "romaji": "chijimu",
+      "english": "To shrink",
+      "chinese": "缩小；缩水",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "縮む",
+      "note": "ち followed by its own voiced form, so it is written ぢ, not じ."
+    },
+    {
+      "id": "sightseeing-guide",
+      "japanese": "ガイド",
+      "reading": "ガイド",
+      "romaji": "gaido",
+      "english": "Guide",
+      "chinese": "导游；指南",
+      "worlds": [
+        "explorer"
+      ],
+      "note": "A tour guide or a guidebook (ガイドブック)."
     },
     {
       "id": "sky",
@@ -1360,6 +1956,19 @@
         "inner-voice",
         "explorer"
       ]
+    },
+    {
+      "id": "spring-breeze",
+      "japanese": "はるかぜ",
+      "reading": "はるかぜ",
+      "romaji": "harukaze",
+      "english": "Spring breeze",
+      "chinese": "春风",
+      "worlds": [
+        "inner-voice"
+      ],
+      "kanji": "春風",
+      "note": "No rendaku: かぜ already contains a voiced sound (ぜ), so its か stays か (Lyman's law, a strong tendency)."
     },
     {
       "id": "star",
@@ -1581,6 +2190,19 @@
       "kanji": "水"
     },
     {
+      "id": "weather",
+      "japanese": "てんき",
+      "reading": "てんき",
+      "romaji": "tenki",
+      "english": "Weather",
+      "chinese": "天气",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "天気",
+      "note": "Compare でんき (electricity)."
+    },
+    {
       "id": "wednesday",
       "japanese": "水曜日",
       "reading": "すいようび",
@@ -1634,6 +2256,18 @@
       "worlds": [
         "explorer"
       ]
+    },
+    {
+      "id": "zarazara",
+      "japanese": "ザラザラ",
+      "reading": "ザラザラ",
+      "romaji": "zarazara",
+      "english": "Rough, gritty",
+      "chinese": "粗糙；沙沙的",
+      "worlds": [
+        "manga"
+      ],
+      "note": "The voiced partner of サラサラ: sandpaper, a dusty floor."
     }
   ],
   "examples": [
@@ -3013,6 +3647,749 @@
       ]
     },
     {
+      "id": "j01-s003-initial",
+      "stage_id": "j01-s003",
+      "kind": "initial",
+      "core": true,
+      "title": {
+        "en": "Two small marks, new sounds",
+        "zh": "两个小符号，一组新音"
+      },
+      "summary": "゛ voices k, s, t, h; ゜ turns h into p.",
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02",
+      "vocabulary_ids": [
+        "persimmon",
+        "key",
+        "weather",
+        "electricity",
+        "lid",
+        "pig",
+        "bread"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You already know 46 sounds. Two small marks at the top right of a kana add 25 more. The two dots ゛ (dakuten, 濁点) make a sound voiced; the small circle ゜ (handakuten, 半濁点) turns the h row into p.",
+          "zh": "你已经会 46 个基本音。在假名右上角加两个小符号，就多出 25 个音。两点 ゛（濁点）使声音变浊；小圆圈 ゜（半濁点）把 は行 变成 p。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Mark · 符号",
+            "Rows · 行",
+            "Change · 变化",
+            "Example"
+          ],
+          "rows": [
+            [
+              "゛ dakuten",
+              "か row",
+              "k → g",
+              "かぎ"
+            ],
+            [
+              "゛ dakuten",
+              "さ row",
+              "s → z",
+              "ざんねん"
+            ],
+            [
+              "゛ dakuten",
+              "た row",
+              "t → d",
+              "でんき"
+            ],
+            [
+              "゛ dakuten",
+              "は row",
+              "h → b",
+              "ぶた"
+            ],
+            [
+              "゜ handakuten",
+              "は row only",
+              "h → p",
+              "パン"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "What does voiced mean? Put a finger on your throat and say sss, then zzz. For zzz you feel a buzz: your vocal cords vibrate. k/g, s/z and t/d are pairs made in the same place in the mouth, differing only in that buzz.",
+          "zh": "什么是浊音？手指放在喉咙上，先发 sss，再发 zzz。发 zzz 时能感到振动，那是声带在振动。k/g、s/z、t/d 两两发音部位相同，区别只在于声带是否振动。"
+        },
+        {
+          "type": "heading",
+          "text": "The voiced chart · 濁音・半濁音表"
+        },
+        {
+          "type": "kana-grid",
+          "script": "hiragana",
+          "set": "voiced",
+          "controls": false
+        },
+        {
+          "type": "callout",
+          "text": "Only four rows take marks: か, さ, た and は. The は row is special: ゛ gives b and ゜ gives p, because long ago は was pronounced closer to p. This is a simplified teaching story of a longer sound history.",
+          "zh": "只有 か、さ、た、は 四行可以加符号。は行 很特别：加 ゛ 是 b，加 ゜ 是 p，因为很久以前 は 的发音更接近 p。这是对一段较长语音史的简化说明。"
+        },
+        {
+          "type": "heading",
+          "text": "One mark, a different word"
+        },
+        {
+          "type": "paragraph",
+          "text": "A dakuten is not decoration. Leaving it out changes the word, so read the marks as carefully as the kana.",
+          "zh": "濁点不是装饰。漏掉它，词就变了，所以要像看假名本身一样仔细看符号。"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "persimmon",
+            "key"
+          ],
+          "title": "か → が"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "weather",
+            "electricity"
+          ],
+          "title": "て → で"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "lid",
+            "pig"
+          ],
+          "title": "ふ → ぶ"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "bread"
+          ],
+          "title": "は row + ゜ → パ"
+        },
+        {
+          "type": "callout",
+          "text": "Same marks in katakana: カ → ガ, サ → ザ, タ → ダ, ハ → バ → パ. Watch the shapes ソ/ゾ and ン: ン never takes a mark.",
+          "zh": "片假名同样适用：カ → ガ、サ → ザ、タ → ダ、ハ → バ → パ。注意 ソ／ゾ 和 ン：ン 永远不加符号。"
+        }
+      ]
+    },
+    {
+      "id": "j01-s003-reinforcement",
+      "stage_id": "j01-s003",
+      "kind": "reinforcement",
+      "core": true,
+      "title": {
+        "en": "The transformation machine",
+        "zh": "假名变换机"
+      },
+      "summary": "Dakuten as a function, both scripts, じ／ぢ and ず／づ, rendaku preview.",
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02",
+      "vocabulary_ids": [
+        "shrink",
+        "continue",
+        "nosebleed",
+        "crescent-moon",
+        "fireworks",
+        "letter",
+        "origami",
+        "people",
+        "spring-breeze"
+      ],
+      "related_knowledge_ids": [
+        "rendaku-sequential-voicing",
+        "kana-writing-matrix"
+      ],
+      "lab_ids": [
+        "dakuten-transform"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Think of ゛ and ゜ as functions that take a kana and return a new one. They only accept inputs from four rows.",
+          "zh": "把 ゛ 和 ゜ 想成函数：输入一个假名，输出一个新假名。它们只接受四行的输入。"
+        },
+        {
+          "type": "formula",
+          "text": "voice(x) = x + ゛   for x in the か, さ, た, は rows\nsemi(x)  = x + ゜   for x in the は row only\n voice(か) = が,  voice(し) = じ,  voice(ほ) = ぼ,  semi(ほ) = ぽ"
+        },
+        {
+          "type": "callout",
+          "text": "A teaching model: the mapping of letters is exact, but the sounds are not a perfect pattern. し → じ is ji (not zi), ち → ぢ and つ → づ sound like じ and ず, and h → b is historical rather than a simple voicing of h.",
+          "zh": "教学模型：字形对应是精确的，但读音并不完全规整。し → じ 读 ji（不是 zi），ち → ぢ、つ → づ 读起来与 じ、ず 相同，h → b 来自历史音变，而非 h 的简单浊化。"
+        },
+        {
+          "type": "lab",
+          "id": "dakuten-transform"
+        },
+        {
+          "type": "heading",
+          "text": "Both scripts side by side"
+        },
+        {
+          "type": "kana-grid",
+          "script": "both",
+          "set": "voiced",
+          "controls": true
+        },
+        {
+          "type": "heading",
+          "text": "Tricky pairs · 易混淆"
+        },
+        {
+          "type": "kana-pairs",
+          "pairs": [
+            {
+              "chars": [
+                "じ",
+                "ぢ"
+              ],
+              "note": "Both are pronounced ji. Write じ almost always; use ぢ only when it continues a ち (ちぢむ, to shrink) or comes from ち in a compound (はなぢ, nosebleed).",
+              "zh": "两者都读 ji。几乎总是写 じ；只有接在 ち 后面（ちぢむ 缩小）或复合词里由 ち 浊化而来（はなぢ 鼻血）时才写 ぢ。"
+            },
+            {
+              "chars": [
+                "ず",
+                "づ"
+              ],
+              "note": "Both are pronounced zu. Write ず almost always; use づ only after a つ (つづく, to continue) or when it comes from つ in a compound (みかづき, crescent moon).",
+              "zh": "两者都读 zu。几乎总是写 ず；只有接在 つ 后面（つづく 继续）或复合词里由 つ 浊化而来（みかづき 月牙）时才写 づ。"
+            },
+            {
+              "chars": [
+                "ば",
+                "ぱ"
+              ],
+              "note": "Dots or circle? ば (ba) has two dots, ぱ (pa) a small circle. At small font sizes, look closely.",
+              "zh": "两点还是圆圈？ば（ba）是两点，ぱ（pa）是小圆圈。字小的时候要看仔细。"
+            },
+            {
+              "chars": [
+                "ブ",
+                "プ"
+              ],
+              "note": "Same check in katakana: ブ (bu) dots, プ (pu) circle. Common in loanwords such as プール (pool).",
+              "zh": "片假名同理：ブ（bu）两点，プ（pu）圆圈。外来词里很常见，如 プール（游泳池）。"
+            },
+            {
+              "chars": [
+                "シ",
+                "ジ",
+                "ツ",
+                "ヅ"
+              ],
+              "note": "The Stage 02 look-alikes keep their difference when voiced: ジ (ji) rises like シ, ヅ (zu) falls like ツ. ヅ is very rare; ズ is the usual katakana zu.",
+              "zh": "第 02 阶段的形近字加点后仍保持区别：ジ 像 シ 往上挑，ヅ 像 ツ 往下撇。ヅ 很少见，片假名 zu 通常写 ズ。"
+            },
+            {
+              "chars": [
+                "ソ",
+                "ゾ",
+                "ン"
+              ],
+              "note": "ソ becomes ゾ (zo). ン never takes a mark, which is one more way to tell it from ソ.",
+              "zh": "ソ 加点变成 ゾ（zo）。ン 永远不加符号，这也是区分它和 ソ 的方法。"
+            }
+          ]
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "shrink",
+            "continue",
+            "nosebleed",
+            "crescent-moon"
+          ],
+          "title": "Where ぢ and づ appear"
+        },
+        {
+          "type": "callout",
+          "text": "Typing tip: on a Japanese keyboard ji types じ and zu types ず. For ぢ type di, for づ type du.",
+          "zh": "输入小技巧：日语输入法里 ji 打出 じ、zu 打出 ず；ぢ 要打 di，づ 要打 du。"
+        },
+        {
+          "type": "heading",
+          "text": "Rendaku preview · 连浊预告"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dakuten also appear when words join. In many compounds the second word's first sound becomes voiced. You do not need to master this now; just notice it when you see it.",
+          "zh": "单词组合时也会出现濁点：很多复合词中，后一个词的第一个音会变浊。现在不需要掌握，看到时留意即可。"
+        },
+        {
+          "type": "knowledge",
+          "id": "rendaku-sequential-voicing"
+        },
+        {
+          "type": "heading",
+          "text": "Quick recall"
+        },
+        {
+          "type": "quiz",
+          "mode": "kana-voice",
+          "title": "Add the mark",
+          "count": 10,
+          "script": "hiragana"
+        },
+        {
+          "type": "quiz",
+          "mode": "hira-kata",
+          "title": "Find the katakana partner (voiced)",
+          "count": 10,
+          "set": "voiced"
+        }
+      ]
+    },
+    {
+      "id": "j01-s003-review",
+      "stage_id": "j01-s003",
+      "kind": "review",
+      "core": true,
+      "title": {
+        "en": "Voiced sounds check",
+        "zh": "浊音测评"
+      },
+      "summary": "Marks, recognition in both scripts, listening, tricky pairs and rendaku.",
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Repeat any check as often as you like. Scores are saved on this device only and never lock anything.",
+          "zh": "每项测评都可以反复做。分数只保存在本设备上，不会锁定任何内容。"
+        },
+        {
+          "type": "quiz",
+          "mode": "kana-voice",
+          "title": "Add ゛ or ゜ (hiragana)",
+          "count": 10,
+          "script": "hiragana"
+        },
+        {
+          "type": "quiz",
+          "mode": "kana-voice",
+          "title": "Add ゛ or ゜ (katakana)",
+          "count": 10,
+          "script": "katakana"
+        },
+        {
+          "type": "quiz",
+          "mode": "kana-romaji",
+          "title": "Recognise voiced hiragana",
+          "count": 10,
+          "script": "hiragana",
+          "set": "voiced"
+        },
+        {
+          "type": "quiz",
+          "mode": "kana-romaji",
+          "title": "Recognise voiced katakana",
+          "count": 10,
+          "script": "katakana",
+          "set": "voiced"
+        },
+        {
+          "type": "quiz",
+          "mode": "romaji-kana",
+          "title": "Choose the kana for the sound (all rows)",
+          "count": 10,
+          "script": "hiragana",
+          "set": "all"
+        },
+        {
+          "type": "quiz",
+          "mode": "kata-hira",
+          "title": "Katakana → hiragana (voiced)",
+          "count": 10,
+          "set": "voiced"
+        },
+        {
+          "type": "quiz",
+          "mode": "listen-kana",
+          "title": "Listen and choose",
+          "count": 8,
+          "script": "hiragana",
+          "set": "voiced"
+        },
+        {
+          "type": "quiz",
+          "mode": "word-meaning",
+          "title": "What does this word mean?",
+          "count": 10,
+          "pool": "stage"
+        },
+        {
+          "type": "questions",
+          "title": "Think it through",
+          "items": [
+            {
+              "prompt": "Which rows can take ゛?",
+              "options": [
+                "か, さ, た, は",
+                "か, な, ま, ら",
+                "Every row"
+              ],
+              "answer": 0,
+              "explain": "Only the k, s, t and h rows take dakuten."
+            },
+            {
+              "prompt": "Which row can take ゜?",
+              "options": [
+                "か row",
+                "は row",
+                "た row"
+              ],
+              "answer": 1,
+              "explain": "Only は row: ぱ ぴ ぷ ぺ ぽ."
+            },
+            {
+              "prompt": "かき is a persimmon. What is かぎ?",
+              "options": [
+                "a key",
+                "oysters",
+                "writing"
+              ],
+              "answer": 0,
+              "explain": "One dakuten, a different word: かぎ means key."
+            },
+            {
+              "prompt": "How is ぢ usually pronounced?",
+              "options": [
+                "di",
+                "ji, the same as じ",
+                "chi"
+              ],
+              "answer": 1,
+              "explain": "In standard Japanese ぢ sounds like じ (ji)."
+            },
+            {
+              "prompt": "“To continue” is spelled…",
+              "options": [
+                "つずく",
+                "つづく"
+              ],
+              "answer": 1,
+              "explain": "つ followed by its own voiced form is written づ: つづく."
+            },
+            {
+              "prompt": "て (hand) + かみ (paper) gives…",
+              "options": [
+                "てかみ",
+                "てがみ",
+                "でかみ"
+              ],
+              "answer": 1,
+              "explain": "Rendaku voices the か of かみ: てがみ, a letter."
+            },
+            {
+              "prompt": "Why is it はるかぜ and not はるがぜ?",
+              "options": [
+                "かぜ already has a voiced sound",
+                "はる is a loanword",
+                "Rendaku only happens in katakana"
+              ],
+              "answer": 0,
+              "explain": "Rendaku usually does not happen when the second word already contains a voiced sound (Lyman's law, a strong tendency)."
+            },
+            {
+              "prompt": "Compared with コロコロ, ゴロゴロ suggests something…",
+              "options": [
+                "smaller and lighter",
+                "bigger and heavier",
+                "faster"
+              ],
+              "answer": 1,
+              "explain": "Voiced sound effects often feel bigger, heavier or rougher."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Active recall"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hide the romaji and read every cell aloud, in both scripts. Tap a kana to check yourself.",
+          "zh": "隐藏罗马音，平假名和片假名都逐个读出来。点按假名即可核对。"
+        },
+        {
+          "type": "kana-grid",
+          "script": "both",
+          "set": "voiced",
+          "controls": true,
+          "hide_romaji": true
+        }
+      ]
+    },
+    {
+      "id": "j01-s003-w1-01",
+      "stage_id": "j01-s003",
+      "kind": "world",
+      "world": 1,
+      "sequence": 1,
+      "display_code": "W1.1",
+      "core": true,
+      "title": {
+        "en": "Finding your way",
+        "zh": "出行找路"
+      },
+      "summary": "Entrance, exit, map, bank, building, rice, bread, bag.",
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02",
+      "vocabulary_ids": [
+        "entrance",
+        "exit",
+        "map",
+        "bank",
+        "building",
+        "sightseeing-guide",
+        "meal-rice",
+        "bread",
+        "bag"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Voiced sounds you will meet on station signs, maps and menus.",
+          "zh": "车站标识、地图和菜单上会遇到的浊音词。"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "entrance",
+            "exit",
+            "map",
+            "bank",
+            "building",
+            "sightseeing-guide"
+          ],
+          "title": "Getting around · 出行"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "meal-rice",
+            "bread",
+            "bag"
+          ],
+          "title": "Everyday things · 日常"
+        },
+        {
+          "type": "callout",
+          "text": "Signs show the kanji: 入口 (いりぐち, entrance) and 出口 (でぐち, exit). Both end in ぐち, which is くち (mouth, opening) voiced by rendaku. One pattern, two of the most useful signs in any station.",
+          "zh": "标识上写的是汉字：入口（いりぐち）和 出口（でぐち）。两者都以 ぐち 结尾，即 くち（嘴、口）发生连浊。一个规律，就读懂了车站里最有用的两个标识。"
+        },
+        {
+          "type": "callout",
+          "text": "Loanwords take marks too: パン (bread, from Portuguese) and ビル (building, short for building). ビル is not ビール (beer): the long bar changes the word, which you will practise in Stage 04.",
+          "zh": "外来词同样有浊音：パン（面包，来自葡萄牙语）和 ビル（大楼，building 的缩写）。ビル 不是 ビール（啤酒）：长音会改变词义，第 04 阶段会练习。"
+        }
+      ]
+    },
+    {
+      "id": "j01-s003-w2-01",
+      "stage_id": "j01-s003",
+      "kind": "world",
+      "world": 2,
+      "sequence": 1,
+      "display_code": "W2.1",
+      "core": true,
+      "title": {
+        "en": "Voiced sound effects",
+        "zh": "浊音拟声词"
+      },
+      "summary": "キラキラ vs ギラギラ: dakuten make sounds heavier and rougher.",
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02",
+      "vocabulary_ids": [
+        "kirakira",
+        "giragira",
+        "korokoro",
+        "gorogoro",
+        "sarasara",
+        "zarazara",
+        "dokidoki",
+        "pikapika",
+        "gogogo",
+        "continue"
+      ],
+      "register": "manga",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Manga are full of onomatopoeia, and dakuten change their feel. Original teaching examples, not quoted from any manga.",
+          "zh": "漫画里满是拟声拟态词，加上濁点感觉就变了。以下为原创教学例子，并非引用任何漫画。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Clear · 清音",
+            "Voiced · 浊音",
+            "Feeling · 感觉"
+          ],
+          "rows": [
+            [
+              "キラキラ  twinkling",
+              "ギラギラ  glaring",
+              "light, pretty → harsh, intense"
+            ],
+            [
+              "コロコロ  small thing rolling",
+              "ゴロゴロ  heavy thing rolling, thunder",
+              "small → big and heavy"
+            ],
+            [
+              "サラサラ  smooth, silky",
+              "ザラザラ  rough, gritty",
+              "clean → rough"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "text": "voice(sound effect) ≈ bigger, heavier, rougher or less pleasant\n キラキラ → ギラギラ,  コロコロ → ゴロゴロ"
+        },
+        {
+          "type": "callout",
+          "text": "A simplified pattern, not a rule: it explains many pairs, but each word still has its own meaning. Learn each word in context.",
+          "zh": "这是简化的规律，不是定律：能解释很多成对的词，但每个词仍有自己的意思，要结合语境学习。"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "kirakira",
+            "giragira",
+            "korokoro",
+            "gorogoro",
+            "sarasara",
+            "zarazara"
+          ],
+          "title": "Pairs · 成对"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "dokidoki",
+            "pikapika",
+            "gogogo"
+          ],
+          "title": "Panel favourites · 常见音效"
+        },
+        {
+          "type": "callout",
+          "text": "Register: ドキドキ, キラキラ and ピカピカ are everyday words too. ゴゴゴ is a manga-only sound effect for a looming threat: you will see it drawn behind a character, but nobody says it in conversation.",
+          "zh": "语域：ドキドキ、キラキラ、ピカピカ 也是日常用语。ゴゴゴ 是漫画专用音效，表示逼近的威胁感：常画在角色身后，但日常对话里没人这么说。"
+        },
+        {
+          "type": "callout",
+          "text": "Sound effects are usually in katakana for impact; hiragana versions (どきどき) feel softer. And つづく at the end of a chapter means “to be continued”, spelled with づ.",
+          "zh": "拟声词常用片假名以增强冲击力；平假名写法（どきどき）感觉更柔和。章节末尾的 つづく 意为“未完待续”，用 づ 拼写。"
+        }
+      ]
+    },
+    {
+      "id": "j01-s003-w3-01",
+      "stage_id": "j01-s003",
+      "kind": "world",
+      "world": 3,
+      "sequence": 1,
+      "display_code": "W3.1",
+      "core": true,
+      "title": {
+        "en": "Talking to yourself",
+        "zh": "自言自语"
+      },
+      "summary": "Genki, mood, do your best, all right, pity, oneself, spacing out.",
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02",
+      "vocabulary_ids": [
+        "genki",
+        "mood",
+        "do-ones-best",
+        "all-right",
+        "pity",
+        "oneself",
+        "absent-minded",
+        "dokidoki"
+      ],
+      "register": "casual",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Short words you might think or mutter to yourself. Almost all of them need a dakuten.",
+          "zh": "那些你可能在心里想、或小声对自己说的短词。几乎每个都带濁点。"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "genki",
+            "mood",
+            "do-ones-best",
+            "all-right"
+          ],
+          "title": "Checking in · 问问自己"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "pity",
+            "oneself",
+            "absent-minded",
+            "dokidoki"
+          ],
+          "title": "Moments · 瞬间"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Japanese",
+            "Meaning",
+            "When you might think it · 什么时候会这样想"
+          ],
+          "rows": [
+            [
+              "だいじょうぶ",
+              "all right",
+              "after a small mistake · 小失误之后"
+            ],
+            [
+              "ざんねん",
+              "what a pity",
+              "the shop is closed · 店关门了"
+            ],
+            [
+              "がんばる",
+              "do one's best",
+              "before a test · 考试前"
+            ],
+            [
+              "ドキドキ",
+              "heart pounding",
+              "waiting for a reply · 等回复时"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Register: these one-word lines are casual self-talk or talk with friends. With someone you should be polite to, add です: だいじょうぶです, ざんねんです. Polite forms come in Stage 08.",
+          "zh": "语域：这些单词句是随意的自言自语或朋友间用语。对需要礼貌的人要加 です：だいじょうぶです、ざんねんです。礼貌形式在第 08 阶段学习。"
+        },
+        {
+          "type": "callout",
+          "text": "だいじょうぶ has a small ょ (Stage 04), so it is marked Preview. It is too useful to wait for.",
+          "zh": "だいじょうぶ 含小 ょ（第 04 阶段），所以标为 Preview。它太常用了，不必等。"
+        }
+      ]
+    },
+    {
       "id": "j01-s009-initial",
       "stage_id": "j01-s009",
       "kind": "initial",
@@ -3333,6 +4710,11 @@
   ],
   "labs": [
     {
+      "id": "dakuten-transform",
+      "title": "Dakuten transformer",
+      "description": "Add ゛ and ゜ to k, s, t and h kana and hear the change."
+    },
+    {
       "id": "grammar-operators",
       "title": "Grammar operators",
       "description": "Compare grammatical markers and inflectional operators."
@@ -3477,8 +4859,14 @@
       "recommended_prerequisites": [
         "j01-s002"
       ],
-      "related_knowledge_ids": [],
-      "related_lab_ids": []
+      "related_knowledge_ids": [
+        "rendaku-sequential-voicing",
+        "kana-writing-matrix"
+      ],
+      "related_lab_ids": [
+        "dakuten-transform",
+        "kana-matrix"
+      ]
     },
     {
       "id": "j01-s004",

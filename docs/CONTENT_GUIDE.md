@@ -47,9 +47,9 @@ The validator checks the ID, slug, display code, core flag and every reference.
 | `example` | `id` of an example record |
 | `knowledge` | `id` of a knowledge note, embedded in full (reuse, never copy) |
 | `lab` | `id` of a lab, embedded and interactive |
-| `kana-grid` | `script` (`hiragana`, `katakana`, `both`), `controls`, optional `rows`, `hide_romaji` |
+| `kana-grid` | `script` (`hiragana`, `katakana`, `both`), `controls`, optional `set` (`basic` default, `voiced` for the G/Z/D/B/P rows, `all`), `rows`, `hide_romaji` |
 | `kana-pairs` | `pairs`: `[{ "chars": ["シ","ツ"], "note": "…", "zh": "…" }]` |
-| `quiz` | `mode` (`kana-romaji`, `romaji-kana`, `listen-kana`, `hira-kata`, `kata-hira`, `word-meaning`, `meaning-word`, `listen-word`), `title`, `count`, `script` for kana modes; vocabulary modes use `ids` or every word in the stage |
+| `quiz` | `mode` (`kana-romaji`, `romaji-kana`, `listen-kana`, `hira-kata`, `kata-hira`, `kana-voice` (base kana ＋ ゛/゜ → result), `word-meaning`, `meaning-word`, `listen-word`), `title`, `count`, `script` and `set` for kana modes; vocabulary modes use `ids` or every word in the stage |
 | `questions` | `title`, `items`: `[{ "prompt", "options", "answer" (index), "explain" }]` |
 
 ## Shared records

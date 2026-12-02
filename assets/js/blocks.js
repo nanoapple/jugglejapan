@@ -1,6 +1,6 @@
 // Renderers for the structured blocks that make up stage modules and notes.
 import { el, sentence, speech, annotated, japaneseVoice, speakText, KANJI } from './components.js';
-import { renderLab, kanaRows } from './labs.js';
+import { renderLab, kanaRows, voicedKanaRows } from './labs.js';
 import { renderCompatibility } from './compatibility.js';
 import { renderBuilderModel } from './builder-model.js';
 import { icon } from './icons.js';
@@ -64,14 +64,27 @@ export function vocabGrid(ids, stageNumber) {
 
 // ---- Kana -----------------------------------------------------------------
 const VOWELS = ['a', 'i', 'u', 'e', 'o'];
-export const basicKana = () => kanaRows.flatMap(([, ...cells]) => cells.filter(Boolean)).map(([hiragana, katakana, romaji]) => ({ hiragana, katakana, romaji }));
+const KANA_SETS = { basic: () => kanaRows, voiced: () => voicedKanaRows, all: () => [...kanaRows, ...voicedKanaRows] };
+const kanaSet = name => (KANA_SETS[name] || KANA_SETS.basic)();
+const toKana = rows => rows.flatMap(([, ...cells]) => cells.filter(Boolean)).map(([hiragana, katakana, romaji]) => ({ hiragana, katakana, romaji }));
+export const basicKana = () => toKana(kanaRows);
+export const allKana = () => toKana(kanaSet('all'));
+// The basic kana each voiced row is built from, for "add ゛ / ゜" questions.
+const VOICE_SOURCE = { G: ['K', '゛'], Z: ['S', '゛'], D: ['T', '゛'], B: ['H', '゛'], P: ['H', '゜'] };
+function voicePairs() {
+  return voicedKanaRows.flatMap(([name, ...cells]) => {
+    const [from, mark] = VOICE_SOURCE[name];
+    const source = kanaRows.find(([row]) => row === from).slice(1);
+    return cells.map((cell, i) => ({ base: source[i], mark, cell }));
+  });
+}
 function kanaTile(text, romaji, extra = '') {
   return el('button', { type: 'button', className: `kana-tile ${extra}`, lang: 'ja', 'data-sound': romaji, 'data-speak': text, 'aria-label': `${text}, ${romaji}` }, text);
 }
 export function kanaGrid(block) {
   const both = block.script === 'both';
   const index = block.script === 'katakana' ? 1 : 0;
-  const rows = kanaRows.filter(([name]) => !block.rows || block.rows.includes(name));
+  const rows = kanaSet(block.set).filter(([name]) => !block.rows || block.rows.includes(name));
   const wrap = el('div', { className: `kana-matrix${block.hide_romaji ? ' hide-answers' : ''}` });
   const grid = el('table', { className: 'kana-table' },
     el('caption', { className: 'sr-only' }, `${both ? 'Hiragana and katakana' : block.script} matrix`),
@@ -120,7 +133,7 @@ export function kanaGrid(block) {
 }
 function kanaPairs(block) {
   return el('div', { className: 'pairs-grid' }, (block.pairs || []).map(pair => {
-    const kana = basicKana();
+    const kana = allKana();
     return el('div', { className: 'pair-card' },
       el('div', { className: 'pair-chars' }, pair.chars.map(char => {
         const found = kana.find(item => item.hiragana === char || item.katakana === char);
@@ -133,7 +146,7 @@ function kanaPairs(block) {
 // ---- Quizzes ----------------------------------------------------------------
 const QUIZ_HINT = {
   'kana-romaji': 'Choose the sound.', 'romaji-kana': 'Choose the kana.', 'listen-kana': 'Listen, then choose the kana.',
-  'hira-kata': 'Choose the matching katakana.', 'kata-hira': 'Choose the matching hiragana.',
+  'hira-kata': 'Choose the matching katakana.', 'kata-hira': 'Choose the matching hiragana.', 'kana-voice': 'Add the mark, then choose the result.',
   'word-meaning': 'Choose the English meaning.', 'meaning-word': 'Choose the Japanese word.', 'listen-word': 'Listen, then choose the word.',
 };
 function buildQuestions(block, ctx) {
@@ -144,8 +157,14 @@ function buildQuestions(block, ctx) {
     const distractors = shuffle(items.map(answer).filter(value => value !== correct)).filter((value, i, list) => list.indexOf(value) === i).slice(0, 3);
     return { prompt: prompt(item), answer: correct, options: shuffle([correct, ...distractors]), item, ...extra };
   });
+  if (mode === 'kana-voice') {
+    const script = block.script === 'katakana' ? 1 : 0;
+    return make(voicePairs(), p => `${p.base[script]} ＋ ${p.mark}`, p => p.cell[script], { promptLang: 'ja', optionLang: 'ja' });
+  }
   if (mode.includes('kana') || mode === 'hira-kata' || mode === 'kata-hira' || mode === 'kana-romaji') {
-    const kana = basicKana();
+    let kana = toKana(kanaSet(block.set));
+    // ぢ／づ sound the same as じ／ず, so sound-to-kana questions leave them out.
+    if (mode === 'romaji-kana' || mode === 'listen-kana') kana = kana.filter(k => !k.romaji.includes('('));
     const script = block.script === 'katakana' ? 'katakana' : 'hiragana';
     if (mode === 'kana-romaji') return make(kana, k => k[script], k => k.romaji, { promptLang: 'ja' });
     if (mode === 'romaji-kana') return make(kana, k => k.romaji, k => k[script], { optionLang: 'ja' });

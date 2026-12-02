@@ -306,7 +306,7 @@ export function worldsPage(worldId) {
 }
 
 // ---- Toolbox ----------------------------------------------------------------
-const labIcons = { 'kana-matrix': 'fan', 'sentence-builder': 'bento', 'verb-matrix': 'dango', 'grammar-operators': 'lantern' };
+const labIcons = { 'kana-matrix': 'fan', 'sentence-builder': 'bento', 'verb-matrix': 'dango', 'grammar-operators': 'lantern', 'dakuten-transform': 'sakura' };
 export function toolboxPage() {
   const labs = el('div', { className: 'grid' }, state.data.labs.map(lab => el('article', { className: 'card lab-card' },
     el('div', { className: 'card-icon' }, icon(labIcons[lab.id] || 'sparkle', { size: 48 })), el('h3', {}, link(`labs/${encodeURIComponent(lab.id)}`, title(lab.title))),

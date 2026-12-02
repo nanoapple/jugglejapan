@@ -1,0 +1,65 @@
+{
+  "id": "j01-s003-w1-01",
+  "stage_id": "j01-s003",
+  "kind": "world",
+  "world": 1,
+  "sequence": 1,
+  "display_code": "W1.1",
+  "core": true,
+  "title": {
+    "en": "Finding your way",
+    "zh": "出行找路"
+  },
+  "summary": "Entrance, exit, map, bank, building, rice, bread, bag.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "vocabulary_ids": [
+    "entrance",
+    "exit",
+    "map",
+    "bank",
+    "building",
+    "sightseeing-guide",
+    "meal-rice",
+    "bread",
+    "bag"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Voiced sounds you will meet on station signs, maps and menus.",
+      "zh": "车站标识、地图和菜单上会遇到的浊音词。"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "entrance",
+        "exit",
+        "map",
+        "bank",
+        "building",
+        "sightseeing-guide"
+      ],
+      "title": "Getting around · 出行"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "meal-rice",
+        "bread",
+        "bag"
+      ],
+      "title": "Everyday things · 日常"
+    },
+    {
+      "type": "callout",
+      "text": "Signs show the kanji: 入口 (いりぐち, entrance) and 出口 (でぐち, exit). Both end in ぐち, which is くち (mouth, opening) voiced by rendaku. One pattern, two of the most useful signs in any station.",
+      "zh": "标识上写的是汉字：入口（いりぐち）和 出口（でぐち）。两者都以 ぐち 结尾，即 くち（嘴、口）发生连浊。一个规律，就读懂了车站里最有用的两个标识。"
+    },
+    {
+      "type": "callout",
+      "text": "Loanwords take marks too: パン (bread, from Portuguese) and ビル (building, short for building). ビル is not ビール (beer): the long bar changes the word, which you will practise in Stage 04.",
+      "zh": "外来词同样有浊音：パン（面包，来自葡萄牙语）和 ビル（大楼，building 的缩写）。ビル 不是 ビール（啤酒）：长音会改变词义，第 04 阶段会练习。"
+    }
+  ]
+}
