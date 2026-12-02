@@ -1,0 +1,135 @@
+{
+  "id": "j01-s003-initial",
+  "stage_id": "j01-s003",
+  "kind": "initial",
+  "core": true,
+  "title": {
+    "en": "Two small marks, new sounds",
+    "zh": "两个小符号，一组新音"
+  },
+  "summary": "゛ voices k, s, t, h; ゜ turns h into p.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "vocabulary_ids": [
+    "persimmon",
+    "key",
+    "weather",
+    "electricity",
+    "lid",
+    "pig",
+    "bread"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "You already know 46 sounds. Two small marks at the top right of a kana add 25 more. The two dots ゛ (dakuten, 濁点) make a sound voiced; the small circle ゜ (handakuten, 半濁点) turns the h row into p.",
+      "zh": "你已经会 46 个基本音。在假名右上角加两个小符号，就多出 25 个音。两点 ゛（濁点）使声音变浊；小圆圈 ゜（半濁点）把 は行 变成 p。"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Mark · 符号",
+        "Rows · 行",
+        "Change · 变化",
+        "Example"
+      ],
+      "rows": [
+        [
+          "゛ dakuten",
+          "か row",
+          "k → g",
+          "かぎ"
+        ],
+        [
+          "゛ dakuten",
+          "さ row",
+          "s → z",
+          "ざんねん"
+        ],
+        [
+          "゛ dakuten",
+          "た row",
+          "t → d",
+          "でんき"
+        ],
+        [
+          "゛ dakuten",
+          "は row",
+          "h → b",
+          "ぶた"
+        ],
+        [
+          "゜ handakuten",
+          "は row only",
+          "h → p",
+          "パン"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "text": "What does voiced mean? Put a finger on your throat and say sss, then zzz. For zzz you feel a buzz: your vocal cords vibrate. k/g, s/z and t/d are pairs made in the same place in the mouth, differing only in that buzz.",
+      "zh": "什么是浊音？手指放在喉咙上，先发 sss，再发 zzz。发 zzz 时能感到振动，那是声带在振动。k/g、s/z、t/d 两两发音部位相同，区别只在于声带是否振动。"
+    },
+    {
+      "type": "heading",
+      "text": "The voiced chart · 濁音・半濁音表"
+    },
+    {
+      "type": "kana-grid",
+      "script": "hiragana",
+      "set": "voiced",
+      "controls": false
+    },
+    {
+      "type": "callout",
+      "text": "Only four rows take marks: か, さ, た and は. The は row is special: ゛ gives b and ゜ gives p, because long ago は was pronounced closer to p. This is a simplified teaching story of a longer sound history.",
+      "zh": "只有 か、さ、た、は 四行可以加符号。は行 很特别：加 ゛ 是 b，加 ゜ 是 p，因为很久以前 は 的发音更接近 p。这是对一段较长语音史的简化说明。"
+    },
+    {
+      "type": "heading",
+      "text": "One mark, a different word"
+    },
+    {
+      "type": "paragraph",
+      "text": "A dakuten is not decoration. Leaving it out changes the word, so read the marks as carefully as the kana.",
+      "zh": "濁点不是装饰。漏掉它，词就变了，所以要像看假名本身一样仔细看符号。"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "persimmon",
+        "key"
+      ],
+      "title": "か → が"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "weather",
+        "electricity"
+      ],
+      "title": "て → で"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "lid",
+        "pig"
+      ],
+      "title": "ふ → ぶ"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "bread"
+      ],
+      "title": "は row + ゜ → パ"
+    },
+    {
+      "type": "callout",
+      "text": "Same marks in katakana: カ → ガ, サ → ザ, タ → ダ, ハ → バ → パ. Watch the shapes ソ/ゾ and ン: ン never takes a mark.",
+      "zh": "片假名同样适用：カ → ガ、サ → ザ、タ → ダ、ハ → バ → パ。注意 ソ／ゾ 和 ン：ン 永远不加符号。"
+    }
+  ]
+}

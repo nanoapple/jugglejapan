@@ -77,8 +77,14 @@
     "recommended_prerequisites": [
       "j01-s002"
     ],
-    "related_knowledge_ids": [],
-    "related_lab_ids": []
+    "related_knowledge_ids": [
+      "rendaku-sequential-voicing",
+      "kana-writing-matrix"
+    ],
+    "related_lab_ids": [
+      "dakuten-transform",
+      "kana-matrix"
+    ]
   },
   {
     "id": "j01-s004",

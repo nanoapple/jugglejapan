@@ -350,6 +350,16 @@ td[tabindex] > span:first-child { font-size: 1.6rem; font-weight: 700; color: va
 .kana-pair .kana-tile { min-width: 2.3rem; padding: .2rem .25rem; font-size: clamp(1.4rem, 2.6vw, 1.9rem); }
 .kana-romaji { display: block; font-size: .75rem; color: var(--text-secondary); font-weight: 700; }
 .hide-answers .kana-romaji { visibility: hidden; }
+.dakuten-picker { display: grid; gap: .4rem; margin: .6rem 0 1rem; }
+.dakuten-row { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; }
+.dakuten-row .meta { min-width: 1.4rem; font-weight: 800; }
+.dakuten-row .small-button { font-size: 1.15rem; min-width: 2.6rem; }
+.dakuten-row .small-button[aria-pressed="true"] { background: var(--sakura-soft); border-color: var(--sakura); }
+.dakuten-result { padding: 1rem 1.2rem; background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius-sm); margin-bottom: 1rem; }
+.dakuten-chain { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.dakuten-arrow { font-weight: 800; color: var(--text-secondary); }
+.kana-tile.big { font-size: clamp(2.2rem, 6vw, 3.2rem); }
+.kana-tile.small { min-width: 2rem; padding: .1rem .2rem; font-size: 1.35rem; }
 .kana-gap { color: var(--border); font-size: 1.4rem; }
 .check { display: inline-flex !important; grid-auto-flow: column; align-items: center; gap: .3rem; }
 .pairs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: .8rem; }

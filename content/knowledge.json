@@ -766,5 +766,128 @@
       "kana-matrix"
     ],
     "references": []
+  },
+  {
+    "id": "rendaku-sequential-voicing",
+    "title": {
+      "en": "Rendaku: sequential voicing",
+      "zh": "连浊"
+    },
+    "created_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "categories": [
+      "writing"
+    ],
+    "tags": [
+      "kana",
+      "dakuten",
+      "rendaku",
+      "compounds"
+    ],
+    "worlds": [
+      "explorer",
+      "manga",
+      "inner-voice"
+    ],
+    "summary": "When two words join, the first sound of the second word is often voiced: て + かみ → てがみ.",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Rendaku (連濁) is a sound change in compound words: the first consonant of the second part often gains a dakuten. It is very common in native Japanese words and rare in loanwords.",
+        "zh": "连浊（連濁）是复合词中的音变：后一个词的第一个辅音常常变成浊音。日本本土词里很常见，外来词里很少见。"
+      },
+      {
+        "type": "formula",
+        "text": "A + B → A + voice(B)   when B is a native word starting with k, s, t or h\n て + かみ → てがみ    はな + ひ → はなび"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Parts",
+          "Compound",
+          "Reading",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "て + かみ",
+            "手紙",
+            "てがみ",
+            "letter (mail)"
+          ],
+          [
+            "はな + ひ",
+            "花火",
+            "はなび",
+            "fireworks"
+          ],
+          [
+            "おり + かみ",
+            "折り紙",
+            "おりがみ",
+            "origami"
+          ],
+          [
+            "いり + くち",
+            "入口",
+            "いりぐち",
+            "entrance"
+          ],
+          [
+            "で + くち",
+            "出口",
+            "でぐち",
+            "exit"
+          ],
+          [
+            "ひと + ひと",
+            "人々",
+            "ひとびと",
+            "people"
+          ],
+          [
+            "はな + ち",
+            "鼻血",
+            "はなぢ",
+            "nosebleed"
+          ],
+          [
+            "みか + つき",
+            "三日月",
+            "みかづき",
+            "crescent moon"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "A tendency, not a law. Rendaku usually does not happen when the second part already has a voiced sound (はる + かぜ → はるかぜ, not はるがぜ), and many compounds simply never voice. Learn each word's reading; use the pattern to recognise words, not to predict them with certainty.",
+        "zh": "这是倾向而不是定律。后一部分已含浊音时一般不连浊（はる + かぜ → はるかぜ，不是 はるがぜ），也有很多复合词从不连浊。每个词的读音要单独记；规律用来识别，而不是百分之百预测。"
+      },
+      {
+        "type": "paragraph",
+        "text": "Spelling: when the voiced sound comes from ち or つ, it is written ぢ or づ (はなぢ, みかづき). Modern spelling rules write a few words with じ or ず where the compound is no longer felt, such as いなずま (lightning).",
+        "zh": "拼写：由 ち、つ 浊化而来时写作 ぢ、づ（はなぢ、みかづき）。现代假名用法中，一些已不再被视为复合词的词写作 じ、ず，如 いなずま（闪电）。"
+      }
+    ],
+    "related_ids": [
+      "kana-writing-matrix"
+    ],
+    "vocabulary_ids": [
+      "letter",
+      "fireworks",
+      "origami",
+      "entrance",
+      "exit",
+      "people",
+      "nosebleed",
+      "crescent-moon",
+      "spring-breeze"
+    ],
+    "example_ids": [],
+    "lab_ids": [
+      "dakuten-transform"
+    ],
+    "references": []
   }
 ]

@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Build Stage 03 Voiced & Semi-voiced Sounds (濁音・半濁音): all six core modules, a
+  Dakuten transformer tool, a rendaku knowledge note and 41 vocabulary records
+  (minimal pairs, station signs, voiced manga sound effects, self-talk words).
+- Kana grids and kana quizzes accept `set` (`basic`, `voiced`, `all`); new quiz mode
+  `kana-voice` asks for the result of adding ゛ or ゜.
 - Add `wrangler.jsonc` and `.assetsignore` to deploy the static site on Cloudflare Workers.
 
 ## 0.2.0 — Kawaii look and slower voice

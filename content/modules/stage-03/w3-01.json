@@ -1,0 +1,94 @@
+{
+  "id": "j01-s003-w3-01",
+  "stage_id": "j01-s003",
+  "kind": "world",
+  "world": 3,
+  "sequence": 1,
+  "display_code": "W3.1",
+  "core": true,
+  "title": {
+    "en": "Talking to yourself",
+    "zh": "自言自语"
+  },
+  "summary": "Genki, mood, do your best, all right, pity, oneself, spacing out.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "vocabulary_ids": [
+    "genki",
+    "mood",
+    "do-ones-best",
+    "all-right",
+    "pity",
+    "oneself",
+    "absent-minded",
+    "dokidoki"
+  ],
+  "register": "casual",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Short words you might think or mutter to yourself. Almost all of them need a dakuten.",
+      "zh": "那些你可能在心里想、或小声对自己说的短词。几乎每个都带濁点。"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "genki",
+        "mood",
+        "do-ones-best",
+        "all-right"
+      ],
+      "title": "Checking in · 问问自己"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "pity",
+        "oneself",
+        "absent-minded",
+        "dokidoki"
+      ],
+      "title": "Moments · 瞬间"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Japanese",
+        "Meaning",
+        "When you might think it · 什么时候会这样想"
+      ],
+      "rows": [
+        [
+          "だいじょうぶ",
+          "all right",
+          "after a small mistake · 小失误之后"
+        ],
+        [
+          "ざんねん",
+          "what a pity",
+          "the shop is closed · 店关门了"
+        ],
+        [
+          "がんばる",
+          "do one's best",
+          "before a test · 考试前"
+        ],
+        [
+          "ドキドキ",
+          "heart pounding",
+          "waiting for a reply · 等回复时"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "text": "Register: these one-word lines are casual self-talk or talk with friends. With someone you should be polite to, add です: だいじょうぶです, ざんねんです. Polite forms come in Stage 08.",
+      "zh": "语域：这些单词句是随意的自言自语或朋友间用语。对需要礼貌的人要加 です：だいじょうぶです、ざんねんです。礼貌形式在第 08 阶段学习。"
+    },
+    {
+      "type": "callout",
+      "text": "だいじょうぶ has a small ょ (Stage 04), so it is marked Preview. It is too useful to wait for.",
+      "zh": "だいじょうぶ 含小 ょ（第 04 阶段），所以标为 Preview。它太常用了，不必等。"
+    }
+  ]
+}

@@ -48,7 +48,7 @@ BLOCK_TYPES = {
 }
 QUIZ_MODES = {
     "kana-romaji", "romaji-kana", "listen-kana", "hira-kata", "kata-hira",
-    "word-meaning", "meaning-word", "listen-word",
+    "word-meaning", "meaning-word", "listen-word", "kana-voice",
 }
 STAGE_COUNT = 60
 DATE_PATTERN = re.compile(r"\d{4}-\d{2}-\d{2}\Z")
