@@ -1,0 +1,1559 @@
+[
+  {
+    "id": "j01-s001",
+    "journey_id": "journey-01",
+    "number": 1,
+    "level": "N5",
+    "title": {
+      "en": "Hiragana",
+      "zh": "平假名",
+      "ja": "ひらがな"
+    },
+    "math_tool": {
+      "en": "Gojūon matrix",
+      "zh": "五十音矩阵"
+    },
+    "objectives": [
+      "Read and pronounce the 46 basic hiragana",
+      "Use the gojūon grid as a row × column map",
+      "Recognise first everyday, manga and feeling words written in hiragana"
+    ],
+    "recommended_prerequisites": [],
+    "related_knowledge_ids": [
+      "kana-writing-matrix"
+    ],
+    "related_lab_ids": [
+      "kana-matrix"
+    ]
+  },
+  {
+    "id": "j01-s002",
+    "journey_id": "journey-01",
+    "number": 2,
+    "level": "N5",
+    "title": {
+      "en": "Katakana",
+      "zh": "片假名",
+      "ja": "カタカナ"
+    },
+    "math_tool": {
+      "en": "Character mapping",
+      "zh": "字符映射"
+    },
+    "objectives": [
+      "Read the 46 basic katakana and map each to its hiragana partner",
+      "Tell apart look-alike pairs such as シ／ツ and ソ／ン",
+      "Know what katakana is used for: loanwords, foreign names, products and emphasis"
+    ],
+    "recommended_prerequisites": [
+      "j01-s001"
+    ],
+    "related_knowledge_ids": [
+      "kana-writing-matrix"
+    ],
+    "related_lab_ids": [
+      "kana-matrix"
+    ]
+  },
+  {
+    "id": "j01-s003",
+    "journey_id": "journey-01",
+    "number": 3,
+    "level": "N5",
+    "title": {
+      "en": "Voiced & Semi-voiced Sounds",
+      "zh": "浊音与半浊音",
+      "ja": "濁音・半濁音"
+    },
+    "math_tool": {
+      "en": "Character transformation",
+      "zh": "字符变换"
+    },
+    "objectives": [
+      "Add ゛ and ゜ to turn k→g, s→z, t→d and h→b/p",
+      "Read voiced kana in both scripts",
+      "Notice sound changes in compound words"
+    ],
+    "recommended_prerequisites": [
+      "j01-s002"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s004",
+    "journey_id": "journey-01",
+    "number": 4,
+    "level": "N5",
+    "title": {
+      "en": "Combined Sounds & Morae",
+      "zh": "拗音、促音、长音与节奏",
+      "ja": "拗音・促音・長音"
+    },
+    "math_tool": {
+      "en": "Mora composition",
+      "zh": "音拍组合"
+    },
+    "objectives": [
+      "Read combined sounds such as きゃ, しゅ and ちょ",
+      "Hear and write the small っ and long vowels",
+      "Count morae to feel Japanese rhythm"
+    ],
+    "recommended_prerequisites": [
+      "j01-s003"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s005",
+    "journey_id": "journey-01",
+    "number": 5,
+    "level": "N5",
+    "title": {
+      "en": "Kanji & Readings",
+      "zh": "汉字、音读与训读",
+      "ja": "漢字と読み方"
+    },
+    "math_tool": {
+      "en": "Multi-valued mapping",
+      "zh": "多值映射"
+    },
+    "objectives": [
+      "Understand on'yomi and kun'yomi as several readings for one character",
+      "Read a first set of everyday kanji",
+      "Use furigana as a support rather than a crutch"
+    ],
+    "recommended_prerequisites": [
+      "j01-s004"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s006",
+    "journey_id": "journey-01",
+    "number": 6,
+    "level": "N5",
+    "title": {
+      "en": "Nouns & Copula",
+      "zh": "名词与判断句：です、だ",
+      "ja": "名詞文：です・だ"
+    },
+    "math_tool": {
+      "en": "Judgement function",
+      "zh": "判断函数"
+    },
+    "objectives": [
+      "Say A は B です and its plain form だ",
+      "Make noun sentences negative and past",
+      "Introduce yourself with simple noun sentences"
+    ],
+    "recommended_prerequisites": [
+      "j01-s005"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s007",
+    "journey_id": "journey-01",
+    "number": 7,
+    "level": "N5",
+    "title": {
+      "en": "Demonstratives",
+      "zh": "指示词",
+      "ja": "こそあど"
+    },
+    "math_tool": {
+      "en": "Spatial reference frame",
+      "zh": "空间参考系"
+    },
+    "objectives": [
+      "Use これ・それ・あれ・どれ and この・その・あの・どの",
+      "Choose ko-, so- or a- by distance from speaker and listener",
+      "Ask and answer what something is"
+    ],
+    "recommended_prerequisites": [
+      "j01-s006"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s008",
+    "journey_id": "journey-01",
+    "number": 8,
+    "level": "N5",
+    "title": {
+      "en": "Topic & Subject",
+      "zh": "话题与主格：は、が",
+      "ja": "「は」と「が」"
+    },
+    "math_tool": {
+      "en": "Grammatical roles",
+      "zh": "语法角色"
+    },
+    "objectives": [
+      "Separate the topic (は) from the grammatical subject (が)",
+      "Use が in questions and new information",
+      "Read short sentences with both particles"
+    ],
+    "recommended_prerequisites": [
+      "j01-s007"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s009",
+    "journey_id": "journey-01",
+    "number": 9,
+    "level": "N5",
+    "title": {
+      "en": "Basic Action Sentences",
+      "zh": "基本动作句与助词を",
+      "ja": "動作文と「を」"
+    },
+    "math_tool": {
+      "en": "Multivariable function",
+      "zh": "多变量函数"
+    },
+    "objectives": [
+      "Build Topic は Object を Verb sentences",
+      "Use を to mark the object of an action",
+      "Swap topics, objects and verbs to create new sentences"
+    ],
+    "recommended_prerequisites": [
+      "j01-s008"
+    ],
+    "related_knowledge_ids": [
+      "sentence-basics"
+    ],
+    "related_lab_ids": [
+      "sentence-builder"
+    ]
+  },
+  {
+    "id": "j01-s010",
+    "journey_id": "journey-01",
+    "number": 10,
+    "level": "N5",
+    "title": {
+      "en": "Numbers & Counters",
+      "zh": "数字、价格、数量与量词",
+      "ja": "数字と助数詞"
+    },
+    "math_tool": {
+      "en": "Quantity mapping",
+      "zh": "数量映射"
+    },
+    "objectives": [
+      "Count to large numbers and say prices",
+      "Use common counters such as つ, 個, 枚 and 人",
+      "Notice sound changes when numbers meet counters"
+    ],
+    "recommended_prerequisites": [
+      "j01-s009"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s011",
+    "journey_id": "journey-01",
+    "number": 11,
+    "level": "N5",
+    "title": {
+      "en": "Time & Calendar",
+      "zh": "时间、日期与星期",
+      "ja": "時間と曜日"
+    },
+    "math_tool": {
+      "en": "Time coordinates",
+      "zh": "时间坐标"
+    },
+    "objectives": [
+      "Tell the time and say days of the week",
+      "Combine week offsets with weekdays (来週の月曜日)",
+      "Know when time words take に and when they do not"
+    ],
+    "recommended_prerequisites": [
+      "j01-s010"
+    ],
+    "related_knowledge_ids": [
+      "days-and-weeks"
+    ],
+    "related_lab_ids": [
+      "sentence-builder"
+    ]
+  },
+  {
+    "id": "j01-s012",
+    "journey_id": "journey-01",
+    "number": 12,
+    "level": "N5",
+    "title": {
+      "en": "Verb Classification",
+      "zh": "五段、一段与不规则动词",
+      "ja": "動詞のグループ"
+    },
+    "math_tool": {
+      "en": "Set classification",
+      "zh": "集合分类"
+    },
+    "objectives": [
+      "Sort verbs into godan, ichidan and irregular groups",
+      "See how godan verbs shift across the a–i–u–e–o rows",
+      "Recognise exceptions such as 帰る and 行く"
+    ],
+    "recommended_prerequisites": [
+      "j01-s011"
+    ],
+    "related_knowledge_ids": [
+      "godan-verb-transformation"
+    ],
+    "related_lab_ids": [
+      "verb-matrix"
+    ]
+  },
+  {
+    "id": "j01-s013",
+    "journey_id": "journey-01",
+    "number": 13,
+    "level": "N5",
+    "title": {
+      "en": "Plain & Polite Forms",
+      "zh": "普通体与礼貌体",
+      "ja": "普通形と丁寧形"
+    },
+    "math_tool": {
+      "en": "State transformation",
+      "zh": "状态变换"
+    },
+    "objectives": [
+      "Convert between dictionary form and ます form",
+      "Choose plain or polite style for the listener",
+      "Treat formality as one axis of a verb form"
+    ],
+    "recommended_prerequisites": [
+      "j01-s012"
+    ],
+    "related_knowledge_ids": [
+      "tense-polarity-formality"
+    ],
+    "related_lab_ids": [
+      "verb-matrix"
+    ]
+  },
+  {
+    "id": "j01-s014",
+    "journey_id": "journey-01",
+    "number": 14,
+    "level": "N5",
+    "title": {
+      "en": "Verb Negation",
+      "zh": "动词否定：ない、ません",
+      "ja": "否定形：ない・ません"
+    },
+    "math_tool": {
+      "en": "Compatibility matrix",
+      "zh": "兼容性矩阵"
+    },
+    "objectives": [
+      "Form plain negatives with ない and polite negatives with ません",
+      "Match each ending to the correct stem (使わない, 使いません)",
+      "Avoid mixed forms such as 使わません"
+    ],
+    "recommended_prerequisites": [
+      "j01-s012",
+      "j01-s013"
+    ],
+    "related_knowledge_ids": [
+      "stem-compatibility",
+      "godan-verb-transformation",
+      "wont-eat-this"
+    ],
+    "related_lab_ids": [
+      "verb-matrix",
+      "grammar-operators"
+    ]
+  },
+  {
+    "id": "j01-s015",
+    "journey_id": "journey-01",
+    "number": 15,
+    "level": "N5",
+    "title": {
+      "en": "Past Tense",
+      "zh": "过去式与过去否定",
+      "ja": "過去形"
+    },
+    "math_tool": {
+      "en": "Tense matrix",
+      "zh": "时态矩阵"
+    },
+    "objectives": [
+      "Form past and past-negative forms in plain and polite styles",
+      "See a verb form as f(tense, polarity, formality)",
+      "Talk about what you did and did not do"
+    ],
+    "recommended_prerequisites": [
+      "j01-s013",
+      "j01-s014"
+    ],
+    "related_knowledge_ids": [
+      "tense-polarity-formality"
+    ],
+    "related_lab_ids": [
+      "verb-matrix",
+      "sentence-builder"
+    ]
+  },
+  {
+    "id": "j01-s016",
+    "journey_id": "journey-01",
+    "number": 16,
+    "level": "N5",
+    "title": {
+      "en": "Location & Direction",
+      "zh": "场所与方向：に、で、へ",
+      "ja": "場所と方向：に・で・へ"
+    },
+    "math_tool": {
+      "en": "Spatial relations",
+      "zh": "空间关系"
+    },
+    "objectives": [
+      "Use に for destination and existence location",
+      "Use で for where an action happens",
+      "Use へ for direction of movement"
+    ],
+    "recommended_prerequisites": [
+      "j01-s015"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s017",
+    "journey_id": "journey-01",
+    "number": 17,
+    "level": "N5",
+    "title": {
+      "en": "Existence & Position",
+      "zh": "存在与位置：ある、いる",
+      "ja": "存在：ある・いる"
+    },
+    "math_tool": {
+      "en": "Existence relation",
+      "zh": "存在关系"
+    },
+    "objectives": [
+      "Choose ある for things and いる for living beings",
+      "Describe positions with 上, 下, 中, 前, 後ろ",
+      "Ask where things and people are"
+    ],
+    "recommended_prerequisites": [
+      "j01-s016"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s018",
+    "journey_id": "journey-01",
+    "number": 18,
+    "level": "N5",
+    "title": {
+      "en": "Adjectives",
+      "zh": "い形容词与な形容词",
+      "ja": "形容詞"
+    },
+    "math_tool": {
+      "en": "Attributes and states",
+      "zh": "属性与状态"
+    },
+    "objectives": [
+      "Tell い-adjectives from な-adjectives",
+      "Use adjectives before nouns and as predicates",
+      "Make adjectives negative and past"
+    ],
+    "recommended_prerequisites": [
+      "j01-s017"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s019",
+    "journey_id": "journey-01",
+    "number": 19,
+    "level": "N5",
+    "title": {
+      "en": "Te-form & Requests",
+      "zh": "て形、请求与动作连接",
+      "ja": "て形とお願い"
+    },
+    "math_tool": {
+      "en": "Transformation rules",
+      "zh": "变换规则"
+    },
+    "objectives": [
+      "Build the te-form for all verb groups",
+      "Make polite requests with てください",
+      "Link actions in order with て"
+    ],
+    "recommended_prerequisites": [
+      "j01-s012"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s020",
+    "journey_id": "journey-01",
+    "number": 20,
+    "level": "N5",
+    "title": {
+      "en": "N5 Consolidation",
+      "zh": "N5综合应用与评测",
+      "ja": "N5のまとめ"
+    },
+    "math_tool": {
+      "en": "Knowledge integration",
+      "zh": "知识整合"
+    },
+    "objectives": [
+      "Review the N5 foundations across reading, listening and speaking",
+      "Read and write short connected texts",
+      "Find gaps and revisit earlier stages freely"
+    ],
+    "recommended_prerequisites": [
+      "j01-s019"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s021",
+    "journey_id": "journey-01",
+    "number": 21,
+    "level": "N4",
+    "title": {
+      "en": "Extended Particles",
+      "zh": "助词拓展",
+      "ja": "助詞の広がり"
+    },
+    "math_tool": {
+      "en": "Relation mapping",
+      "zh": "关系映射"
+    },
+    "objectives": [
+      "Use と, も, や, から, まで and より in context",
+      "Read particles as relations between phrases",
+      "Combine particles such as には and では"
+    ],
+    "recommended_prerequisites": [
+      "j01-s020"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s022",
+    "journey_id": "journey-01",
+    "number": 22,
+    "level": "N4",
+    "title": {
+      "en": "Progressive & Resultant States",
+      "zh": "ている与持续状态",
+      "ja": "「ている」"
+    },
+    "math_tool": {
+      "en": "Time function",
+      "zh": "时间函数"
+    },
+    "objectives": [
+      "Use ている for actions in progress",
+      "Use ている for resulting states (結婚している)",
+      "Tell the two meanings apart from the verb type"
+    ],
+    "recommended_prerequisites": [
+      "j01-s021"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s023",
+    "journey_id": "journey-01",
+    "number": 23,
+    "level": "N4",
+    "title": {
+      "en": "Event Sequence",
+      "zh": "动作顺序",
+      "ja": "動作の順番"
+    },
+    "math_tool": {
+      "en": "Event sequence",
+      "zh": "事件序列"
+    },
+    "objectives": [
+      "Order events with てから, 前に and 後で",
+      "Narrate a routine step by step",
+      "Use time expressions to anchor a sequence"
+    ],
+    "recommended_prerequisites": [
+      "j01-s022"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s024",
+    "journey_id": "journey-01",
+    "number": 24,
+    "level": "N4",
+    "title": {
+      "en": "Frequency & Degree",
+      "zh": "频率、副词与程度",
+      "ja": "頻度と程度"
+    },
+    "math_tool": {
+      "en": "Degree scale",
+      "zh": "程度尺度"
+    },
+    "objectives": [
+      "Express frequency with いつも, よく, ときどき, あまり, ぜんぜん",
+      "Express degree with とても, すこし, かなり",
+      "Match negative-only adverbs with negative verbs"
+    ],
+    "recommended_prerequisites": [
+      "j01-s023"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s025",
+    "journey_id": "journey-01",
+    "number": 25,
+    "level": "N4",
+    "title": {
+      "en": "Desire",
+      "zh": "欲望：たい、ほしい",
+      "ja": "願望：たい・ほしい"
+    },
+    "math_tool": {
+      "en": "Desire operator",
+      "zh": "欲望算符"
+    },
+    "objectives": [
+      "Say what you want to do with たい",
+      "Say what you want to have with ほしい",
+      "Talk about other people's wishes carefully (たがる)"
+    ],
+    "recommended_prerequisites": [
+      "j01-s024"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": [
+      "grammar-operators"
+    ]
+  },
+  {
+    "id": "j01-s026",
+    "journey_id": "journey-01",
+    "number": 26,
+    "level": "N4",
+    "title": {
+      "en": "Intention & Plans",
+      "zh": "意志、邀请与计划",
+      "ja": "意志と計画"
+    },
+    "math_tool": {
+      "en": "Intention operator",
+      "zh": "意图算符"
+    },
+    "objectives": [
+      "Use the volitional form to invite and decide (行こう)",
+      "State plans with つもり and 予定",
+      "Compare intending not to do with not intending to do"
+    ],
+    "recommended_prerequisites": [
+      "j01-s025",
+      "j01-s014"
+    ],
+    "related_knowledge_ids": [
+      "wont-eat-this",
+      "negation-intention"
+    ],
+    "related_lab_ids": [
+      "grammar-operators"
+    ]
+  },
+  {
+    "id": "j01-s027",
+    "journey_id": "journey-01",
+    "number": 27,
+    "level": "N4",
+    "title": {
+      "en": "Potential & Ability",
+      "zh": "可能形与能力表达",
+      "ja": "可能形"
+    },
+    "math_tool": {
+      "en": "Possibility operator",
+      "zh": "可能性算符"
+    },
+    "objectives": [
+      "Form potential verbs (書ける, 食べられる)",
+      "Use ことができる for ability",
+      "Mark the object of potential verbs with が"
+    ],
+    "recommended_prerequisites": [
+      "j01-s026"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": [
+      "grammar-operators"
+    ]
+  },
+  {
+    "id": "j01-s028",
+    "journey_id": "journey-01",
+    "number": 28,
+    "level": "N4",
+    "title": {
+      "en": "Permission & Prohibition",
+      "zh": "许可与禁止",
+      "ja": "許可と禁止"
+    },
+    "math_tool": {
+      "en": "Deontic logic",
+      "zh": "道义逻辑"
+    },
+    "objectives": [
+      "Ask and give permission with てもいい",
+      "Prohibit with てはいけない",
+      "Read signs and rules in daily life"
+    ],
+    "recommended_prerequisites": [
+      "j01-s027"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": [
+      "grammar-operators"
+    ]
+  },
+  {
+    "id": "j01-s029",
+    "journey_id": "journey-01",
+    "number": 29,
+    "level": "N4",
+    "title": {
+      "en": "Obligation & Necessity",
+      "zh": "义务与必要性",
+      "ja": "義務と必要"
+    },
+    "math_tool": {
+      "en": "Negation scope",
+      "zh": "否定作用域"
+    },
+    "objectives": [
+      "Express must with なければならない and なくてはいけない",
+      "Express no need with なくてもいい",
+      "See how double negation creates obligation"
+    ],
+    "recommended_prerequisites": [
+      "j01-s014",
+      "j01-s028"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": [
+      "grammar-operators"
+    ]
+  },
+  {
+    "id": "j01-s030",
+    "journey_id": "journey-01",
+    "number": 30,
+    "level": "N4",
+    "title": {
+      "en": "Comparison",
+      "zh": "比较与最高级",
+      "ja": "比較"
+    },
+    "math_tool": {
+      "en": "Order relation",
+      "zh": "序关系"
+    },
+    "objectives": [
+      "Compare two things with より and ほうが",
+      "Say the most with いちばん",
+      "Ask which is more or most"
+    ],
+    "recommended_prerequisites": [
+      "j01-s029"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s031",
+    "journey_id": "journey-01",
+    "number": 31,
+    "level": "N4",
+    "title": {
+      "en": "Reasons & Causes",
+      "zh": "原因与理由",
+      "ja": "理由と原因"
+    },
+    "math_tool": {
+      "en": "Causal relation",
+      "zh": "因果关系"
+    },
+    "objectives": [
+      "Give reasons with から and ので",
+      "Choose between subjective and softer explanations",
+      "Ask why with どうして and なぜ"
+    ],
+    "recommended_prerequisites": [
+      "j01-s030"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s032",
+    "journey_id": "journey-01",
+    "number": 32,
+    "level": "N4",
+    "title": {
+      "en": "Contrast",
+      "zh": "转折与对比",
+      "ja": "逆接と対比"
+    },
+    "math_tool": {
+      "en": "Contrast relation",
+      "zh": "对照关系"
+    },
+    "objectives": [
+      "Link contrasting clauses with が and けど",
+      "Contrast topics with は",
+      "Soften statements with けど at the end"
+    ],
+    "recommended_prerequisites": [
+      "j01-s031"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s033",
+    "journey_id": "journey-01",
+    "number": 33,
+    "level": "N4",
+    "title": {
+      "en": "Conditional Expressions",
+      "zh": "四种基本条件句",
+      "ja": "条件：と・ば・たら・なら"
+    },
+    "math_tool": {
+      "en": "Conditional logic",
+      "zh": "条件逻辑"
+    },
+    "objectives": [
+      "Meet と, ば, たら and なら",
+      "Choose a conditional by its typical use",
+      "Make simple if-then sentences"
+    ],
+    "recommended_prerequisites": [
+      "j01-s015"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s034",
+    "journey_id": "journey-01",
+    "number": 34,
+    "level": "N4",
+    "title": {
+      "en": "Experience & Examples",
+      "zh": "经历与动作举例",
+      "ja": "経験と例示"
+    },
+    "math_tool": {
+      "en": "Event sets",
+      "zh": "事件集合"
+    },
+    "objectives": [
+      "Talk about experiences with たことがある",
+      "List example actions with たり…たりする",
+      "Ask about past experiences"
+    ],
+    "recommended_prerequisites": [
+      "j01-s033"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s035",
+    "journey_id": "journey-01",
+    "number": 35,
+    "level": "N4",
+    "title": {
+      "en": "Giving & Receiving",
+      "zh": "授受表达",
+      "ja": "やりもらい"
+    },
+    "math_tool": {
+      "en": "Directed relation graph",
+      "zh": "有向关系图"
+    },
+    "objectives": [
+      "Use あげる, くれる and もらう with the right viewpoint",
+      "Extend them to actions (てあげる, てくれる, てもらう)",
+      "Show gratitude through grammar"
+    ],
+    "recommended_prerequisites": [
+      "j01-s034"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s036",
+    "journey_id": "journey-01",
+    "number": 36,
+    "level": "N4",
+    "title": {
+      "en": "Belief & Quotation",
+      "zh": "推测与引用",
+      "ja": "推量と引用"
+    },
+    "math_tool": {
+      "en": "Uncertainty",
+      "zh": "不确定性"
+    },
+    "objectives": [
+      "Quote with と言う and と思う",
+      "Guess with でしょう and かもしれない",
+      "Separate what you say, think and suppose"
+    ],
+    "recommended_prerequisites": [
+      "j01-s035"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s037",
+    "journey_id": "journey-01",
+    "number": 37,
+    "level": "N4",
+    "title": {
+      "en": "Nominalisation & Clauses",
+      "zh": "名词化与修饰从句",
+      "ja": "名詞化と連体修飾"
+    },
+    "math_tool": {
+      "en": "Nested functions",
+      "zh": "嵌套函数"
+    },
+    "objectives": [
+      "Turn verbs into nouns with の and こと",
+      "Modify nouns with whole clauses",
+      "Read longer noun phrases from the end"
+    ],
+    "recommended_prerequisites": [
+      "j01-s036"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s038",
+    "journey_id": "journey-01",
+    "number": 38,
+    "level": "N4",
+    "title": {
+      "en": "Passive & Causative",
+      "zh": "被动与使役基础",
+      "ja": "受身と使役"
+    },
+    "math_tool": {
+      "en": "Operator transformation",
+      "zh": "算符变换"
+    },
+    "objectives": [
+      "Form basic passive and causative verbs",
+      "See who acts and who is affected",
+      "Recognise the passive of suffering"
+    ],
+    "recommended_prerequisites": [
+      "j01-s037"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s039",
+    "journey_id": "journey-01",
+    "number": 39,
+    "level": "N4",
+    "title": {
+      "en": "Colloquial Japanese",
+      "zh": "口语缩略与终助词",
+      "ja": "話し言葉と終助詞"
+    },
+    "math_tool": {
+      "en": "Pragmatic model",
+      "zh": "语用模型"
+    },
+    "objectives": [
+      "Recognise contractions such as ちゃう, なきゃ and てる",
+      "Use ね, よ and よね appropriately",
+      "Label casual speech and its register"
+    ],
+    "recommended_prerequisites": [
+      "j01-s038"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s040",
+    "journey_id": "journey-01",
+    "number": 40,
+    "level": "N4",
+    "title": {
+      "en": "N4 Consolidation",
+      "zh": "N4综合应用与评测",
+      "ja": "N4のまとめ"
+    },
+    "math_tool": {
+      "en": "Knowledge integration",
+      "zh": "知识整合"
+    },
+    "objectives": [
+      "Review the N4 expansion across all skills",
+      "Read and listen to longer everyday texts",
+      "Find gaps and revisit earlier stages freely"
+    ],
+    "recommended_prerequisites": [
+      "j01-s039"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s041",
+    "journey_id": "journey-01",
+    "number": 41,
+    "level": "N3",
+    "title": {
+      "en": "Intermediate Sentence Analysis",
+      "zh": "初级语法整合与中级句法",
+      "ja": "中級の文の分析"
+    },
+    "math_tool": {
+      "en": "Syntax tree",
+      "zh": "句法树"
+    },
+    "objectives": [
+      "Break long sentences into clauses",
+      "Find the main predicate and its dependents",
+      "Connect beginner grammar into intermediate structures"
+    ],
+    "recommended_prerequisites": [
+      "j01-s040"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s042",
+    "journey_id": "journey-01",
+    "number": 42,
+    "level": "N3",
+    "title": {
+      "en": "Completion & Preparation",
+      "zh": "完成、准备与尝试",
+      "ja": "完了・準備・試み"
+    },
+    "math_tool": {
+      "en": "State transition",
+      "zh": "状态转换"
+    },
+    "objectives": [
+      "Use てしまう for completion and regret",
+      "Use ておく for preparation",
+      "Use てみる for trying something"
+    ],
+    "recommended_prerequisites": [
+      "j01-s041"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s043",
+    "journey_id": "journey-01",
+    "number": 43,
+    "level": "N3",
+    "title": {
+      "en": "Continuation & Change",
+      "zh": "动作持续与变化",
+      "ja": "継続と変化"
+    },
+    "math_tool": {
+      "en": "Dynamic process",
+      "zh": "动态过程"
+    },
+    "objectives": [
+      "Describe change with ようになる and くなる／になる",
+      "Use ていく and てくる for change over time",
+      "Express continuation with 続ける"
+    ],
+    "recommended_prerequisites": [
+      "j01-s042"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s044",
+    "journey_id": "journey-01",
+    "number": 44,
+    "level": "N3",
+    "title": {
+      "en": "Habits & Decisions",
+      "zh": "习惯、规则与决定",
+      "ja": "習慣と決定"
+    },
+    "math_tool": {
+      "en": "State migration",
+      "zh": "状态迁移"
+    },
+    "objectives": [
+      "Use ことにする and ことになる for decisions",
+      "Use ようにする for habits you try to keep",
+      "Tell personal decisions from outside decisions"
+    ],
+    "recommended_prerequisites": [
+      "j01-s043"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s045",
+    "journey_id": "journey-01",
+    "number": 45,
+    "level": "N3",
+    "title": {
+      "en": "Purpose & Means",
+      "zh": "目的与手段",
+      "ja": "目的と手段"
+    },
+    "math_tool": {
+      "en": "Objective function",
+      "zh": "目标函数"
+    },
+    "objectives": [
+      "Express purpose with ために and ように",
+      "Express means with で and によって",
+      "Choose ために or ように by the verb type"
+    ],
+    "recommended_prerequisites": [
+      "j01-s044"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s046",
+    "journey_id": "journey-01",
+    "number": 46,
+    "level": "N3",
+    "title": {
+      "en": "Intention & Scope",
+      "zh": "意图、否定与作用域",
+      "ja": "意図と否定の作用域"
+    },
+    "math_tool": {
+      "en": "Nested operators",
+      "zh": "嵌套算符"
+    },
+    "objectives": [
+      "Compare 食べないつもりだ with 食べるつもりはない",
+      "Model scope as I(N(V)) versus N(I(V))",
+      "Express determination and refusal precisely"
+    ],
+    "recommended_prerequisites": [
+      "j01-s014",
+      "j01-s026"
+    ],
+    "related_knowledge_ids": [
+      "negation-intention",
+      "wont-eat-this"
+    ],
+    "related_lab_ids": [
+      "grammar-operators"
+    ]
+  },
+  {
+    "id": "j01-s047",
+    "journey_id": "journey-01",
+    "number": 47,
+    "level": "N3",
+    "title": {
+      "en": "Inference & Hearsay",
+      "zh": "推测、传闻与判断",
+      "ja": "推量と伝聞"
+    },
+    "math_tool": {
+      "en": "Information source model",
+      "zh": "信息来源模型"
+    },
+    "objectives": [
+      "Use そうだ, ようだ, らしい and みたい",
+      "Separate what you see, infer and hear",
+      "Mark how certain you are"
+    ],
+    "recommended_prerequisites": [
+      "j01-s046"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s048",
+    "journey_id": "journey-01",
+    "number": 48,
+    "level": "N3",
+    "title": {
+      "en": "Expectation & Explanation",
+      "zh": "预期与解释",
+      "ja": "予想と説明"
+    },
+    "math_tool": {
+      "en": "Reasoning structure",
+      "zh": "推理结构"
+    },
+    "objectives": [
+      "Use はずだ for expectation",
+      "Use わけだ and のだ／んです for explanation",
+      "Follow the logic behind a statement"
+    ],
+    "recommended_prerequisites": [
+      "j01-s047"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s049",
+    "journey_id": "journey-01",
+    "number": 49,
+    "level": "N3",
+    "title": {
+      "en": "Advanced Conditionals",
+      "zh": "复杂条件与假设",
+      "ja": "複雑な条件"
+    },
+    "math_tool": {
+      "en": "Conditional logic",
+      "zh": "条件逻辑"
+    },
+    "objectives": [
+      "Use counterfactual conditionals",
+      "Combine conditionals with other grammar",
+      "Express regret with ばよかった"
+    ],
+    "recommended_prerequisites": [
+      "j01-s033"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s050",
+    "journey_id": "journey-01",
+    "number": 50,
+    "level": "N3",
+    "title": {
+      "en": "Concession & Expectations",
+      "zh": "让步与反预期",
+      "ja": "譲歩と予想外"
+    },
+    "math_tool": {
+      "en": "Expectation deviation",
+      "zh": "预期偏差"
+    },
+    "objectives": [
+      "Use のに and ても for concession",
+      "Express surprise against expectation",
+      "Read the speaker's feeling behind contrast"
+    ],
+    "recommended_prerequisites": [
+      "j01-s049"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s051",
+    "journey_id": "journey-01",
+    "number": 51,
+    "level": "N3",
+    "title": {
+      "en": "Limitation & Scope",
+      "zh": "限定、范围与程度",
+      "ja": "限定と範囲"
+    },
+    "math_tool": {
+      "en": "Sets and ranges",
+      "zh": "集合与范围"
+    },
+    "objectives": [
+      "Limit with だけ, しか…ない and ばかり",
+      "Express extent with ほど and くらい",
+      "Compare the nuance of each limiter"
+    ],
+    "recommended_prerequisites": [
+      "j01-s050"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s052",
+    "journey_id": "journey-01",
+    "number": 52,
+    "level": "N3",
+    "title": {
+      "en": "Advanced Causality",
+      "zh": "复杂因果关系",
+      "ja": "複雑な因果"
+    },
+    "math_tool": {
+      "en": "Causal network",
+      "zh": "因果网络"
+    },
+    "objectives": [
+      "Use おかげで and せいで",
+      "Explain results with ため and から",
+      "Weigh positive and negative causes"
+    ],
+    "recommended_prerequisites": [
+      "j01-s051"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s053",
+    "journey_id": "journey-01",
+    "number": 53,
+    "level": "N3",
+    "title": {
+      "en": "Compound Particles",
+      "zh": "复合助词与抽象关系",
+      "ja": "複合助詞"
+    },
+    "math_tool": {
+      "en": "Relation functions",
+      "zh": "关系函数"
+    },
+    "objectives": [
+      "Use について, に対して, によって and として",
+      "Read abstract relations in writing",
+      "Choose compound particles by meaning"
+    ],
+    "recommended_prerequisites": [
+      "j01-s052"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s054",
+    "journey_id": "journey-01",
+    "number": 54,
+    "level": "N3",
+    "title": {
+      "en": "Composite Operators",
+      "zh": "被动、使役与算符复合",
+      "ja": "受身・使役の複合"
+    },
+    "math_tool": {
+      "en": "Operator composition",
+      "zh": "算符复合"
+    },
+    "objectives": [
+      "Read causative-passive forms (させられる)",
+      "Compose several grammatical operators",
+      "Keep track of who does what to whom"
+    ],
+    "recommended_prerequisites": [
+      "j01-s038"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s055",
+    "journey_id": "journey-01",
+    "number": 55,
+    "level": "N3",
+    "title": {
+      "en": "Honorifics & Social Relations",
+      "zh": "敬语与社会关系",
+      "ja": "敬語と人間関係"
+    },
+    "math_tool": {
+      "en": "Relationship network",
+      "zh": "关系网络"
+    },
+    "objectives": [
+      "Tell respectful, humble and polite language apart",
+      "Use common honorific verbs",
+      "Choose speech style by relationship"
+    ],
+    "recommended_prerequisites": [
+      "j01-s054"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s056",
+    "journey_id": "journey-01",
+    "number": 56,
+    "level": "N3",
+    "title": {
+      "en": "Manga Language & Register",
+      "zh": "漫画语言与人物语气",
+      "ja": "マンガの言葉と話し方"
+    },
+    "math_tool": {
+      "en": "Register analysis",
+      "zh": "语域分析"
+    },
+    "objectives": [
+      "Recognise character speech styles and pronouns",
+      "Read rough, dramatic and gendered registers safely",
+      "Separate manga speech from everyday speech"
+    ],
+    "recommended_prerequisites": [
+      "j01-s055"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s057",
+    "journey_id": "journey-01",
+    "number": 57,
+    "level": "N3",
+    "title": {
+      "en": "Feelings & Evaluation",
+      "zh": "情绪、描述与评价",
+      "ja": "気持ちと評価"
+    },
+    "math_tool": {
+      "en": "Semantic dimensions",
+      "zh": "语义维度"
+    },
+    "objectives": [
+      "Describe feelings with nuance",
+      "Evaluate people and things politely or casually",
+      "Use onomatopoeia for feelings"
+    ],
+    "recommended_prerequisites": [
+      "j01-s056"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s058",
+    "journey_id": "journey-01",
+    "number": 58,
+    "level": "N3",
+    "title": {
+      "en": "Narrative & Reading",
+      "zh": "连贯叙述与阅读理解",
+      "ja": "物語と読解"
+    },
+    "math_tool": {
+      "en": "Information structure",
+      "zh": "信息结构"
+    },
+    "objectives": [
+      "Follow connectors through longer texts",
+      "Write a connected personal narrative",
+      "Track topic and information flow"
+    ],
+    "recommended_prerequisites": [
+      "j01-s057"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s059",
+    "journey_id": "journey-01",
+    "number": 59,
+    "level": "N3",
+    "title": {
+      "en": "Integrated Language Skills",
+      "zh": "综合词汇、汉字、听力与会话",
+      "ja": "総合的な言語技能"
+    },
+    "math_tool": {
+      "en": "Integrated practice",
+      "zh": "综合训练"
+    },
+    "objectives": [
+      "Combine vocabulary, kanji, listening and conversation",
+      "Handle realistic tasks end to end",
+      "Notice remaining weak points"
+    ],
+    "recommended_prerequisites": [
+      "j01-s058"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  },
+  {
+    "id": "j01-s060",
+    "journey_id": "journey-01",
+    "number": 60,
+    "level": "N3",
+    "title": {
+      "en": "N3 Consolidation",
+      "zh": "N3综合评测与知识补漏",
+      "ja": "N3のまとめ"
+    },
+    "math_tool": {
+      "en": "Ability assessment",
+      "zh": "能力评估"
+    },
+    "objectives": [
+      "Review the whole journey",
+      "Assess yourself across all skills",
+      "Fill gaps and plan what comes after"
+    ],
+    "recommended_prerequisites": [
+      "j01-s059"
+    ],
+    "related_knowledge_ids": [],
+    "related_lab_ids": []
+  }
+]

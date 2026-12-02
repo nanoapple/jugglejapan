@@ -374,5 +374,494 @@
     "worlds": [
       "explorer"
     ]
+  },
+  {
+    "id": "sushi",
+    "japanese": "すし",
+    "reading": "すし",
+    "romaji": "sushi",
+    "english": "Sushi",
+    "chinese": "寿司",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "寿司"
+  },
+  {
+    "id": "station",
+    "japanese": "えき",
+    "reading": "えき",
+    "romaji": "eki",
+    "english": "Station",
+    "chinese": "车站",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "駅"
+  },
+  {
+    "id": "water",
+    "japanese": "みず",
+    "reading": "みず",
+    "romaji": "mizu",
+    "english": "Water",
+    "chinese": "水",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "水"
+  },
+  {
+    "id": "tea",
+    "japanese": "おちゃ",
+    "reading": "おちゃ",
+    "romaji": "ocha",
+    "english": "Tea (green tea)",
+    "chinese": "茶",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "お茶",
+    "note": "お is a polite prefix; ちゃ is a combined sound taught in Stage 04."
+  },
+  {
+    "id": "home",
+    "japanese": "いえ",
+    "reading": "いえ",
+    "romaji": "ie",
+    "english": "Home; house",
+    "chinese": "家",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "家"
+  },
+  {
+    "id": "cat",
+    "japanese": "ねこ",
+    "reading": "ねこ",
+    "romaji": "neko",
+    "english": "Cat",
+    "chinese": "猫",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "猫"
+  },
+  {
+    "id": "dog",
+    "japanese": "いぬ",
+    "reading": "いぬ",
+    "romaji": "inu",
+    "english": "Dog",
+    "chinese": "狗",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "犬"
+  },
+  {
+    "id": "flower",
+    "japanese": "はな",
+    "reading": "はな",
+    "romaji": "hana",
+    "english": "Flower",
+    "chinese": "花",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "花",
+    "note": "Also means nose (鼻) with a different pitch."
+  },
+  {
+    "id": "dream",
+    "japanese": "ゆめ",
+    "reading": "ゆめ",
+    "romaji": "yume",
+    "english": "Dream",
+    "chinese": "梦",
+    "worlds": [
+      "manga",
+      "inner-voice"
+    ],
+    "kanji": "夢"
+  },
+  {
+    "id": "strength",
+    "japanese": "ちから",
+    "reading": "ちから",
+    "romaji": "chikara",
+    "english": "Strength; power",
+    "chinese": "力量",
+    "worlds": [
+      "manga"
+    ],
+    "kanji": "力"
+  },
+  {
+    "id": "companion",
+    "japanese": "なかま",
+    "reading": "なかま",
+    "romaji": "nakama",
+    "english": "Companion; comrade; teammate",
+    "chinese": "伙伴",
+    "worlds": [
+      "manga"
+    ],
+    "kanji": "仲間",
+    "note": "A favourite word in adventure stories: a trusted member of your group."
+  },
+  {
+    "id": "heart",
+    "japanese": "こころ",
+    "reading": "こころ",
+    "romaji": "kokoro",
+    "english": "Heart; mind",
+    "chinese": "心",
+    "worlds": [
+      "manga",
+      "inner-voice"
+    ],
+    "kanji": "心",
+    "note": "The emotional and mental heart, not the organ (心臓)."
+  },
+  {
+    "id": "sky",
+    "japanese": "そら",
+    "reading": "そら",
+    "romaji": "sora",
+    "english": "Sky",
+    "chinese": "天空",
+    "worlds": [
+      "manga",
+      "explorer"
+    ],
+    "kanji": "空"
+  },
+  {
+    "id": "star",
+    "japanese": "ほし",
+    "reading": "ほし",
+    "romaji": "hoshi",
+    "english": "Star",
+    "chinese": "星星",
+    "worlds": [
+      "manga"
+    ],
+    "kanji": "星"
+  },
+  {
+    "id": "happy",
+    "japanese": "うれしい",
+    "reading": "うれしい",
+    "romaji": "ureshii",
+    "english": "Happy; glad",
+    "chinese": "高兴",
+    "worlds": [
+      "inner-voice"
+    ],
+    "kanji": "嬉しい",
+    "note": "An い-adjective (Stage 18). Usually about your own feeling right now."
+  },
+  {
+    "id": "sad",
+    "japanese": "かなしい",
+    "reading": "かなしい",
+    "romaji": "kanashii",
+    "english": "Sad",
+    "chinese": "悲伤",
+    "worlds": [
+      "inner-voice"
+    ],
+    "kanji": "悲しい",
+    "note": "An い-adjective (Stage 18)."
+  },
+  {
+    "id": "lonely",
+    "japanese": "さびしい",
+    "reading": "さびしい",
+    "romaji": "sabishii",
+    "english": "Lonely",
+    "chinese": "寂寞",
+    "worlds": [
+      "inner-voice"
+    ],
+    "kanji": "寂しい",
+    "note": "An い-adjective (Stage 18)."
+  },
+  {
+    "id": "fun",
+    "japanese": "たのしい",
+    "reading": "たのしい",
+    "romaji": "tanoshii",
+    "english": "Fun; enjoyable",
+    "chinese": "开心；愉快",
+    "worlds": [
+      "inner-voice"
+    ],
+    "kanji": "楽しい",
+    "note": "Describes an enjoyable experience; うれしい describes being glad."
+  },
+  {
+    "id": "like",
+    "japanese": "すき",
+    "reading": "すき",
+    "romaji": "suki",
+    "english": "Like; fond of",
+    "chinese": "喜欢",
+    "worlds": [
+      "inner-voice"
+    ],
+    "kanji": "好き",
+    "note": "A な-adjective (Stage 18): ねこが すき — I like cats."
+  },
+  {
+    "id": "hotel",
+    "japanese": "ホテル",
+    "reading": "ホテル",
+    "romaji": "hoteru",
+    "english": "Hotel",
+    "chinese": "酒店",
+    "worlds": [
+      "explorer"
+    ]
+  },
+  {
+    "id": "taxi",
+    "japanese": "タクシー",
+    "reading": "タクシー",
+    "romaji": "takushii",
+    "english": "Taxi",
+    "chinese": "出租车",
+    "worlds": [
+      "explorer"
+    ]
+  },
+  {
+    "id": "bus",
+    "japanese": "バス",
+    "reading": "バス",
+    "romaji": "basu",
+    "english": "Bus",
+    "chinese": "公交车",
+    "worlds": [
+      "explorer"
+    ],
+    "note": "バス can also mean bath (from English bath), as in バスタオル."
+  },
+  {
+    "id": "camera",
+    "japanese": "カメラ",
+    "reading": "カメラ",
+    "romaji": "kamera",
+    "english": "Camera",
+    "chinese": "相机",
+    "worlds": [
+      "explorer"
+    ]
+  },
+  {
+    "id": "restaurant",
+    "japanese": "レストラン",
+    "reading": "レストラン",
+    "romaji": "resutoran",
+    "english": "Restaurant",
+    "chinese": "餐厅",
+    "worlds": [
+      "explorer"
+    ],
+    "note": "Usually a Western-style restaurant; a Japanese eatery is often 食堂 or 店."
+  },
+  {
+    "id": "anime",
+    "japanese": "アニメ",
+    "reading": "アニメ",
+    "romaji": "anime",
+    "english": "Anime; animation",
+    "chinese": "动画",
+    "worlds": [
+      "manga"
+    ],
+    "note": "In Japanese it means any animation, not only Japanese-style anime."
+  },
+  {
+    "id": "manga-comics",
+    "japanese": "マンガ",
+    "reading": "マンガ",
+    "romaji": "manga",
+    "english": "Manga; comics",
+    "chinese": "漫画",
+    "worlds": [
+      "manga"
+    ],
+    "kanji": "漫画",
+    "note": "Often written in katakana or as 漫画."
+  },
+  {
+    "id": "robot",
+    "japanese": "ロボット",
+    "reading": "ロボット",
+    "romaji": "robotto",
+    "english": "Robot",
+    "chinese": "机器人",
+    "worlds": [
+      "manga"
+    ]
+  },
+  {
+    "id": "hero",
+    "japanese": "ヒーロー",
+    "reading": "ヒーロー",
+    "romaji": "hiiroo",
+    "english": "Hero",
+    "chinese": "英雄",
+    "worlds": [
+      "manga"
+    ],
+    "note": "Often a superhero or action hero; a story's main character is 主人公."
+  },
+  {
+    "id": "power",
+    "japanese": "パワー",
+    "reading": "パワー",
+    "romaji": "pawaa",
+    "english": "Power",
+    "chinese": "力量；能量",
+    "worlds": [
+      "manga"
+    ],
+    "note": "Energetic or physical power; compare native ちから."
+  },
+  {
+    "id": "team",
+    "japanese": "チーム",
+    "reading": "チーム",
+    "romaji": "chiimu",
+    "english": "Team",
+    "chinese": "团队；队伍",
+    "worlds": [
+      "manga",
+      "explorer"
+    ]
+  },
+  {
+    "id": "stress",
+    "japanese": "ストレス",
+    "reading": "ストレス",
+    "romaji": "sutoresu",
+    "english": "Stress",
+    "chinese": "压力",
+    "worlds": [
+      "inner-voice"
+    ],
+    "note": "Psychological stress; ストレスがたまる means stress builds up."
+  },
+  {
+    "id": "relax",
+    "japanese": "リラックス",
+    "reading": "リラックス",
+    "romaji": "rirakkusu",
+    "english": "Relaxation; to relax",
+    "chinese": "放松",
+    "worlds": [
+      "inner-voice"
+    ],
+    "note": "Used as a noun or with する: リラックスする (to relax)."
+  },
+  {
+    "id": "roman",
+    "japanese": "ロマン",
+    "reading": "ロマン",
+    "romaji": "roman",
+    "english": "Romance; a romantic ideal",
+    "chinese": "浪漫；梦想",
+    "worlds": [
+      "inner-voice",
+      "manga"
+    ],
+    "note": "From French roman. Means a grand dream or sense of adventure (男のロマン), not a love affair."
+  },
+  {
+    "id": "sports",
+    "japanese": "スポーツ",
+    "reading": "スポーツ",
+    "romaji": "supootsu",
+    "english": "Sports",
+    "chinese": "体育运动",
+    "worlds": [
+      "inner-voice",
+      "explorer"
+    ]
+  },
+  {
+    "id": "drama",
+    "japanese": "ドラマ",
+    "reading": "ドラマ",
+    "romaji": "dorama",
+    "english": "Drama; TV series",
+    "chinese": "电视剧",
+    "worlds": [
+      "inner-voice"
+    ],
+    "note": "Usually a TV drama series, not theatre."
+  },
+  {
+    "id": "melody",
+    "japanese": "メロディー",
+    "reading": "メロディー",
+    "romaji": "merodii",
+    "english": "Melody",
+    "chinese": "旋律",
+    "worlds": [
+      "inner-voice"
+    ]
+  },
+  {
+    "id": "love",
+    "japanese": "あい",
+    "reading": "あい",
+    "romaji": "ai",
+    "english": "Love",
+    "chinese": "爱",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "愛"
+  },
+  {
+    "id": "blue",
+    "japanese": "あお",
+    "reading": "あお",
+    "romaji": "ao",
+    "english": "Blue",
+    "chinese": "蓝色",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "青"
+  },
+  {
+    "id": "face",
+    "japanese": "かお",
+    "reading": "かお",
+    "romaji": "kao",
+    "english": "Face",
+    "chinese": "脸",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "顔"
+  },
+  {
+    "id": "above",
+    "japanese": "うえ",
+    "reading": "うえ",
+    "romaji": "ue",
+    "english": "Above; up; top",
+    "chinese": "上面",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "上"
   }
 ]

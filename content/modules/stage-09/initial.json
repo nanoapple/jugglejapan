@@ -1,0 +1,27 @@
+{
+  "id": "j01-s009-initial",
+  "stage_id": "j01-s009",
+  "kind": "initial",
+  "core": true,
+  "title": {
+    "en": "Topic, object and verb",
+    "zh": "话题、宾语与动词"
+  },
+  "summary": "Built from your note: Basic Japanese Sentence Structure.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "related_knowledge_ids": [
+    "sentence-basics"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Your existing note on sentence structure is the core material for this stage.",
+      "zh": "你已有的句子结构笔记就是本阶段的核心材料。"
+    },
+    {
+      "type": "knowledge",
+      "id": "sentence-basics"
+    }
+  ]
+}

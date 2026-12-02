@@ -1,0 +1,99 @@
+{
+  "id": "j01-s002-review",
+  "stage_id": "j01-s002",
+  "kind": "review",
+  "core": true,
+  "title": {
+    "en": "Katakana check",
+    "zh": "片假名测评"
+  },
+  "summary": "Recognition, mapping, listening and loanword meaning.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Repeat any check as often as you like. Scores are saved on this device only.",
+      "zh": "每项测评都可以反复做。分数只保存在本设备上。"
+    },
+    {
+      "type": "quiz",
+      "mode": "kana-romaji",
+      "title": "Recognise the katakana",
+      "count": 10,
+      "script": "katakana"
+    },
+    {
+      "type": "quiz",
+      "mode": "kata-hira",
+      "title": "Katakana → hiragana",
+      "count": 10
+    },
+    {
+      "type": "quiz",
+      "mode": "hira-kata",
+      "title": "Hiragana → katakana",
+      "count": 10
+    },
+    {
+      "type": "quiz",
+      "mode": "listen-kana",
+      "title": "Listen and choose",
+      "count": 8,
+      "script": "katakana"
+    },
+    {
+      "type": "quiz",
+      "mode": "word-meaning",
+      "title": "What does this loanword mean?",
+      "count": 10,
+      "pool": "stage"
+    },
+    {
+      "type": "questions",
+      "title": "Loanwords are not English",
+      "items": [
+        {
+          "prompt": "In Japanese, ロマン usually means…",
+          "options": [
+            "a love affair",
+            "a grand dream or sense of adventure",
+            "a novel"
+          ],
+          "answer": 1,
+          "explain": "ロマン comes from French roman and means a romantic ideal or adventure."
+        },
+        {
+          "prompt": "ドラマ most often refers to…",
+          "options": [
+            "a TV drama series",
+            "a stage play",
+            "anything dramatic"
+          ],
+          "answer": 0,
+          "explain": "ドラマ usually means a TV series."
+        },
+        {
+          "prompt": "Besides bus, バス can also mean…",
+          "options": [
+            "base",
+            "bath",
+            "bass"
+          ],
+          "answer": 1,
+          "explain": "As in バスタオル (bath towel)."
+        },
+        {
+          "prompt": "How many beats (morae) does カメラ have?",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1,
+          "explain": "カ・メ・ラ — three morae."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "j01-s014-reinforcement",
+  "stage_id": "j01-s014",
+  "kind": "reinforcement",
+  "core": true,
+  "title": {
+    "en": "Stem–suffix compatibility",
+    "zh": "词干与词尾的兼容性"
+  },
+  "summary": "Built from your note and error record on 使わません.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "related_knowledge_ids": [
+    "stem-compatibility",
+    "wont-eat-this"
+  ],
+  "lab_ids": [
+    "verb-matrix"
+  ],
+  "blocks": [
+    {
+      "type": "formula",
+      "text": "Compatibility = C(Stem, Suffix)"
+    },
+    {
+      "type": "knowledge",
+      "id": "stem-compatibility"
+    },
+    {
+      "type": "lab",
+      "id": "verb-matrix"
+    },
+    {
+      "type": "callout",
+      "text": "Advanced preview: 食べないつもりだ (intend not to eat) builds on these negatives. See Stage 26 and Stage 46, or the note “I Won’t Eat This”.",
+      "zh": "进阶预览：食べないつもりだ（打算不吃）建立在这些否定形之上。见第 26、46 阶段，或笔记《我不会吃这个》。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "journey-01",
+    "number": 1,
+    "title": { "en": "Road to N3", "zh": "通往 N3 之路", "ja": "N3への道" },
+    "description": "From zero Japanese towards JLPT N3 in 60 stable stages. Visit any stage at any time; there are no locks and no deadlines.",
+    "disclaimer": "These 60 stages are JuggleJapan's own N3-oriented framework, not an official JLPT syllabus. The JLPT does not publish complete lists of grammar, vocabulary or kanji, and completing the stages does not guarantee passing N3.",
+    "parts": [
+      { "id": "part-1", "level": "N5", "title": { "en": "Foundations", "zh": "基础" }, "first": 1, "last": 20 },
+      { "id": "part-2", "level": "N4", "title": { "en": "Expansion", "zh": "扩展" }, "first": 21, "last": 40 },
+      { "id": "part-3", "level": "N3", "title": { "en": "Integration", "zh": "整合" }, "first": 41, "last": 60 }
+    ]
+  }
+]

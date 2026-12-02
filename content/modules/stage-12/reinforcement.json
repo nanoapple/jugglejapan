@@ -1,0 +1,29 @@
+{
+  "id": "j01-s012-reinforcement",
+  "stage_id": "j01-s012",
+  "kind": "reinforcement",
+  "core": true,
+  "title": {
+    "en": "Godan verb matrix",
+    "zh": "五段动词矩阵"
+  },
+  "summary": "Built from your note and the verb matrix lab.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "related_knowledge_ids": [
+    "godan-verb-transformation"
+  ],
+  "lab_ids": [
+    "verb-matrix"
+  ],
+  "blocks": [
+    {
+      "type": "knowledge",
+      "id": "godan-verb-transformation"
+    },
+    {
+      "type": "lab",
+      "id": "verb-matrix"
+    }
+  ]
+}

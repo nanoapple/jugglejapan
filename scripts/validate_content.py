@@ -28,7 +28,29 @@ REFERENCES = {
     "examples": {"knowledge_ids": "knowledge", "worlds": "worlds"},
     "journal": {"knowledge_ids": "knowledge", "lab_ids": "labs"},
     "errors": {"knowledge_ids": "knowledge"},
+    "modules": {
+        "vocabulary_ids": "vocabulary",
+        "example_ids": "examples",
+        "related_knowledge_ids": "knowledge",
+        "lab_ids": "labs",
+    },
+    "stages": {
+        "recommended_prerequisites": "stages",
+        "related_knowledge_ids": "knowledge",
+        "related_lab_ids": "labs",
+    },
 }
+MODULE_KINDS = ("initial", "reinforcement", "world", "review")
+BLOCK_TYPES = {
+    "heading", "paragraph", "callout", "common_mistake", "formula", "table", "matrix",
+    "sentence", "example", "knowledge", "lab", "lab_link", "vocab", "kana-grid",
+    "kana-pairs", "quiz", "questions", "list",
+}
+QUIZ_MODES = {
+    "kana-romaji", "romaji-kana", "listen-kana", "hira-kata", "kata-hira",
+    "word-meaning", "meaning-word", "listen-word",
+}
+STAGE_COUNT = 60
 DATE_PATTERN = re.compile(r"\d{4}-\d{2}-\d{2}\Z")
 DATETIME_PATTERN = re.compile(
     r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}"
@@ -178,7 +200,142 @@ def validate_index(index):
                         errors.append(f"{where}[{j}]: expected a non-empty ID string")
                     elif identifier not in ids[target]:
                         errors.append(f"{where}[{j}]: missing {target} ID {identifier!r}")
+    _validate_journey(index, ids, errors)
     return errors
+
+
+def _is_text(value):
+    return isinstance(value, str) and value.strip() != ""
+
+
+def _validate_journey(index, ids, errors):
+    """Check the fixed 60-stage skeleton and the expandable stage modules."""
+    journeys = index.get("journeys")
+    stages = index.get("stages")
+    modules = index.get("modules")
+    if not isinstance(journeys, list) or not isinstance(stages, list) or not isinstance(modules, list):
+        return
+    for i, journey in enumerate(journeys):
+        if not isinstance(journey, dict):
+            continue
+        covered = []
+        for j, part in enumerate(journey.get("parts") or []):
+            first, last = (part.get("first"), part.get("last")) if isinstance(part, dict) else (None, None)
+            if not isinstance(first, int) or not isinstance(last, int) or first > last:
+                errors.append(f"journeys[{i}].parts[{j}]: needs integer first <= last")
+                continue
+            covered.extend(range(first, last + 1))
+        if journey.get("id") == "journey-01" and covered != list(range(1, STAGE_COUNT + 1)):
+            errors.append(f"journeys[{i}].parts: must cover stages 1-{STAGE_COUNT} in order")
+    levels = {}
+    for journey in journeys:
+        for part in (journey.get("parts") or []) if isinstance(journey, dict) else []:
+            if isinstance(part, dict) and isinstance(part.get("first"), int) and isinstance(part.get("last"), int):
+                for number in range(part["first"], part["last"] + 1):
+                    levels[(journey.get("id"), number)] = part.get("level")
+    numbers = {}
+    for i, stage in enumerate(stages):
+        if not isinstance(stage, dict):
+            continue
+        where = f"stages[{i}]"
+        number = stage.get("number")
+        journey_id = stage.get("journey_id")
+        if journey_id not in ids["journeys"]:
+            errors.append(f"{where}.journey_id: missing journey {journey_id!r}")
+        if not isinstance(number, int) or isinstance(number, bool) or not 1 <= number <= STAGE_COUNT:
+            errors.append(f"{where}.number: expected 1-{STAGE_COUNT}")
+            continue
+        key = (journey_id, number)
+        if key in numbers:
+            errors.append(f"{where}.number: duplicate stage {number} (also {numbers[key]})")
+        numbers[key] = where
+        if journey_id == "journey-01" and stage.get("id") != f"j01-s{number:03d}":
+            errors.append(f"{where}.id: expected 'j01-s{number:03d}' for stage {number}")
+        if levels.get(key) != stage.get("level"):
+            errors.append(f"{where}.level: expected {levels.get(key)!r}")
+        title = stage.get("title")
+        if not isinstance(title, dict) or not _is_text(title.get("en")) or not _is_text(title.get("zh")):
+            errors.append(f"{where}.title: needs en and zh")
+        objectives = stage.get("objectives")
+        if not isinstance(objectives, list) or not objectives or not all(_is_text(o) for o in objectives):
+            errors.append(f"{where}.objectives: needs at least one objective")
+    count = sum(1 for (journey_id, _number) in numbers if journey_id == "journey-01")
+    if count != STAGE_COUNT:
+        errors.append(f"stages: journey-01 has {count} stages, expected {STAGE_COUNT}")
+
+    for i, module in enumerate(modules):
+        if not isinstance(module, dict):
+            continue
+        where = f"modules[{i}]"
+        stage_id, kind = module.get("stage_id"), module.get("kind")
+        if stage_id not in ids["stages"]:
+            errors.append(f"{where}.stage_id: missing stage {stage_id!r}")
+        if kind not in MODULE_KINDS:
+            errors.append(f"{where}.kind: expected one of {', '.join(MODULE_KINDS)}")
+            continue
+        slug = kind
+        core = True
+        if kind == "world":
+            world, sequence = module.get("world"), module.get("sequence")
+            if world not in (1, 2, 3) or not isinstance(sequence, int) or isinstance(sequence, bool) or sequence < 1:
+                errors.append(f"{where}: world modules need world 1-3 and sequence >= 1")
+                continue
+            slug = f"w{world}-{sequence:02d}"
+            core = sequence == 1
+            if module.get("display_code") != f"W{world}.{sequence}":
+                errors.append(f"{where}.display_code: expected 'W{world}.{sequence}'")
+        if module.get("id") != f"{stage_id}-{slug}":
+            errors.append(f"{where}.id: expected '{stage_id}-{slug}'")
+        if module.get("core") is not core:
+            errors.append(f"{where}.core: expected {str(core).lower()} (core = Initial, Reinforcement, W1.1, W2.1, W3.1, Review)")
+        title = module.get("title")
+        if not isinstance(title, dict) or not _is_text(title.get("en")):
+            errors.append(f"{where}.title: needs en")
+        for field in ("created_at", "updated_at"):
+            if field not in module:
+                errors.append(f"{where}.{field}: required date")
+        blocks = module.get("blocks")
+        if not isinstance(blocks, list) or not blocks:
+            errors.append(f"{where}.blocks: a module needs real learning material")
+            continue
+        for j, block in enumerate(blocks):
+            _check_block(block, f"{where}.blocks[{j}]", ids, errors)
+
+
+def _check_block(block, where, ids, errors):
+    if not isinstance(block, dict) or block.get("type") not in BLOCK_TYPES:
+        errors.append(f"{where}.type: unknown block type")
+        return
+    kind = block["type"]
+    refs = []
+    if kind == "vocab":
+        refs = [("vocabulary", value) for value in block.get("ids") or []]
+        if not block.get("ids"):
+            errors.append(f"{where}.ids: vocab block needs vocabulary IDs")
+    elif kind == "knowledge":
+        refs = [("knowledge", block.get("id"))]
+    elif kind in ("lab", "lab_link"):
+        refs = [("labs", block.get("id") or block.get("lab_id"))]
+    elif kind == "example":
+        refs = [("examples", block.get("id"))]
+    elif kind == "quiz":
+        if block.get("mode") not in QUIZ_MODES:
+            errors.append(f"{where}.mode: unknown quiz mode {block.get('mode')!r}")
+        if block.get("mode", "").endswith("kana") or block.get("mode") == "kana-romaji":
+            if block.get("script") not in ("hiragana", "katakana"):
+                errors.append(f"{where}.script: expected hiragana or katakana")
+        refs = [("vocabulary", value) for value in block.get("ids") or []]
+    elif kind == "kana-grid" and block.get("script") not in ("hiragana", "katakana", "both"):
+        errors.append(f"{where}.script: expected hiragana, katakana or both")
+    elif kind == "questions":
+        for k, item in enumerate(block.get("items") or []):
+            options = item.get("options") if isinstance(item, dict) else None
+            if not isinstance(options, list) or len(options) < 2 or not isinstance(item.get("answer"), int) \
+                    or not 0 <= item["answer"] < len(options) or not _is_text(item.get("prompt")):
+                errors.append(f"{where}.items[{k}]: needs prompt, 2+ options and a valid answer index")
+    for target, value in refs:
+        if not isinstance(value, str) or value not in ids[target]:
+            errors.append(f"{where}: missing {target} ID {value!r}")
 
 
 def validate_content(root=build_index.ROOT):

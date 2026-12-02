@@ -1,0 +1,47 @@
+{
+  "id": "j01-s001-w3-01",
+  "stage_id": "j01-s001",
+  "kind": "world",
+  "world": 3,
+  "sequence": 1,
+  "display_code": "W3.1",
+  "core": true,
+  "title": {
+    "en": "Feelings",
+    "zh": "心情"
+  },
+  "summary": "Happy, sad, lonely, fun, like.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "vocabulary_ids": [
+    "happy",
+    "sad",
+    "lonely",
+    "fun",
+    "like",
+    "heart"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Words for how you feel today. They are a first step towards writing your own diary in Japanese.",
+      "zh": "描述今天心情的词，是用日语写日记的第一步。"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "happy",
+        "sad",
+        "lonely",
+        "fun",
+        "like",
+        "heart"
+      ]
+    },
+    {
+      "type": "callout",
+      "text": "Pattern spotted: うれしい, かなしい, さびしい and たのしい all end in しい. Many feeling words are い-adjectives ending in しい; you will meet the grammar in Stage 18.",
+      "zh": "发现规律：うれしい、かなしい、さびしい、たのしい 都以 しい 结尾。很多表示感情的词是以 しい 结尾的い形容词，语法在第 18 阶段学习。"
+    }
+  ]
+}

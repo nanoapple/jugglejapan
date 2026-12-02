@@ -1,0 +1,47 @@
+{
+  "id": "j01-s002-w3-01",
+  "stage_id": "j01-s002",
+  "kind": "world",
+  "world": 3,
+  "sequence": 1,
+  "display_code": "W3.1",
+  "core": true,
+  "title": {
+    "en": "Hobbies and moods",
+    "zh": "兴趣与心情"
+  },
+  "summary": "Stress, relax, romance, sports, drama, melody.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "vocabulary_ids": [
+    "stress",
+    "relax",
+    "roman",
+    "sports",
+    "drama",
+    "melody"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Loanwords for talking about how you feel and what you enjoy.",
+      "zh": "用来谈论心情与爱好的外来词。"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "stress",
+        "relax",
+        "roman",
+        "sports",
+        "drama",
+        "melody"
+      ]
+    },
+    {
+      "type": "callout",
+      "text": "ロマン is a good example of meaning shift: it comes from French roman and means a grand dream or a sense of adventure, not a love affair.",
+      "zh": "ロマン 是词义变化的好例子：来自法语 roman，指宏大的梦想或冒险情怀，而不是恋爱。"
+    }
+  ]
+}

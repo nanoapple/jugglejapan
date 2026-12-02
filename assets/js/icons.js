@@ -17,6 +17,20 @@ const shapes = {
     <circle cx="19.5" cy="23.5" r="1.7" fill="${ink}"/><circle cx="28.5" cy="23.5" r="1.7" fill="${ink}"/>
     <path d="M22 26.5Q24 28.6 26 26.5" fill="none" ${line}/>${blush(16.2, 31.8, 27)}`,
 
+  // The brand mascot: an onigiri juggling three balls (sakura, matcha and yuzu).
+  juggler: `<path d="M10 16Q24 -3 38 16" fill="none" stroke="#F7B6C8" stroke-width="1.6" stroke-dasharray="1.5 3" stroke-linecap="round"/>
+    <g transform="translate(5.3 10.6) scale(.78)">
+      <path d="M24 6C27 6 29 8 31 11L41 29C44 35 41 41 34 41H14C7 41 4 35 7 29L17 11C19 8 21 6 24 6Z" fill="#FFFFFF" ${line}/>
+      <path d="M16 31H32V41H16Z" fill="#3F4A4E"/>
+      <path d="M14 41H34" ${line}/>
+      <circle cx="19.5" cy="23.5" r="1.7" fill="${ink}"/><circle cx="28.5" cy="23.5" r="1.7" fill="${ink}"/>
+      <path d="M22 26.5Q24 28.6 26 26.5" fill="none" ${line}/>${blush(16.2, 31.8, 27)}
+    </g>
+    <path d="M12.6 31Q8 27 8.6 20.5M35.4 31Q40 27 39.4 20.5" fill="none" stroke="${ink}" stroke-width="1.7" stroke-linecap="round"/>
+    <circle class="ball ball-1" cx="8.4" cy="15.6" r="3.9" fill="#F7B6C8" stroke="${ink}" stroke-width="1.5"/>
+    <circle class="ball ball-2" cx="24" cy="5.8" r="3.9" fill="#A9CF8F" stroke="${ink}" stroke-width="1.5"/>
+    <circle class="ball ball-3" cx="39.6" cy="15.6" r="3.9" fill="#F6CF6B" stroke="${ink}" stroke-width="1.5"/>`,
+
   torii: `<path d="M4.5 11.5Q24 16 43.5 11.5L42.5 17Q24 20.5 5.5 17Z" fill="#EE6E6E" ${line}/>
     <rect x="9" y="22" width="30" height="4" rx="1.4" fill="#EE6E6E" ${line}/>
     <rect x="13" y="17.5" width="4.4" height="23" rx="1.2" fill="#EE6E6E" ${line}/>

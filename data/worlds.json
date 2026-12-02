@@ -1,5 +1,5 @@
 [
-  {"id":"explorer","title":"Explorer","description":"Practical Japanese for navigating everyday situations."},
-  {"id":"manga","title":"Manga","description":"Language foundations useful for reading Japanese stories and dialogue."},
-  {"id":"inner-voice","title":"Inner voice","description":"Words and grammar for describing thoughts, experiences, and feelings."}
+  {"id":"explorer","number":1,"title":"Japan Explorer","title_zh":"日本探索","description":"Everyday life and travel: stations, shops, food, weather and getting around."},
+  {"id":"manga","number":2,"title":"Manga Decoder","title_zh":"漫画解码","description":"Anime and manga language: character speech, inner monologue, sound words and drama. Examples are original, never copied dialogue."},
+  {"id":"inner-voice","number":3,"title":"Inner Voice","title_zh":"内心之声","description":"Feelings, diary writing, memories, opinions and plans: saying what you really think."}
 ]
