@@ -1,5 +1,5 @@
 // Renderers for the structured blocks that make up stage modules and notes.
-import { el, sentence, speech, annotated, japaneseVoice, speakText, KANJI } from './components.js';
+import { el, sentence, speech, annotated, canSpeak, speakText, KANJI } from './components.js';
 import { renderLab, kanaRows, voicedKanaRows, youonRows, splitMorae } from './labs.js';
 import { renderCompatibility } from './compatibility.js';
 import { renderBuilderModel } from './builder-model.js';
@@ -48,7 +48,7 @@ export function vocabTile(word, stageNumber) {
   const notes = [word.kanji && word.kanji !== word.japanese ? `Kanji: ${word.kanji}` : '', word.note].filter(Boolean).join(' · ');
   return el('div', { className: 'vocab-card' },
     el('button', {
-      type: 'button', className: 'vocab-tile', lang: 'ja', 'data-meaning': word.english,
+      type: 'button', className: `vocab-tile${[...word.japanese].length > 7 ? ' vocab-xlong' : [...word.japanese].length > 4 ? ' vocab-long' : ''}`, lang: 'ja', 'data-meaning': word.english,
       'data-reading': word.reading && word.reading !== word.japanese ? word.reading : null,
       'data-romaji': word.romaji, 'data-explanation': notes || null, 'data-preview': preview || null, 'data-speak': word.japanese,
       'aria-label': `${word.japanese}: ${word.english}. Tap to hear it.`,
@@ -198,7 +198,7 @@ export function quiz(block, ctx = {}) {
   start.addEventListener('click', () => run());
   function run() {
     const listening = block.mode.startsWith('listen');
-    if (listening && !japaneseVoice()) {
+    if (listening && !canSpeak()) {
       area.replaceChildren(el('p', { className: 'notice' }, 'Listening practice needs a Japanese voice in this browser or operating system, and none is available here. The other checks work without one.'));
       return;
     }

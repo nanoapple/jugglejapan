@@ -56,7 +56,7 @@ function speedControl() {
   });
   return el('span', { className: 'speed-control' },
     el('label', { for: 'speech-rate' }, icon('furin', { size: 18 }), ' 話す速さ · Voice speed '), select,
-    speech('こんにちは。ゆっくり話しますね。', 'Try'));
+    speech('こんにちは。ゆっくり話しますね。', 'Try'), voiceControl());
 }
 
 // Anything with a meaning or a sound gets the shared hover / focus / tap explanation.
@@ -76,7 +76,7 @@ export function setupTooltip() {
     for (const [key, label] of [['sound', 'Sound'], ['meaning', 'English'], ['reading', 'Reading'], ['romaji', 'Romaji'], ['role', 'Role'], ['register', 'Register'], ['explanation', 'Note'], ['preview', 'Preview']]) {
       if (target.dataset[key]) tooltip.append(el('p', {}, el('strong', {}, `${label}: `), target.dataset[key]));
     }
-    if (target.dataset.speak && !japaneseVoice()) tooltip.append(el('p', { className: 'tooltip-note' }, 'No Japanese voice on this device, so it cannot be read aloud.'));
+    if (target.dataset.speak && !canSpeak()) tooltip.append(el('p', { className: 'tooltip-note' }, 'No Japanese voice on this device, so it cannot be read aloud.'));
     target.setAttribute('aria-describedby', 'tooltip');
     tooltip.hidden = false;
     const box = target.getBoundingClientRect();
@@ -111,21 +111,41 @@ export function setupTooltip() {
 }
 
 const synth = window.speechSynthesis;
+const VOICE_KEY = 'jugglejapan-voice';
+// Android reports ja_JP, most browsers ja-JP: accept both.
+const isJapanese = voice => /^ja(?:[-_]|$)/i.test(voice.lang);
+export const japaneseVoices = () => (synth && window.SpeechSynthesisUtterance ? synth.getVoices().filter(isJapanese) : []);
+function savedVoiceName() { try { return localStorage.getItem(VOICE_KEY) || ''; } catch (_) { return ''; } }
 export function japaneseVoice() {
-  if (!synth || !window.SpeechSynthesisUtterance) return null;
-  return synth.getVoices().find(v => /^ja(?:-|$)/i.test(v.lang)) || null;
+  const voices = japaneseVoices();
+  if (!voices.length) return null;
+  const saved = savedVoiceName();
+  return voices.find(v => v.name === saved) || voices.find(v => v.localService) || voices[0];
 }
+/** True while the browser has not reported its voice list yet (Chrome loads it asynchronously). */
+const voicesPending = () => Boolean(synth) && synth.getVoices().length === 0;
+export const canSpeak = () => Boolean(synth && window.SpeechSynthesisUtterance) && (Boolean(japaneseVoice()) || voicesPending());
+let current = null; // keep a reference so the utterance is not garbage-collected mid-sentence (Chrome)
+let timer = 0;
 /** Speak Japanese text. Returns false (and says nothing) when no Japanese voice exists. */
 export function speakText(text, onDone) {
+  if (!canSpeak() || !text) return false;
   const voice = japaneseVoice();
-  if (!voice) return false;
   const utterance = new SpeechSynthesisUtterance(text);
-  utterance.lang = 'ja-JP';
-  utterance.voice = voice;
+  utterance.lang = voice?.lang?.replace('_', '-') || 'ja-JP';
+  if (voice) utterance.voice = voice;
   utterance.rate = getSpeechRate();
+  utterance.addEventListener('error', event => { if (event.error !== 'interrupted' && event.error !== 'canceled') console.warn('JuggleJapan speech error:', event.error); });
   if (onDone) { utterance.addEventListener('end', onDone); utterance.addEventListener('error', onDone); }
-  synth.cancel();
-  synth.speak(utterance);
+  current = utterance;
+  clearTimeout(timer);
+  // Chrome can drop an utterance queued in the same tick as cancel(), and can be
+  // left paused after the tab was in the background, so resume and speak a moment later.
+  const busy = synth.speaking || synth.pending;
+  if (busy) synth.cancel();
+  synth.resume();
+  const go = () => { if (current === utterance) { synth.resume(); synth.speak(utterance); } };
+  if (busy) timer = setTimeout(go, 60); else go();
   return true;
 }
 function setSpeechLabel(button, text) {
@@ -138,12 +158,30 @@ function refreshSpeech(button) {
     button.title = 'Speech is not supported on this device.';
     return;
   }
-  const voice = synth?.getVoices().find(v => /^ja(?:-|$)/i.test(v.lang));
+  const voice = canSpeak();
   button.disabled = !voice;
   setSpeechLabel(button, voice ? button.dataset.label : 'Japanese voice unavailable');
   button.title = voice ? 'Read aloud in Japanese' : 'No Japanese voice is available on this device.';
 }
-if (synth?.addEventListener) synth.addEventListener('voiceschanged', () => document.querySelectorAll('[data-japanese-speech]').forEach(refreshSpeech));
+function refreshVoices() {
+  document.querySelectorAll('[data-japanese-speech]').forEach(refreshSpeech);
+  document.querySelectorAll('.voice-select').forEach(fillVoiceSelect);
+}
+if (synth?.addEventListener) synth.addEventListener('voiceschanged', refreshVoices);
+else if (synth) synth.onvoiceschanged = refreshVoices;
+function fillVoiceSelect(select) {
+  const voices = japaneseVoices();
+  const chosen = japaneseVoice();
+  select.replaceChildren(...(voices.length ? voices.map(v => el('option', { value: v.name }, `${v.name}${v.localService ? '' : ' (online)'}`)) : [el('option', { value: '' }, 'No Japanese voice found')]));
+  select.disabled = voices.length < 2;
+  if (chosen) select.value = chosen.name;
+}
+function voiceControl() {
+  const select = el('select', { id: 'speech-voice', className: 'voice-select' });
+  fillVoiceSelect(select);
+  select.addEventListener('change', () => { try { localStorage.setItem(VOICE_KEY, select.value); } catch (_) { /* storage is optional */ } });
+  return el('label', { for: 'speech-voice' }, ' 声 · Voice ', select);
+}
 
 export function speech(text, label = 'Listen') {
   const button = el('button', { type: 'button', className: 'speech-button', 'aria-label': `Read aloud: ${text}`, 'data-japanese-speech': '', 'data-label': label },
