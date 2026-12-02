@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Vocabulary tiles now fill the full content width and keep each word on one line
+  (long words get a slightly smaller size).
+- More reliable speech: accept Japanese voices reported as ja_JP (Android), speak while
+  the voice list is still loading, work around Chrome dropping speech after cancel() or
+  a background tab, and add a Japanese voice picker to the reading preferences.
 - Build Stage 04 Combined Sounds & Morae (拗音・促音・長音): all six core modules, a
   Mora counter tool, a mora-rhythm knowledge note and 43 vocabulary records.
 - Kana grids and quizzes accept `set: "youon"` (combined sounds, ya/yu/yo columns); new
