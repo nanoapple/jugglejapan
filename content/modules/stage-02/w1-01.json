@@ -1,0 +1,47 @@
+{
+  "id": "j01-s002-w1-01",
+  "stage_id": "j01-s002",
+  "kind": "world",
+  "world": 1,
+  "sequence": 1,
+  "display_code": "W1.1",
+  "core": true,
+  "title": {
+    "en": "Loanwords for travel",
+    "zh": "旅行外来词"
+  },
+  "summary": "Hotel, taxi, bus, camera, coffee, restaurant.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "vocabulary_ids": [
+    "hotel",
+    "taxi",
+    "bus",
+    "camera",
+    "coffee",
+    "restaurant"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Katakana words you will read on signs, menus and maps while travelling.",
+      "zh": "旅行时在招牌、菜单和地图上会读到的片假名词。"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "hotel",
+        "taxi",
+        "bus",
+        "camera",
+        "coffee",
+        "restaurant"
+      ]
+    },
+    {
+      "type": "callout",
+      "text": "Not identical to English: レストラン usually means a Western-style restaurant, and バス can also mean bath (バスタオル, bath towel). Hover each tile for its notes.",
+      "zh": "与英语并不等同：レストラン 通常指西式餐厅；バス 也可以指浴室（バスタオル 浴巾）。悬停查看每个词的说明。"
+    }
+  ]
+}

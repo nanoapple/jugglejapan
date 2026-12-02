@@ -1,0 +1,54 @@
+{
+  "id": "j01-s001-w2-01",
+  "stage_id": "j01-s001",
+  "kind": "world",
+  "world": 2,
+  "sequence": 1,
+  "display_code": "W2.1",
+  "core": true,
+  "title": {
+    "en": "Manga words",
+    "zh": "漫画词汇"
+  },
+  "summary": "Dream, strength, companion, heart, sky, star.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "vocabulary_ids": [
+    "dream",
+    "strength",
+    "companion",
+    "heart",
+    "sky",
+    "star"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Original teaching vocabulary chosen because it appears constantly in adventure and sports stories. These are words, not quoted dialogue from any manga.",
+      "zh": "原创教学词汇：冒险与运动题材的作品里经常出现。这里只是词汇，不是任何漫画的原台词。"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "dream",
+        "strength",
+        "companion"
+      ],
+      "title": "Adventure · 冒险"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "heart",
+        "sky",
+        "star"
+      ],
+      "title": "Heart and sky · 心与天空"
+    },
+    {
+      "type": "callout",
+      "text": "Grouping by theme helps memory: a dream needs strength and companions; the heart looks up at the sky and stars.",
+      "zh": "按主题分组更好记：梦想需要力量与伙伴；心仰望天空与星星。"
+    }
+  ]
+}

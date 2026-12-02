@@ -59,6 +59,8 @@ function speedControl() {
     speech('こんにちは。ゆっくり話しますね。', 'Try'));
 }
 
+// Anything with a meaning or a sound gets the shared hover / focus / tap explanation.
+const TIP = '[data-meaning], [data-sound]';
 export function setupTooltip() {
   const tooltip = document.getElementById('tooltip');
   let active = null;
@@ -71,9 +73,10 @@ export function setupTooltip() {
     if (active && active !== target) active.removeAttribute('aria-describedby');
     active = target;
     tooltip.replaceChildren();
-    for (const [key, label] of [['meaning', 'English'], ['reading', 'Reading'], ['romaji', 'Romaji'], ['role', 'Role'], ['register', 'Register'], ['explanation', 'Note']]) {
+    for (const [key, label] of [['sound', 'Sound'], ['meaning', 'English'], ['reading', 'Reading'], ['romaji', 'Romaji'], ['role', 'Role'], ['register', 'Register'], ['explanation', 'Note'], ['preview', 'Preview']]) {
       if (target.dataset[key]) tooltip.append(el('p', {}, el('strong', {}, `${label}: `), target.dataset[key]));
     }
+    if (target.dataset.speak && !japaneseVoice()) tooltip.append(el('p', { className: 'tooltip-note' }, 'No Japanese voice on this device, so it cannot be read aloud.'));
     target.setAttribute('aria-describedby', 'tooltip');
     tooltip.hidden = false;
     const box = target.getBoundingClientRect();
@@ -84,19 +87,20 @@ export function setupTooltip() {
   }
   document.addEventListener('pointerover', event => {
     if (event.pointerType === 'touch') return;
-    const target = event.target.closest('[data-meaning]');
+    const target = event.target.closest(TIP);
     if (target) open(target);
   });
   document.addEventListener('pointerout', event => {
     if (event.pointerType !== 'touch' && active && !active.contains(event.relatedTarget) && !tooltip.contains(event.relatedTarget)) close();
   });
   document.addEventListener('focusin', event => {
-    const target = event.target.closest('[data-meaning]');
+    const target = event.target.closest(TIP);
     if (target) open(target);
     else if (!tooltip.contains(event.target)) close();
   });
   document.addEventListener('click', event => {
-    const target = event.target.closest('[data-meaning]');
+    const target = event.target.closest(TIP);
+    if (target?.dataset.speak) speakText(target.dataset.speak);
     if (target) open(target);
     else if (!tooltip.contains(event.target)) close();
   });
@@ -107,6 +111,23 @@ export function setupTooltip() {
 }
 
 const synth = window.speechSynthesis;
+export function japaneseVoice() {
+  if (!synth || !window.SpeechSynthesisUtterance) return null;
+  return synth.getVoices().find(v => /^ja(?:-|$)/i.test(v.lang)) || null;
+}
+/** Speak Japanese text. Returns false (and says nothing) when no Japanese voice exists. */
+export function speakText(text, onDone) {
+  const voice = japaneseVoice();
+  if (!voice) return false;
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = 'ja-JP';
+  utterance.voice = voice;
+  utterance.rate = getSpeechRate();
+  if (onDone) { utterance.addEventListener('end', onDone); utterance.addEventListener('error', onDone); }
+  synth.cancel();
+  synth.speak(utterance);
+  return true;
+}
 function setSpeechLabel(button, text) {
   button.querySelector('.speech-label').textContent = text;
 }
@@ -130,23 +151,14 @@ export function speech(text, label = 'Listen') {
   refreshSpeech(button);
   if (!synth || !window.SpeechSynthesisUtterance) return button;
   button.addEventListener('click', () => {
-    const voice = synth.getVoices().find(v => /^ja(?:-|$)/i.test(v.lang));
-    if (!voice) { refreshSpeech(button); return; }
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = 'ja-JP';
-    utterance.voice = voice;
-    utterance.rate = getSpeechRate();
     document.querySelectorAll('.speech-button.speaking').forEach(node => node.classList.remove('speaking'));
-    const done = () => button.classList.remove('speaking');
-    utterance.addEventListener('end', done);
-    utterance.addEventListener('error', done);
-    synth.cancel();
+    if (!speakText(text, () => button.classList.remove('speaking'))) { refreshSpeech(button); return; }
     button.classList.add('speaking');
-    synth.speak(utterance);
   });
   return button;
 }
 
+export const KANJI = /[\u3400-\u9fff\u3005]/;
 export function annotated(part, register) {
     if (!part.english) return document.createTextNode(part.text);
     const button = el('button', { type: 'button', className: `segment ${part.role || ''}`, 'data-meaning': part.english,
@@ -154,7 +166,8 @@ export function annotated(part, register) {
       'data-explanation': part.explanation });
     if (part.ruby?.length) {
       for (const piece of part.ruby) {
-        if (piece.reading) button.append(el('ruby', {}, piece.base, el('rt', {}, piece.reading)));
+        // Furigana is for kanji: never repeat a reading over text that is already kana.
+        if (piece.reading && KANJI.test(piece.base) && piece.reading !== piece.base) button.append(el('ruby', {}, piece.base, el('rt', {}, piece.reading)));
         else button.append(document.createTextNode(piece.base));
       }
     } else button.append(document.createTextNode(part.text));

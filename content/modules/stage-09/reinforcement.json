@@ -1,0 +1,31 @@
+{
+  "id": "j01-s009-reinforcement",
+  "stage_id": "j01-s009",
+  "kind": "reinforcement",
+  "core": true,
+  "title": {
+    "en": "Sentence builder",
+    "zh": "句子生成器"
+  },
+  "summary": "Generate sentences from topic, object and verb.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "lab_ids": [
+    "sentence-builder"
+  ],
+  "blocks": [
+    {
+      "type": "formula",
+      "text": "Sentence = f(Topic, Object, Predicate)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Change one input at a time and watch which part of the sentence changes.",
+      "zh": "每次只改变一个输入，观察句子的哪一部分随之变化。"
+    },
+    {
+      "type": "lab",
+      "id": "sentence-builder"
+    }
+  ]
+}

@@ -9,8 +9,8 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent.parent
-CONTENT_KEYS = ("knowledge", "vocabulary", "examples", "journal", "errors")
-DATA_KEYS = ("taxonomy", "worlds", "labs")
+CONTENT_KEYS = ("knowledge", "vocabulary", "examples", "journal", "errors", "modules")
+DATA_KEYS = ("taxonomy", "worlds", "labs", "journeys", "stages")
 INDEX_KEYS = CONTENT_KEYS + DATA_KEYS
 
 
@@ -99,7 +99,8 @@ def load_sources(root=ROOT):
             found = False
             if directory.is_dir():
                 found = True
-                for path in sorted(directory.glob("*.json")):
+                # Nested folders are allowed, e.g. content/modules/stage-01/w1-01.json
+                for path in sorted(directory.rglob("*.json")):
                     load(path, key, False)
             if legacy.is_file():
                 found = True

@@ -1,0 +1,126 @@
+{
+  "id": "j01-s002-reinforcement",
+  "stage_id": "j01-s002",
+  "kind": "reinforcement",
+  "core": true,
+  "title": {
+    "en": "Hiragana ↔ katakana mapping",
+    "zh": "平假名与片假名映射"
+  },
+  "summary": "One-to-one mapping and look-alike pairs.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "lab_ids": [
+    "kana-matrix"
+  ],
+  "related_knowledge_ids": [
+    "kana-writing-matrix"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Each basic sound has exactly one hiragana and one katakana, so the two scripts form a one-to-one mapping.",
+      "zh": "每个基本音恰好对应一个平假名和一个片假名，两种文字之间是一一映射。"
+    },
+    {
+      "type": "formula",
+      "text": "Katakana = g(Hiragana)   e.g. g(あ) = ア,  g(し) = シ,  g(ん) = ン"
+    },
+    {
+      "type": "callout",
+      "text": "A teaching model: the mapping is exact for the basic sounds, but katakana also has spellings hiragana rarely needs, such as ティ and ファ for foreign sounds (Stage 04).",
+      "zh": "教学模型：基本音完全对应，但片假名还有平假名很少用的拼写，如表示外来音的 ティ、ファ（第 04 阶段）。"
+    },
+    {
+      "type": "kana-grid",
+      "script": "both",
+      "controls": true
+    },
+    {
+      "type": "heading",
+      "text": "Look-alike katakana"
+    },
+    {
+      "type": "kana-pairs",
+      "pairs": [
+        {
+          "chars": [
+            "シ",
+            "ツ"
+          ],
+          "note": "シ (shi): dots side by side, long stroke rises from bottom left. ツ (tsu): dots on top, long stroke falls from top right.",
+          "zh": "シ 两点横排，长笔从左下往上挑；ツ 两点在上，长笔从右上往下撇。"
+        },
+        {
+          "chars": [
+            "ソ",
+            "ン"
+          ],
+          "note": "ソ (so): short stroke on top, long stroke falls downward. ン (n): short stroke on the left, long stroke rises.",
+          "zh": "ソ 短笔在上，长笔向下撇；ン 短笔在左，长笔向上挑。"
+        },
+        {
+          "chars": [
+            "ロ",
+            "コ",
+            "エ"
+          ],
+          "note": "ロ (ro) is a closed box, コ (ko) is open on the left, エ (e) is an I-beam.",
+          "zh": "ロ 是封闭的方框，コ 左边开口，エ 像工字。"
+        },
+        {
+          "chars": [
+            "ク",
+            "ケ",
+            "タ"
+          ],
+          "note": "ク (ku): the top line folds down in one stroke. ケ (ke): the top line stays straight and a separate stroke falls from its middle. タ (ta): ク plus a short stroke inside.",
+          "zh": "ク 上面一笔横折下来；ケ 横是直的，另一笔从横的中间撇下；タ 是 ク 里面多一短笔。"
+        },
+        {
+          "chars": [
+            "ウ",
+            "ワ",
+            "フ"
+          ],
+          "note": "ウ (u) has a top dot and two sides; ワ (wa) has no dot; フ (fu) has only one side.",
+          "zh": "ウ 上有一点；ワ 没有点；フ 只有右半边。"
+        },
+        {
+          "chars": [
+            "ス",
+            "ヌ"
+          ],
+          "note": "ス (su) ends with a short stroke kicking out at the bottom right; in ヌ (nu) that stroke crosses through the middle.",
+          "zh": "ス 最后一笔在右下方点出；ヌ 那一笔穿过中间。"
+        },
+        {
+          "chars": [
+            "チ",
+            "テ"
+          ],
+          "note": "チ (chi) starts with a slanted stroke; テ (te) starts with two flat lines.",
+          "zh": "チ 第一笔是斜的；テ 上面是两横。"
+        },
+        {
+          "chars": [
+            "ア",
+            "マ"
+          ],
+          "note": "ア (a): a second stroke falls from the top line down to the left. マ (ma): a short tick sits inside at the bottom right.",
+          "zh": "ア 第二笔从上方向左下撇；マ 右下方里面有一短点。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Quick recall"
+    },
+    {
+      "type": "quiz",
+      "mode": "hira-kata",
+      "title": "Find the katakana partner",
+      "count": 10
+    }
+  ]
+}

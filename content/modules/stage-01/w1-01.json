@@ -1,0 +1,51 @@
+{
+  "id": "j01-s001-w1-01",
+  "stage_id": "j01-s001",
+  "kind": "world",
+  "world": 1,
+  "sequence": 1,
+  "display_code": "W1.1",
+  "core": true,
+  "title": {
+    "en": "Everyday words",
+    "zh": "身边的日常词"
+  },
+  "summary": "Sushi, station, water and other first words.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "vocabulary_ids": [
+    "sushi",
+    "station",
+    "water",
+    "tea",
+    "home",
+    "cat",
+    "dog",
+    "flower"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Words you meet on day one in Japan: on a menu, at a station, at home and in the street. Hover or tap a tile for its meaning; tap again to listen.",
+      "zh": "在日本第一天就会遇到的词：菜单上、车站里、家里和街上。悬停或点按看意思并收听。"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "sushi",
+        "station",
+        "water",
+        "tea",
+        "home",
+        "cat",
+        "dog",
+        "flower"
+      ]
+    },
+    {
+      "type": "callout",
+      "text": "Tiles marked Preview contain a sound taught later (for example ず in みず, or ちゃ in おちゃ). Enjoy them now; you do not need the rule yet.",
+      "zh": "标有 Preview 的词含有后面阶段才学的发音（如 みず 的 ず、おちゃ 的 ちゃ）。可以先熟悉，不需要现在掌握规则。"
+    }
+  ]
+}

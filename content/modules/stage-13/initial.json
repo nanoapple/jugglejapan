@@ -1,0 +1,22 @@
+{
+  "id": "j01-s013-initial",
+  "stage_id": "j01-s013",
+  "kind": "initial",
+  "core": true,
+  "title": {
+    "en": "Tense, polarity and formality",
+    "zh": "时态、肯否与礼貌"
+  },
+  "summary": "Built from your note: Tense, Polarity & Formality.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "related_knowledge_ids": [
+    "tense-polarity-formality"
+  ],
+  "blocks": [
+    {
+      "type": "knowledge",
+      "id": "tense-polarity-formality"
+    }
+  ]
+}

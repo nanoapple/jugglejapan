@@ -1,0 +1,80 @@
+{
+  "id": "j01-s001-initial",
+  "stage_id": "j01-s001",
+  "kind": "initial",
+  "core": true,
+  "title": {
+    "en": "Meet hiragana",
+    "zh": "认识平假名"
+  },
+  "summary": "The 46 basic hiragana, their sounds and first words.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "vocabulary_ids": [
+    "love",
+    "blue",
+    "face",
+    "above"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Japanese is written with three scripts: hiragana, katakana and kanji. Hiragana is the first one to learn. Its 46 basic characters cover every sound of Japanese, and each character is one beat (a mora).",
+      "zh": "日语有三种文字：平假名、片假名和汉字。平假名最先学习：46 个基本字符覆盖了日语的全部基本发音，每个字符就是一拍。"
+    },
+    {
+      "type": "heading",
+      "text": "Step 1 · The five vowels"
+    },
+    {
+      "type": "paragraph",
+      "text": "Everything starts from five vowels: あ a, い i, う u, え e, お o. Every other row is a consonant followed by one of these vowels.",
+      "zh": "一切从五个元音开始：あ い う え お。其他每一行都是“辅音 + 这五个元音”。"
+    },
+    {
+      "type": "kana-grid",
+      "script": "hiragana",
+      "rows": [
+        "Vowels"
+      ],
+      "controls": false
+    },
+    {
+      "type": "heading",
+      "text": "Step 2 · Row by row"
+    },
+    {
+      "type": "paragraph",
+      "text": "Learn one row at a time: か-row (k), さ-row (s), た-row (t) and so on. Tap any kana to hear it.",
+      "zh": "一次学一行：か行、さ行、た行……点按任何假名即可听发音。"
+    },
+    {
+      "type": "kana-grid",
+      "script": "hiragana",
+      "controls": false
+    },
+    {
+      "type": "callout",
+      "text": "Sounds that break the pattern: し is shi, ち is chi, つ is tsu, ふ is fu, and ん is a final n. を sounds like o. As particles, は is read wa (Stage 08) and へ is read e (Stage 16).",
+      "zh": "不完全按规律的发音：し=shi、ち=chi、つ=tsu、ふ=fu，ん 是收尾的 n。を 读作 o。は 和 へ 作助词时分别读 wa 和 e（第 08、16 阶段）。"
+    },
+    {
+      "type": "heading",
+      "text": "Step 3 · First words"
+    },
+    {
+      "type": "paragraph",
+      "text": "These words use only the first rows. Read them aloud before you hover for the meaning.",
+      "zh": "这些词只用到最前面几行。先自己读出来，再悬停看意思。"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "love",
+        "blue",
+        "face",
+        "above"
+      ]
+    }
+  ]
+}

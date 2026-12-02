@@ -1,0 +1,134 @@
+{
+  "id": "j01-s001-reinforcement",
+  "stage_id": "j01-s001",
+  "kind": "reinforcement",
+  "core": true,
+  "title": {
+    "en": "The gojūon matrix",
+    "zh": "五十音矩阵"
+  },
+  "summary": "Row × column structure, look-alikes and quick recall.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "lab_ids": [
+    "kana-matrix"
+  ],
+  "related_knowledge_ids": [
+    "kana-writing-matrix"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "The traditional kana chart is a matrix: each row is a consonant, each column a vowel. Knowing a row and a column gives you the character.",
+      "zh": "传统的五十音图就是一个矩阵：每一行是一个辅音，每一列是一个元音。知道行和列，就能确定字符。"
+    },
+    {
+      "type": "formula",
+      "text": "Kana = f(Row, Column)   e.g. f(K, a) = か,  f(S, u) = す"
+    },
+    {
+      "type": "callout",
+      "text": "A teaching model, not a perfect law: some cells are empty (yi, ye, wu), ん has no vowel, and a few romanisations differ (shi, chi, tsu, fu).",
+      "zh": "这是教学模型而不是完美定律：有些格子是空的（yi、ye、wu），ん 没有元音，还有几个罗马音不规则（shi、chi、tsu、fu）。"
+    },
+    {
+      "type": "heading",
+      "text": "Interactive matrix"
+    },
+    {
+      "type": "paragraph",
+      "text": "Highlight a row or a column, hide the romaji to test yourself, and tap to listen.",
+      "zh": "高亮某一行或某一列，隐藏罗马音自测，点按收听。"
+    },
+    {
+      "type": "kana-grid",
+      "script": "hiragana",
+      "controls": true
+    },
+    {
+      "type": "heading",
+      "text": "Look-alike pairs"
+    },
+    {
+      "type": "kana-pairs",
+      "pairs": [
+        {
+          "chars": [
+            "さ",
+            "ち"
+          ],
+          "note": "Mirror images: さ (sa) opens to the right, ち (chi) curves out to the right at the bottom.",
+          "zh": "互为镜像：さ 下半部开口朝右，ち 下半部向右鼓出。"
+        },
+        {
+          "chars": [
+            "る",
+            "ろ"
+          ],
+          "note": "る (ru) ends with a small loop; ろ (ro) does not.",
+          "zh": "る 末尾有个小圈，ろ 没有。"
+        },
+        {
+          "chars": [
+            "ぬ",
+            "め"
+          ],
+          "note": "ぬ (nu) has a loop at the end; め (me) does not.",
+          "zh": "ぬ 末尾有圈，め 没有。"
+        },
+        {
+          "chars": [
+            "ね",
+            "れ",
+            "わ"
+          ],
+          "note": "Same left stroke; the ending differs: loop (ne), kick out (re), round (wa).",
+          "zh": "左边一样，结尾不同：ね 有圈，れ 向外挑，わ 是圆弧。"
+        },
+        {
+          "chars": [
+            "は",
+            "ほ"
+          ],
+          "note": "ほ (ho) has two horizontal lines on the right; は (ha) has one.",
+          "zh": "ほ 右边两横，は 只有一横。"
+        },
+        {
+          "chars": [
+            "き",
+            "さ"
+          ],
+          "note": "き (ki) has two horizontal lines; さ (sa) has one.",
+          "zh": "き 两横，さ 一横。"
+        },
+        {
+          "chars": [
+            "い",
+            "り"
+          ],
+          "note": "い (i) has two short strokes side by side; り (ri) has a long right stroke.",
+          "zh": "い 两笔短而并列，り 右边一笔长。"
+        },
+        {
+          "chars": [
+            "あ",
+            "お"
+          ],
+          "note": "Both have a horizontal and a vertical stroke; お (o) adds a small dot at the top right.",
+          "zh": "两者都有一横一竖；お 右上多一点。"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Quick recall"
+    },
+    {
+      "type": "quiz",
+      "mode": "kana-romaji",
+      "title": "Which sound is this?",
+      "count": 10,
+      "script": "hiragana"
+    }
+  ]
+}

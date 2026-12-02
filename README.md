@@ -2,10 +2,18 @@
 
 Japanese, one pattern at a time. 日本語を、もっと楽しく。
 
-An experimental, personal Japanese learning laboratory: a living knowledge base
-for discovering patterns through real contexts, rather than a fixed curriculum.
-The three worlds share the same records. The numbers shown are actual content
-counts, not progress towards a course.
+A personal Japanese learning lab organised as **Journey 01 — Road to N3**: 60 stable
+stages (N5 · Foundations, N4 · Expansion, N3 · Integration) that you can visit in any
+order. There are no locks, deadlines or streaks. Each stage has six core modules
+(Initial Learning, Reinforcement, World 1.1, World 2.1, World 3.1, Review & Assessment),
+and the three Worlds (Japan Explorer, Manga Decoder, Inner Voice) grow inside every stage.
+
+Progress is simply completed stages / 60, marked by you and stored in your browser.
+The stages are JuggleJapan's own framework, not an official JLPT syllabus. See
+[the curriculum](docs/CURRICULUM.md) and [the architecture notes](docs/ARCHITECTURE.md).
+
+Navigation: **Journey | Worlds | Toolbox | Review | Journal**, plus search and reading
+settings (表示と音声) in the header.
 
 ## Run in GitHub Codespaces
 

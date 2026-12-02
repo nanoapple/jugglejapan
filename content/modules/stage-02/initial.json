@@ -1,0 +1,82 @@
+{
+  "id": "j01-s002-initial",
+  "stage_id": "j01-s002",
+  "kind": "initial",
+  "core": true,
+  "title": {
+    "en": "Meet katakana",
+    "zh": "认识片假名"
+  },
+  "summary": "Same sounds, new shapes, and what katakana is for.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "vocabulary_ids": [
+    "coffee",
+    "camera"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Katakana spells the same 46 basic sounds as hiragana, with sharper, more angular shapes. If you can read か, you already know the sound of カ.",
+      "zh": "片假名与平假名表示同样的 46 个基本音，只是字形更方正、有棱角。会读 か，就已经知道 カ 的发音。"
+    },
+    {
+      "type": "heading",
+      "text": "What katakana is used for"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Use · 用途",
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "Loanwords · 外来词",
+          "コーヒー",
+          "coffee"
+        ],
+        [
+          "Foreign countries and names · 外国国名与人名",
+          "アメリカ",
+          "America"
+        ],
+        [
+          "Product and brand names · 商品名",
+          "カメラ",
+          "camera"
+        ],
+        [
+          "Sound words in manga · 拟声词",
+          "ドキドキ",
+          "heart pounding"
+        ],
+        [
+          "Emphasis · 强调",
+          "ダメ！",
+          "No! / No good! (casual)"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "The katakana chart"
+    },
+    {
+      "type": "kana-grid",
+      "script": "katakana",
+      "controls": false
+    },
+    {
+      "type": "callout",
+      "text": "The long bar ー stretches the previous vowel: コーヒー is ko-o-hi-i. Long vowels are taught in Stage 04, but you will see ー everywhere in katakana.",
+      "zh": "长音符 ー 把前一个元音拉长：コーヒー 读作 ko-o-hi-i。长音在第 04 阶段系统学习，但片假名里随处可见。"
+    },
+    {
+      "type": "callout",
+      "text": "Loanwords are Japanese words, not English. Their sounds follow Japanese beats (camera → ka-me-ra) and their meanings can shift. Watch the notes on each tile.",
+      "zh": "外来词是日语词而不是英语：发音按日语音拍改造（camera → ka-me-ra），意思也可能变化。注意每个词卡上的说明。"
+    }
+  ]
+}

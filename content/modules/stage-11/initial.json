@@ -1,0 +1,22 @@
+{
+  "id": "j01-s011-initial",
+  "stage_id": "j01-s011",
+  "kind": "initial",
+  "core": true,
+  "title": {
+    "en": "Days and weeks",
+    "zh": "星期与周"
+  },
+  "summary": "Built from your note: Japanese Days of the Week.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "related_knowledge_ids": [
+    "days-and-weeks"
+  ],
+  "blocks": [
+    {
+      "type": "knowledge",
+      "id": "days-and-weeks"
+    }
+  ]
+}

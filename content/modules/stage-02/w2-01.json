@@ -1,0 +1,47 @@
+{
+  "id": "j01-s002-w2-01",
+  "stage_id": "j01-s002",
+  "kind": "world",
+  "world": 2,
+  "sequence": 1,
+  "display_code": "W2.1",
+  "core": true,
+  "title": {
+    "en": "Anime and manga words",
+    "zh": "动漫词汇"
+  },
+  "summary": "Anime, manga, robot, hero, power, team.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "vocabulary_ids": [
+    "anime",
+    "manga-comics",
+    "robot",
+    "hero",
+    "power",
+    "team"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Katakana words that fill anime titles, posters and fan talk. Original teaching vocabulary, not quoted dialogue.",
+      "zh": "动画标题、海报和粉丝讨论里常见的片假名词。原创教学词汇，非引用台词。"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "anime",
+        "manga-comics",
+        "robot",
+        "hero",
+        "power",
+        "team"
+      ]
+    },
+    {
+      "type": "callout",
+      "text": "Native and borrowed side by side: パワー (power) and the Stage 01 word ちから (strength) overlap. ちから is the everyday native word; パワー sounds energetic and modern.",
+      "zh": "本土词与外来词并存：パワー 与第 01 阶段的 ちから 意思重叠。ちから 是日常本土词，パワー 听起来更有活力、更现代。"
+    }
+  ]
+}
