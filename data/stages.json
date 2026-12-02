@@ -108,8 +108,14 @@
     "recommended_prerequisites": [
       "j01-s003"
     ],
-    "related_knowledge_ids": [],
-    "related_lab_ids": []
+    "related_knowledge_ids": [
+      "mora-rhythm",
+      "kana-writing-matrix"
+    ],
+    "related_lab_ids": [
+      "mora-counter",
+      "kana-matrix"
+    ]
   },
   {
     "id": "j01-s005",

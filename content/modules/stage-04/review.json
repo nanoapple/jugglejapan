@@ -1,0 +1,173 @@
+{
+  "id": "j01-s004-review",
+  "stage_id": "j01-s004",
+  "kind": "review",
+  "core": true,
+  "title": {
+    "en": "Combined sounds and morae check",
+    "zh": "拗音与音拍测评"
+  },
+  "summary": "Combined sounds in both scripts, listening, beat counting and spelling.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Repeat any check as often as you like. Scores are saved on this device only and never lock anything.",
+      "zh": "每项测评都可以反复做。分数只保存在本设备上，不会锁定任何内容。"
+    },
+    {
+      "type": "quiz",
+      "mode": "kana-romaji",
+      "title": "Read combined hiragana",
+      "count": 10,
+      "script": "hiragana",
+      "set": "youon"
+    },
+    {
+      "type": "quiz",
+      "mode": "kana-romaji",
+      "title": "Read combined katakana",
+      "count": 10,
+      "script": "katakana",
+      "set": "youon"
+    },
+    {
+      "type": "quiz",
+      "mode": "romaji-kana",
+      "title": "Choose the combined sound",
+      "count": 10,
+      "script": "hiragana",
+      "set": "youon"
+    },
+    {
+      "type": "quiz",
+      "mode": "hira-kata",
+      "title": "Find the katakana partner",
+      "count": 10,
+      "set": "youon"
+    },
+    {
+      "type": "quiz",
+      "mode": "listen-kana",
+      "title": "Listen and choose",
+      "count": 8,
+      "script": "hiragana",
+      "set": "youon"
+    },
+    {
+      "type": "quiz",
+      "mode": "mora-count",
+      "title": "How many beats?",
+      "count": 10
+    },
+    {
+      "type": "quiz",
+      "mode": "word-meaning",
+      "title": "What does this word mean?",
+      "count": 10,
+      "pool": "stage"
+    },
+    {
+      "type": "questions",
+      "title": "Think it through",
+      "items": [
+        {
+          "prompt": "You need a doctor. Which do you ask for?",
+          "options": [
+            "びよういん",
+            "びょういん"
+          ],
+          "answer": 1,
+          "explain": "びょういん (small ょ, four beats) is a hospital; びよういん is a beauty salon."
+        },
+        {
+          "prompt": "きって means…",
+          "options": [
+            "come",
+            "a stamp",
+            "cut"
+          ],
+          "answer": 1,
+          "explain": "The small っ holds a beat: き・っ・て, a postage stamp."
+        },
+        {
+          "prompt": "How many morae in とうきょう?",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 2,
+          "explain": "と・う・きょ・う: the small ょ shares a beat, the long う is its own beat."
+        },
+        {
+          "prompt": "How many morae in にっぽん?",
+          "options": [
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "に・っ・ぽ・ん: small っ and ん each count."
+        },
+        {
+          "prompt": "How is せんせい usually pronounced?",
+          "options": [
+            "se-n-se-i, with a clear i",
+            "se-n-se-e, a long e",
+            "sen-sei in two beats"
+          ],
+          "answer": 1,
+          "explain": "えい is usually a long e. It is still four beats."
+        },
+        {
+          "prompt": "おばあさん is…",
+          "options": [
+            "an aunt",
+            "a grandmother",
+            "a sister"
+          ],
+          "answer": 1,
+          "explain": "The long あ (one extra beat) turns おばさん (aunt) into おばあさん (grandmother)."
+        },
+        {
+          "prompt": "How is a long vowel written in katakana?",
+          "options": [
+            "with ー",
+            "by repeating the vowel kana",
+            "with a small ャ"
+          ],
+          "answer": 0,
+          "explain": "Katakana uses ー: コーヒー, ビール."
+        },
+        {
+          "prompt": "In romaji, small っ before k is written…",
+          "options": [
+            "tk",
+            "kk",
+            "k"
+          ],
+          "answer": 1,
+          "explain": "The next consonant doubles: がっこう → gakkou."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Active recall"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hide the romaji and read every combined sound aloud in both scripts. Tap a kana to check yourself.",
+      "zh": "隐藏罗马音，平假名和片假名的拗音都逐个读出来。点按假名即可核对。"
+    },
+    {
+      "type": "kana-grid",
+      "script": "both",
+      "set": "youon",
+      "controls": true,
+      "hide_romaji": true
+    }
+  ]
+}

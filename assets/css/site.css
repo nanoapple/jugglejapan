@@ -360,6 +360,21 @@ td[tabindex] > span:first-child { font-size: 1.6rem; font-weight: 700; color: va
 .dakuten-arrow { font-weight: 800; color: var(--text-secondary); }
 .kana-tile.big { font-size: clamp(2.2rem, 6vw, 3.2rem); }
 .kana-tile.small { min-width: 2rem; padding: .1rem .2rem; font-size: 1.35rem; }
+.mora-input { font-size: 1.3rem; min-width: min(100%, 16rem); }
+.mora-presets { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: 1rem; }
+.mora-presets .small-button { font-size: 1.05rem; }
+.mora-output { padding: 1rem 1.2rem; background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius-sm); }
+.mora-row { display: flex; flex-wrap: wrap; gap: .4rem; }
+.mora-tile { display: grid; justify-items: center; min-width: 3.4rem; padding: .35rem .5rem; border-radius: 12px; border: 2px solid var(--border); background: var(--surface); box-shadow: none; color: var(--ink); }
+.mora-tile:hover { transform: none; }
+.mora-text { font-size: clamp(1.5rem, 4vw, 2rem); font-weight: 800; line-height: 1.2; }
+.mora-beat { font-size: .75rem; color: var(--text-secondary); font-weight: 700; }
+.mora-combined { background: var(--sakura-soft); border-color: var(--sakura); }
+.mora-sokuon { background: var(--yuzu-soft); border-color: var(--yuzu); }
+.mora-long { background: var(--matcha-soft, var(--yuzu-soft)); border-color: var(--matcha, var(--yuzu)); }
+.mora-n { border-style: dashed; }
+.mora-key { padding: 0 .3rem; border-radius: 6px; border: 2px solid transparent; }
+.mora-count { font-size: 1.2rem; font-weight: 800; margin: .7rem 0 .2rem; }
 .kana-gap { color: var(--border); font-size: 1.4rem; }
 .check { display: inline-flex !important; grid-auto-flow: column; align-items: center; gap: .3rem; }
 .pairs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: .8rem; }

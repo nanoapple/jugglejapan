@@ -342,6 +342,115 @@
       "references": []
     },
     {
+      "id": "mora-rhythm",
+      "title": {
+        "en": "Morae: the beat of Japanese",
+        "zh": "音拍：日语的节奏"
+      },
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02",
+      "categories": [
+        "writing"
+      ],
+      "tags": [
+        "kana",
+        "mora",
+        "rhythm",
+        "pronunciation"
+      ],
+      "worlds": [
+        "explorer",
+        "manga",
+        "inner-voice"
+      ],
+      "summary": "Japanese timing is counted in morae: equal beats that include small っ, long vowels and ん.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A mora (拍, はく) is a unit of timing. Each mora takes roughly the same time, so the number of morae sets how long a word lasts. This is why きて and きって, or びよういん and びょういん, are different words: they have a different number of beats.",
+          "zh": "音拍（拍）是时长单位。每个音拍时长大致相同，音拍数决定一个词有多长。所以 きて 和 きって、びよういん 和 びょういん 是不同的词：它们的拍数不同。"
+        },
+        {
+          "type": "formula",
+          "text": "morae(word) = number of kana − number of small ゃ／ゅ／ょ\n とうきょう: と・う・きょ・う → 4     にっぽん: に・っ・ぽ・ん → 4"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Mora type",
+            "Example",
+            "Beats",
+            "Note"
+          ],
+          "rows": [
+            [
+              "basic kana",
+              "さくら",
+              "3",
+              "さ・く・ら"
+            ],
+            [
+              "combined (拗音)",
+              "きょう",
+              "2",
+              "きょ・う: small ょ shares a beat"
+            ],
+            [
+              "small っ (促音)",
+              "きって",
+              "3",
+              "き・っ・て: a held silence"
+            ],
+            [
+              "long vowel (長音)",
+              "おかあさん",
+              "5",
+              "お・か・あ・さ・ん"
+            ],
+            [
+              "katakana ー",
+              "コーヒー",
+              "4",
+              "コ・ー・ヒ・ー"
+            ],
+            [
+              "ん (撥音)",
+              "にほん",
+              "3",
+              "に・ほ・ん"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "A simplified teaching model. Morae are not syllables: English speakers hear とうきょう as two syllables (Tō-kyō), but it has four morae. Pitch accent, devoiced vowels (す in です often sounds like s) and fast speech add detail this model ignores.",
+          "zh": "简化教学模型。音拍不等于音节：英语母语者把 とうきょう 听成两个音节（Tō-kyō），但它有四拍。音高重音、元音清化（です 的 す 常只发 s）和快速口语中的变化，这个模型都没有涉及。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Haiku count morae, not syllables: 5・7・5 beats. Counting morae is also how you check that you wrote a long vowel or small っ correctly.",
+          "zh": "俳句数的是音拍而不是音节：5・7・5 拍。数拍子也能帮你检查长音和小 っ 有没有写对。"
+        }
+      ],
+      "related_ids": [
+        "kana-writing-matrix"
+      ],
+      "vocabulary_ids": [
+        "stamp",
+        "beauty-salon",
+        "hospital",
+        "mother",
+        "coffee",
+        "tokyo",
+        "japan"
+      ],
+      "example_ids": [],
+      "lab_ids": [
+        "mora-counter"
+      ],
+      "references": []
+    },
+    {
       "id": "negation-intention",
       "title": {
         "en": "Negation & Intention Scope",
@@ -894,6 +1003,19 @@
   ],
   "vocabulary": [
     {
+      "id": "a-little",
+      "japanese": "ちょっと",
+      "reading": "ちょっと",
+      "romaji": "chotto",
+      "english": "A little; a moment",
+      "chinese": "一点儿；稍微",
+      "worlds": [
+        "explorer",
+        "inner-voice"
+      ],
+      "note": "Also a soft way to say no: ちょっと… (that's a bit…) trails off instead of refusing directly."
+    },
+    {
       "id": "above",
       "japanese": "うえ",
       "reading": "うえ",
@@ -916,6 +1038,33 @@
         "inner-voice"
       ],
       "note": "ぼんやりする: to space out. Also a blurry view or vague memory."
+    },
+    {
+      "id": "ah-small-tsu",
+      "japanese": "あっ",
+      "reading": "あっ",
+      "romaji": "a",
+      "english": "Ah! / Oh! (a sudden realisation)",
+      "chinese": "啊！（突然想到）",
+      "worlds": [
+        "manga",
+        "inner-voice"
+      ],
+      "note": "A final small っ cuts the sound off abruptly, showing surprise."
+    },
+    {
+      "id": "air",
+      "japanese": "くうき",
+      "reading": "くうき",
+      "romaji": "kuuki",
+      "english": "Air; atmosphere",
+      "chinese": "空气",
+      "worlds": [
+        "explorer",
+        "inner-voice"
+      ],
+      "kanji": "空気",
+      "note": "Long う: く + う. くうきを よむ (read the air) means sensing the mood of a situation."
     },
     {
       "id": "all-right",
@@ -955,6 +1104,18 @@
       ]
     },
     {
+      "id": "aunt",
+      "japanese": "おばさん",
+      "reading": "おばさん",
+      "romaji": "obasan",
+      "english": "Aunt; middle-aged woman",
+      "chinese": "阿姨；姑姑",
+      "worlds": [
+        "explorer"
+      ],
+      "note": "Compare おばあさん (grandmother): one extra beat changes the generation."
+    },
+    {
       "id": "bag",
       "japanese": "かばん",
       "reading": "かばん",
@@ -978,6 +1139,57 @@
       ],
       "kanji": "銀行",
       "note": "こう is a long o sound (Stage 04)."
+    },
+    {
+      "id": "beauty-salon",
+      "japanese": "びよういん",
+      "reading": "びよういん",
+      "romaji": "biyouin",
+      "english": "Beauty salon; hair salon",
+      "chinese": "美容院",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "美容院",
+      "note": "び・よ・う・い・ん: big よ, five beats. Compare びょういん (hospital)."
+    },
+    {
+      "id": "beer",
+      "japanese": "ビール",
+      "reading": "ビール",
+      "romaji": "biiru",
+      "english": "Beer",
+      "chinese": "啤酒",
+      "worlds": [
+        "explorer"
+      ],
+      "note": "Compare ビル (building): the long ー makes the difference."
+    },
+    {
+      "id": "big",
+      "japanese": "おおきい",
+      "reading": "おおきい",
+      "romaji": "ookii",
+      "english": "Big",
+      "chinese": "大",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "大きい",
+      "note": "A few words write the long o with お instead of う: おおきい, とおい (far). Learn them as exceptions."
+    },
+    {
+      "id": "bikkuri",
+      "japanese": "びっくり",
+      "reading": "びっくり",
+      "romaji": "bikkuri",
+      "english": "Surprised; startled",
+      "chinese": "吓一跳",
+      "worlds": [
+        "manga",
+        "inner-voice"
+      ],
+      "note": "びっくりする: to be surprised. Everyday word."
     },
     {
       "id": "blue",
@@ -1050,6 +1262,19 @@
       ]
     },
     {
+      "id": "cant-be-helped",
+      "japanese": "しょうがない",
+      "reading": "しょうがない",
+      "romaji": "shouganai",
+      "english": "It can't be helped",
+      "chinese": "没办法",
+      "worlds": [
+        "inner-voice"
+      ],
+      "kanji": "仕様がない",
+      "note": "Casual. A small sigh of acceptance; more formal is しかたがない."
+    },
+    {
       "id": "cat",
       "japanese": "ねこ",
       "reading": "ねこ",
@@ -1062,6 +1287,18 @@
       "kanji": "猫"
     },
     {
+      "id": "chocolate",
+      "japanese": "チョコレート",
+      "reading": "チョコレート",
+      "romaji": "chokoreeto",
+      "english": "Chocolate",
+      "chinese": "巧克力",
+      "worlds": [
+        "explorer",
+        "inner-voice"
+      ]
+    },
+    {
       "id": "coffee",
       "japanese": "コーヒー",
       "reading": "こーひー",
@@ -1071,6 +1308,19 @@
       "worlds": [
         "explorer"
       ]
+    },
+    {
+      "id": "come-te",
+      "japanese": "きて",
+      "reading": "きて",
+      "romaji": "kite",
+      "english": "Come (te-form, as in “come here”)",
+      "chinese": "来（て形）",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "来て",
+      "note": "A verb form you will build in Stage 19. Compare きって (stamp)."
     },
     {
       "id": "companion",
@@ -1098,6 +1348,18 @@
       ],
       "kanji": "続く",
       "note": "つ followed by its own voiced form, so it is written づ. つづく is the “to be continued” at the end of a manga chapter or episode."
+    },
+    {
+      "id": "convenience-store",
+      "japanese": "コンビニ",
+      "reading": "コンビニ",
+      "romaji": "konbini",
+      "english": "Convenience store",
+      "chinese": "便利店",
+      "worlds": [
+        "explorer"
+      ],
+      "note": "Short for コンビニエンスストア. ん is a beat: コ・ン・ビ・ニ."
     },
     {
       "id": "crescent-moon",
@@ -1226,6 +1488,17 @@
       "note": "いり (entering) + くち (mouth) → いりぐち (rendaku)."
     },
     {
+      "id": "event-ticket",
+      "japanese": "チケット",
+      "reading": "チケット",
+      "romaji": "chiketto",
+      "english": "Ticket (concert, event, flight)",
+      "chinese": "票（演唱会、活动、机票）",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
       "id": "every-week",
       "japanese": "毎週",
       "reading": "まいしゅう",
@@ -1260,6 +1533,19 @@
         "explorer"
       ],
       "kanji": "顔"
+    },
+    {
+      "id": "father",
+      "japanese": "おとうさん",
+      "reading": "おとうさん",
+      "romaji": "otousan",
+      "english": "Father",
+      "chinese": "爸爸",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "お父さん",
+      "note": "Written おう, pronounced as a long o: o-to-o-sa-n."
     },
     {
       "id": "film",
@@ -1374,6 +1660,31 @@
       "note": "The voiced partner of コロコロ: rocks rolling, thunder rumbling, or lying around at home doing nothing (casual)."
     },
     {
+      "id": "grandmother",
+      "japanese": "おばあさん",
+      "reading": "おばあさん",
+      "romaji": "obaasan",
+      "english": "Grandmother; elderly woman",
+      "chinese": "奶奶；外婆；老奶奶",
+      "worlds": [
+        "explorer"
+      ],
+      "note": "The long あ is written with an extra あ."
+    },
+    {
+      "id": "gyutto",
+      "japanese": "ぎゅっ",
+      "reading": "ぎゅっ",
+      "romaji": "gyu",
+      "english": "Squeeze! (a tight hug or grip)",
+      "chinese": "紧紧地（抱、握）",
+      "worlds": [
+        "manga",
+        "inner-voice"
+      ],
+      "note": "Mimetic word. The final small っ marks a sudden stop. ぎゅっと だきしめる: to hug tightly."
+    },
+    {
       "id": "happy",
       "japanese": "うれしい",
       "reading": "うれしい",
@@ -1425,6 +1736,19 @@
       "kanji": "家"
     },
     {
+      "id": "hospital",
+      "japanese": "びょういん",
+      "reading": "びょういん",
+      "romaji": "byouin",
+      "english": "Hospital; clinic",
+      "chinese": "医院",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "病院",
+      "note": "びょ・う・い・ん: small ょ, four beats. Compare びよういん (beauty salon)."
+    },
+    {
       "id": "hotel",
       "japanese": "ホテル",
       "reading": "ホテル",
@@ -1436,6 +1760,19 @@
       ]
     },
     {
+      "id": "husband",
+      "japanese": "おっと",
+      "reading": "おっと",
+      "romaji": "otto",
+      "english": "(My) husband",
+      "chinese": "丈夫",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "夫",
+      "note": "Used for your own husband. Compare おと (sound)."
+    },
+    {
       "id": "in-two-weeks",
       "japanese": "再来週",
       "reading": "さらいしゅう",
@@ -1445,6 +1782,31 @@
       "worlds": [
         "explorer"
       ]
+    },
+    {
+      "id": "jaan",
+      "japanese": "ジャーン",
+      "reading": "ジャーン",
+      "romaji": "jaan",
+      "english": "Ta-da!",
+      "chinese": "锵锵！（登场）",
+      "worlds": [
+        "manga"
+      ],
+      "note": "Sound effect for a reveal or entrance; playful in speech."
+    },
+    {
+      "id": "japan",
+      "japanese": "にっぽん",
+      "reading": "にっぽん",
+      "romaji": "nippon",
+      "english": "Japan",
+      "chinese": "日本",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "日本",
+      "note": "Also にほん. にっぽん sounds more formal or emphatic, as at sports events."
     },
     {
       "id": "key",
@@ -1482,6 +1844,18 @@
         "manga"
       ],
       "note": "Onomatopoeia: a marble or acorn rolling. Also something round and cute."
+    },
+    {
+      "id": "kyaa",
+      "japanese": "キャー",
+      "reading": "キャー",
+      "romaji": "kyaa",
+      "english": "Eek! (a scream)",
+      "chinese": "呀——！（尖叫）",
+      "worlds": [
+        "manga"
+      ],
+      "note": "Sound effect / interjection for a scream of fear or excitement."
     },
     {
       "id": "last-week",
@@ -1630,6 +2004,17 @@
       ]
     },
     {
+      "id": "menu",
+      "japanese": "メニュー",
+      "reading": "メニュー",
+      "romaji": "menyuu",
+      "english": "Menu",
+      "chinese": "菜单",
+      "worlds": [
+        "explorer"
+      ]
+    },
+    {
       "id": "monday",
       "japanese": "月曜日",
       "reading": "げつようび",
@@ -1654,6 +2039,45 @@
       "note": "きぶんが いい (I feel good), きぶんが わるい (I feel unwell / in a bad mood)."
     },
     {
+      "id": "more",
+      "japanese": "もっと",
+      "reading": "もっと",
+      "romaji": "motto",
+      "english": "More",
+      "chinese": "更；更加",
+      "worlds": [
+        "inner-voice",
+        "manga"
+      ]
+    },
+    {
+      "id": "mother",
+      "japanese": "おかあさん",
+      "reading": "おかあさん",
+      "romaji": "okaasan",
+      "english": "Mother",
+      "chinese": "妈妈",
+      "worlds": [
+        "explorer",
+        "inner-voice"
+      ],
+      "kanji": "お母さん",
+      "note": "Long あ: か + あ."
+    },
+    {
+      "id": "nervous",
+      "japanese": "きんちょう",
+      "reading": "きんちょう",
+      "romaji": "kinchou",
+      "english": "Nervousness; tension",
+      "chinese": "紧张",
+      "worlds": [
+        "inner-voice"
+      ],
+      "kanji": "緊張",
+      "note": "きんちょうする: to be nervous."
+    },
+    {
       "id": "next-week",
       "japanese": "来週",
       "reading": "らいしゅう",
@@ -1676,6 +2100,44 @@
       ],
       "kanji": "鼻血",
       "note": "はな (nose) + ち (blood) → はなぢ, written with ぢ because it comes from ち. A classic manga gag for being flustered."
+    },
+    {
+      "id": "nyaa",
+      "japanese": "ニャー",
+      "reading": "ニャー",
+      "romaji": "nyaa",
+      "english": "Meow",
+      "chinese": "喵",
+      "worlds": [
+        "manga"
+      ],
+      "note": "A cat's cry. にゃ is a combined sound; ー stretches it."
+    },
+    {
+      "id": "older-brother",
+      "japanese": "おにいさん",
+      "reading": "おにいさん",
+      "romaji": "oniisan",
+      "english": "Older brother",
+      "chinese": "哥哥",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "お兄さん",
+      "note": "Long い: に + い."
+    },
+    {
+      "id": "older-sister",
+      "japanese": "おねえさん",
+      "reading": "おねえさん",
+      "romaji": "oneesan",
+      "english": "Older sister",
+      "chinese": "姐姐",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "お姉さん",
+      "note": "Long え written with え: ね + え. Rarer than えい."
     },
     {
       "id": "oneself",
@@ -1727,6 +2189,18 @@
       ],
       "kanji": "柿",
       "note": "Compare かぎ (key): one ゛ changes the word."
+    },
+    {
+      "id": "photo",
+      "japanese": "しゃしん",
+      "reading": "しゃしん",
+      "romaji": "shashin",
+      "english": "Photo",
+      "chinese": "照片",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "写真"
     },
     {
       "id": "pig",
@@ -1814,6 +2288,18 @@
       "note": "Used as a noun or with する: リラックスする (to relax)."
     },
     {
+      "id": "relieved",
+      "japanese": "ほっと",
+      "reading": "ほっと",
+      "romaji": "hotto",
+      "english": "With relief",
+      "chinese": "松了一口气",
+      "worlds": [
+        "inner-voice"
+      ],
+      "note": "ほっとする: to feel relieved."
+    },
+    {
       "id": "restaurant",
       "japanese": "レストラン",
       "reading": "レストラン",
@@ -1897,6 +2383,32 @@
       ]
     },
     {
+      "id": "school-kana",
+      "japanese": "がっこう",
+      "reading": "がっこう",
+      "romaji": "gakkou",
+      "english": "School",
+      "chinese": "学校",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "学校",
+      "note": "Small っ plus long おう: が・っ・こ・う, four beats."
+    },
+    {
+      "id": "shimatta",
+      "japanese": "しまった",
+      "reading": "しまった",
+      "romaji": "shimatta",
+      "english": "Oh no! / Dang!",
+      "chinese": "糟了！",
+      "worlds": [
+        "manga",
+        "inner-voice"
+      ],
+      "note": "Casual: said the moment you realise a mistake."
+    },
+    {
       "id": "shrink",
       "japanese": "ちぢむ",
       "reading": "ちぢむ",
@@ -1935,6 +2447,18 @@
       "kanji": "空"
     },
     {
+      "id": "slowly",
+      "japanese": "ゆっくり",
+      "reading": "ゆっくり",
+      "romaji": "yukkuri",
+      "english": "Slowly; taking it easy",
+      "chinese": "慢慢地；悠闲地",
+      "worlds": [
+        "inner-voice"
+      ],
+      "note": "ゆっくり して ください: make yourself at home / take your time."
+    },
+    {
       "id": "song",
       "japanese": "曲",
       "reading": "きょく",
@@ -1944,6 +2468,20 @@
       "worlds": [
         "explorer"
       ]
+    },
+    {
+      "id": "sound",
+      "japanese": "おと",
+      "reading": "おと",
+      "romaji": "oto",
+      "english": "Sound",
+      "chinese": "声音",
+      "worlds": [
+        "explorer",
+        "manga"
+      ],
+      "kanji": "音",
+      "note": "Compare おっと (husband)."
     },
     {
       "id": "sports",
@@ -1969,6 +2507,19 @@
       ],
       "kanji": "春風",
       "note": "No rendaku: かぜ already contains a voiced sound (ぜ), so its か stays か (Lyman's law, a strong tendency)."
+    },
+    {
+      "id": "stamp",
+      "japanese": "きって",
+      "reading": "きって",
+      "romaji": "kitte",
+      "english": "Postage stamp",
+      "chinese": "邮票",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "切手",
+      "note": "The small っ holds a beat before て. Compare きて."
     },
     {
       "id": "star",
@@ -2042,6 +2593,20 @@
       ]
     },
     {
+      "id": "sugoi",
+      "japanese": "すごい",
+      "reading": "すごい",
+      "romaji": "sugoi",
+      "english": "Amazing; awesome",
+      "chinese": "厉害；了不起",
+      "worlds": [
+        "manga",
+        "inner-voice"
+      ],
+      "kanji": "凄い",
+      "note": "Casual speech often stretches it for feeling: すごーい. The ー in hiragana is informal."
+    },
+    {
       "id": "sunday",
       "japanese": "日曜日",
       "reading": "にちようび",
@@ -2089,6 +2654,20 @@
       "note": "お is a polite prefix; ちゃ is a combined sound taught in Stage 04."
     },
     {
+      "id": "teacher",
+      "japanese": "せんせい",
+      "reading": "せんせい",
+      "romaji": "sensei",
+      "english": "Teacher",
+      "chinese": "老师",
+      "worlds": [
+        "explorer",
+        "manga"
+      ],
+      "kanji": "先生",
+      "note": "Written えい but usually pronounced as a long e: se-n-se-e."
+    },
+    {
       "id": "team",
       "japanese": "チーム",
       "reading": "チーム",
@@ -2123,6 +2702,19 @@
       ]
     },
     {
+      "id": "ticket",
+      "japanese": "きっぷ",
+      "reading": "きっぷ",
+      "romaji": "kippu",
+      "english": "Ticket (train, bus)",
+      "chinese": "车票",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "切符",
+      "note": "For trains and buses; concert or event tickets are usually チケット."
+    },
+    {
       "id": "today",
       "japanese": "今日",
       "reading": "きょう",
@@ -2134,6 +2726,33 @@
       ]
     },
     {
+      "id": "together",
+      "japanese": "いっしょ",
+      "reading": "いっしょ",
+      "romaji": "issho",
+      "english": "Together; the same",
+      "chinese": "一起；一样",
+      "worlds": [
+        "inner-voice",
+        "explorer"
+      ],
+      "kanji": "一緒",
+      "note": "いっしょに: together (with)."
+    },
+    {
+      "id": "tokyo",
+      "japanese": "とうきょう",
+      "reading": "とうきょう",
+      "romaji": "toukyou",
+      "english": "Tokyo",
+      "chinese": "东京",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "東京",
+      "note": "と・う・きょ・う: four beats, though romaji often writes it Tokyo without long vowels."
+    },
+    {
       "id": "tomorrow",
       "japanese": "明日",
       "reading": "あした",
@@ -2143,6 +2762,30 @@
       "worlds": [
         "explorer"
       ]
+    },
+    {
+      "id": "train",
+      "japanese": "でんしゃ",
+      "reading": "でんしゃ",
+      "romaji": "densha",
+      "english": "Train (electric)",
+      "chinese": "电车；火车",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "電車"
+    },
+    {
+      "id": "trip",
+      "japanese": "りょこう",
+      "reading": "りょこう",
+      "romaji": "ryokou",
+      "english": "Trip; travel",
+      "chinese": "旅行",
+      "worlds": [
+        "explorer"
+      ],
+      "kanji": "旅行"
     },
     {
       "id": "tuesday",
@@ -2256,6 +2899,19 @@
       "worlds": [
         "explorer"
       ]
+    },
+    {
+      "id": "yatta",
+      "japanese": "やった",
+      "reading": "やった",
+      "romaji": "yatta",
+      "english": "I did it! / Yes!",
+      "chinese": "太好了！成功了！",
+      "worlds": [
+        "manga",
+        "inner-voice"
+      ],
+      "note": "Casual exclamation of success (past form of やる, to do)."
     },
     {
       "id": "zarazara",
@@ -4379,13 +5035,777 @@
         },
         {
           "type": "callout",
-          "text": "Register: these one-word lines are casual self-talk or talk with friends. With someone you should be polite to, add です: だいじょうぶです, ざんねんです. Polite forms come in Stage 08.",
-          "zh": "语域：这些单词句是随意的自言自语或朋友间用语。对需要礼貌的人要加 です：だいじょうぶです、ざんねんです。礼貌形式在第 08 阶段学习。"
+          "text": "Register: these one-word lines are casual self-talk or talk with friends. With someone you should be polite to, add です: だいじょうぶです, ざんねんです. です is taught in Stage 06.",
+          "zh": "语域：这些单词句是随意的自言自语或朋友间用语。对需要礼貌的人要加 です：だいじょうぶです、ざんねんです。です 在第 06 阶段学习。"
         },
         {
           "type": "callout",
           "text": "だいじょうぶ has a small ょ (Stage 04), so it is marked Preview. It is too useful to wait for.",
           "zh": "だいじょうぶ 含小 ょ（第 04 阶段），所以标为 Preview。它太常用了，不必等。"
+        }
+      ]
+    },
+    {
+      "id": "j01-s004-initial",
+      "stage_id": "j01-s004",
+      "kind": "initial",
+      "core": true,
+      "title": {
+        "en": "Small kana, long sounds, steady beats",
+        "zh": "小假名、长音与节拍"
+      },
+      "summary": "Combined sounds, small っ, long vowels and the mora beat.",
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02",
+      "vocabulary_ids": [
+        "beauty-salon",
+        "hospital",
+        "come-te",
+        "stamp",
+        "sound",
+        "husband",
+        "aunt",
+        "grandmother"
+      ],
+      "related_knowledge_ids": [
+        "mora-rhythm"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Stage 04 completes the sound system. Three new things, all about size and length: small ゃ／ゅ／ょ make combined sounds, small っ adds a held pause, and long vowels add an extra beat.",
+          "zh": "第 04 阶段把发音系统补齐。三样新东西都与大小和长短有关：小 ゃ／ゅ／ょ 组成拗音，小 っ 加入一拍停顿，长音多出一拍。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Name · 名称",
+            "What it does · 作用",
+            "Example"
+          ],
+          "rows": [
+            [
+              "拗音 combined sound",
+              "i-column kana + small ゃ／ゅ／ょ, one beat",
+              "でんしゃ"
+            ],
+            [
+              "促音 small っ",
+              "a held silence before the next consonant",
+              "きって"
+            ],
+            [
+              "長音 long vowel",
+              "the vowel lasts one extra beat",
+              "おかあさん"
+            ],
+            [
+              "撥音 ん",
+              "a beat of its own",
+              "コンビニ"
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Combined sounds · 拗音"
+        },
+        {
+          "type": "paragraph",
+          "text": "Take a kana from the i column (き, し, ち, に, ひ, み, り and their voiced forms) and add a small ゃ, ゅ or ょ. The two kana blend into one beat: き + ゃ → きゃ (kya), not ki-ya.",
+          "zh": "取 i 段的假名（き、し、ち、に、ひ、み、り 及其浊音），加上小 ゃ、ゅ、ょ，两个假名合成一拍：き + ゃ → きゃ（kya），不是 ki-ya。"
+        },
+        {
+          "type": "kana-grid",
+          "script": "hiragana",
+          "set": "youon",
+          "controls": false
+        },
+        {
+          "type": "callout",
+          "text": "Size matters: きや (ki-ya, two beats) and きゃ (kya, one beat) are different. In handwriting, make the small kana clearly smaller and sit it low in the box.",
+          "zh": "大小很重要：きや（ki-ya，两拍）和 きゃ（kya，一拍）不同。手写时小假名要明显写小，并靠下放。"
+        },
+        {
+          "type": "heading",
+          "text": "Size and length change words"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "beauty-salon",
+            "hospital"
+          ],
+          "title": "よ or ょ"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "come-te",
+            "stamp",
+            "sound",
+            "husband"
+          ],
+          "title": "With or without っ"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "aunt",
+            "grandmother"
+          ],
+          "title": "Short or long"
+        },
+        {
+          "type": "callout",
+          "text": "Tell the pairs apart by counting beats: び・よ・う・い・ん is five, びょ・う・い・ん is four. Telling a taxi driver びよういん when you need a hospital is a classic learner mix-up.",
+          "zh": "数拍子来区分：び・よ・う・い・ん 是五拍，びょ・う・い・ん 是四拍。想去医院却跟出租车司机说 びよういん，是经典的学习者口误。"
+        },
+        {
+          "type": "callout",
+          "text": "In katakana the same rules apply, and long vowels use the bar ー: コーヒー, メニュー, チョコレート.",
+          "zh": "片假名规则相同，长音用 ー 表示：コーヒー、メニュー、チョコレート。"
+        }
+      ]
+    },
+    {
+      "id": "j01-s004-reinforcement",
+      "stage_id": "j01-s004",
+      "kind": "reinforcement",
+      "core": true,
+      "title": {
+        "en": "Building words from beats",
+        "zh": "用音拍拼出词"
+      },
+      "summary": "Mora composition, long-vowel spelling, small っ and the mora counter.",
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02",
+      "vocabulary_ids": [
+        "mother",
+        "older-brother",
+        "air",
+        "older-sister",
+        "teacher",
+        "father",
+        "big",
+        "japan",
+        "school-kana",
+        "tokyo",
+        "chocolate",
+        "coffee"
+      ],
+      "related_knowledge_ids": [
+        "mora-rhythm",
+        "kana-writing-matrix"
+      ],
+      "lab_ids": [
+        "mora-counter"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Think of a word as a row of equal boxes. Each box holds exactly one mora: a basic kana, a combined sound, a small っ, a long-vowel beat or ん.",
+          "zh": "把一个词想成一排等大的格子，每格正好装一个音拍：一个基本假名、一个拗音、一个小 っ、一个长音拍或 ん。"
+        },
+        {
+          "type": "formula",
+          "text": "word = m₁ + m₂ + … + mₙ,   each mᵢ ∈ { kana, combined sound, っ, long beat, ん }\n きって = き + っ + て (3)      でんしゃ = で + ん + しゃ (3)"
+        },
+        {
+          "type": "lab",
+          "id": "mora-counter"
+        },
+        {
+          "type": "heading",
+          "text": "Spelling long vowels · 长音的写法"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Vowel",
+            "Hiragana spelling",
+            "Example",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "long a",
+              "+ あ",
+              "おかあさん",
+              "mother"
+            ],
+            [
+              "long i",
+              "+ い",
+              "おにいさん",
+              "older brother"
+            ],
+            [
+              "long u",
+              "+ う",
+              "くうき",
+              "air"
+            ],
+            [
+              "long e",
+              "+ い (usually) or + え",
+              "せんせい",
+              "teacher"
+            ],
+            [
+              "long o",
+              "+ う (usually) or + お",
+              "おとうさん",
+              "father"
+            ],
+            [
+              "katakana",
+              "ー for every vowel",
+              "コーヒー",
+              "coffee"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Read what is written, say what is meant: えい and おう are written that way but usually pronounced as long e and long o (せんせい sounds like se-n-se-e). A handful of words use お for long o, such as おおきい (big) and とおい (far).",
+          "zh": "照写法读，按习惯说：えい、おう 虽然这样写，通常读作长 e、长 o（せんせい 听起来像 se-n-se-e）。少数词用 お 表示长 o，如 おおきい（大）、とおい（远）。"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "mother",
+            "older-brother",
+            "air",
+            "older-sister",
+            "teacher",
+            "father",
+            "big"
+          ],
+          "title": "Long vowels · 长音"
+        },
+        {
+          "type": "heading",
+          "text": "Small っ · 促音"
+        },
+        {
+          "type": "paragraph",
+          "text": "Small っ doubles the next consonant. Your mouth gets ready for that consonant and holds still for one beat: きって is ki-(hold)-te. In romaji it is written by doubling the letter: kitte, gakkou, nippon. Before ch it becomes t: まっちゃ is matcha.",
+          "zh": "小 っ 让后面的辅音成双：嘴先摆好下一个辅音的口型，停住一拍：きって 是 ki-（停）-te。罗马字用双写表示：kitte、gakkou、nippon。在 ch 前写作 t：まっちゃ 是 matcha。"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "japan",
+            "school-kana",
+            "tokyo",
+            "chocolate"
+          ],
+          "title": "Count the beats · 数拍子"
+        },
+        {
+          "type": "heading",
+          "text": "Both scripts side by side"
+        },
+        {
+          "type": "kana-grid",
+          "script": "both",
+          "set": "youon",
+          "controls": true
+        },
+        {
+          "type": "heading",
+          "text": "Tricky pairs · 易混淆"
+        },
+        {
+          "type": "kana-pairs",
+          "pairs": [
+            {
+              "chars": [
+                "や",
+                "ゃ"
+              ],
+              "note": "Full-size や is its own beat (きや, ki-ya); small ゃ joins the kana before it (きゃ, kya).",
+              "zh": "大 や 自成一拍（きや，ki-ya）；小 ゃ 与前一个假名合为一拍（きゃ，kya）。"
+            },
+            {
+              "chars": [
+                "つ",
+                "っ"
+              ],
+              "note": "Full-size つ says tsu; small っ is silent and holds a beat (かつて vs かって).",
+              "zh": "大 つ 读 tsu；小 っ 不发音，只占一拍（かつて 与 かって）。"
+            },
+            {
+              "chars": [
+                "ー",
+                "一"
+              ],
+              "note": "The long bar ー in katakana looks like the kanji 一 (one). In vertical text ー turns vertical.",
+              "zh": "片假名长音 ー 看起来像汉字 一。竖排时 ー 会变成竖线。"
+            }
+          ]
+        },
+        {
+          "type": "knowledge",
+          "id": "mora-rhythm"
+        },
+        {
+          "type": "heading",
+          "text": "Quick recall"
+        },
+        {
+          "type": "quiz",
+          "mode": "kana-romaji",
+          "title": "Read the combined sound",
+          "count": 10,
+          "script": "hiragana",
+          "set": "youon"
+        },
+        {
+          "type": "quiz",
+          "mode": "mora-count",
+          "title": "How many beats?",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "j01-s004-review",
+      "stage_id": "j01-s004",
+      "kind": "review",
+      "core": true,
+      "title": {
+        "en": "Combined sounds and morae check",
+        "zh": "拗音与音拍测评"
+      },
+      "summary": "Combined sounds in both scripts, listening, beat counting and spelling.",
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Repeat any check as often as you like. Scores are saved on this device only and never lock anything.",
+          "zh": "每项测评都可以反复做。分数只保存在本设备上，不会锁定任何内容。"
+        },
+        {
+          "type": "quiz",
+          "mode": "kana-romaji",
+          "title": "Read combined hiragana",
+          "count": 10,
+          "script": "hiragana",
+          "set": "youon"
+        },
+        {
+          "type": "quiz",
+          "mode": "kana-romaji",
+          "title": "Read combined katakana",
+          "count": 10,
+          "script": "katakana",
+          "set": "youon"
+        },
+        {
+          "type": "quiz",
+          "mode": "romaji-kana",
+          "title": "Choose the combined sound",
+          "count": 10,
+          "script": "hiragana",
+          "set": "youon"
+        },
+        {
+          "type": "quiz",
+          "mode": "hira-kata",
+          "title": "Find the katakana partner",
+          "count": 10,
+          "set": "youon"
+        },
+        {
+          "type": "quiz",
+          "mode": "listen-kana",
+          "title": "Listen and choose",
+          "count": 8,
+          "script": "hiragana",
+          "set": "youon"
+        },
+        {
+          "type": "quiz",
+          "mode": "mora-count",
+          "title": "How many beats?",
+          "count": 10
+        },
+        {
+          "type": "quiz",
+          "mode": "word-meaning",
+          "title": "What does this word mean?",
+          "count": 10,
+          "pool": "stage"
+        },
+        {
+          "type": "questions",
+          "title": "Think it through",
+          "items": [
+            {
+              "prompt": "You need a doctor. Which do you ask for?",
+              "options": [
+                "びよういん",
+                "びょういん"
+              ],
+              "answer": 1,
+              "explain": "びょういん (small ょ, four beats) is a hospital; びよういん is a beauty salon."
+            },
+            {
+              "prompt": "きって means…",
+              "options": [
+                "come",
+                "a stamp",
+                "cut"
+              ],
+              "answer": 1,
+              "explain": "The small っ holds a beat: き・っ・て, a postage stamp."
+            },
+            {
+              "prompt": "How many morae in とうきょう?",
+              "options": [
+                "2",
+                "3",
+                "4"
+              ],
+              "answer": 2,
+              "explain": "と・う・きょ・う: the small ょ shares a beat, the long う is its own beat."
+            },
+            {
+              "prompt": "How many morae in にっぽん?",
+              "options": [
+                "3",
+                "4",
+                "5"
+              ],
+              "answer": 1,
+              "explain": "に・っ・ぽ・ん: small っ and ん each count."
+            },
+            {
+              "prompt": "How is せんせい usually pronounced?",
+              "options": [
+                "se-n-se-i, with a clear i",
+                "se-n-se-e, a long e",
+                "sen-sei in two beats"
+              ],
+              "answer": 1,
+              "explain": "えい is usually a long e. It is still four beats."
+            },
+            {
+              "prompt": "おばあさん is…",
+              "options": [
+                "an aunt",
+                "a grandmother",
+                "a sister"
+              ],
+              "answer": 1,
+              "explain": "The long あ (one extra beat) turns おばさん (aunt) into おばあさん (grandmother)."
+            },
+            {
+              "prompt": "How is a long vowel written in katakana?",
+              "options": [
+                "with ー",
+                "by repeating the vowel kana",
+                "with a small ャ"
+              ],
+              "answer": 0,
+              "explain": "Katakana uses ー: コーヒー, ビール."
+            },
+            {
+              "prompt": "In romaji, small っ before k is written…",
+              "options": [
+                "tk",
+                "kk",
+                "k"
+              ],
+              "answer": 1,
+              "explain": "The next consonant doubles: がっこう → gakkou."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Active recall"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hide the romaji and read every combined sound aloud in both scripts. Tap a kana to check yourself.",
+          "zh": "隐藏罗马音，平假名和片假名的拗音都逐个读出来。点按假名即可核对。"
+        },
+        {
+          "type": "kana-grid",
+          "script": "both",
+          "set": "youon",
+          "controls": true,
+          "hide_romaji": true
+        }
+      ]
+    },
+    {
+      "id": "j01-s004-w1-01",
+      "stage_id": "j01-s004",
+      "kind": "world",
+      "world": 1,
+      "sequence": 1,
+      "display_code": "W1.1",
+      "core": true,
+      "title": {
+        "en": "On the train and at the café",
+        "zh": "坐电车，进咖啡店"
+      },
+      "summary": "Train, ticket, trip, photo, menu, beer, convenience store.",
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02",
+      "vocabulary_ids": [
+        "train",
+        "ticket",
+        "trip",
+        "photo",
+        "convenience-store",
+        "menu",
+        "coffee",
+        "beer",
+        "event-ticket",
+        "a-little"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Travel Japanese is full of small kana and long vowels. Every word below uses at least one of this stage's sounds.",
+          "zh": "旅行日语里到处是小假名和长音。下面每个词都至少用到本阶段的一种音。"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "train",
+            "ticket",
+            "trip",
+            "photo",
+            "convenience-store"
+          ],
+          "title": "Getting around · 出行"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "menu",
+            "coffee",
+            "beer",
+            "event-ticket",
+            "a-little"
+          ],
+          "title": "Ordering · 点单"
+        },
+        {
+          "type": "callout",
+          "text": "Two kinds of ticket: きっぷ for trains and buses, チケット for concerts, events and flights.",
+          "zh": "两种“票”：きっぷ 用于电车、巴士；チケット 用于演唱会、活动和机票。"
+        },
+        {
+          "type": "callout",
+          "text": "ビル (building, Stage 03) and ビール (beer) differ only by ー. Holding the beat is how you get a beer and not a building.",
+          "zh": "ビル（大楼，第 03 阶段）和 ビール（啤酒）只差一个 ー。把那一拍拉够，才能点到啤酒而不是大楼。"
+        },
+        {
+          "type": "callout",
+          "text": "ちょっと is also a polite way to decline: ちょっと… with a pause means “that's a bit difficult”. You will hear it in shops and invitations.",
+          "zh": "ちょっと 也是委婉的拒绝：ちょっと…（停顿）意思是“这有点难办”。在店里或受邀时会听到。"
+        }
+      ]
+    },
+    {
+      "id": "j01-s004-w2-01",
+      "stage_id": "j01-s004",
+      "kind": "world",
+      "world": 2,
+      "sequence": 1,
+      "display_code": "W2.1",
+      "core": true,
+      "title": {
+        "en": "Shouts, gasps and stretched sounds",
+        "zh": "喊叫、惊呼与拉长音"
+      },
+      "summary": "Small っ cuts a sound off; ー stretches a feeling.",
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02",
+      "vocabulary_ids": [
+        "yatta",
+        "shimatta",
+        "bikkuri",
+        "ah-small-tsu",
+        "kyaa",
+        "jaan",
+        "gyutto",
+        "nyaa",
+        "sugoi"
+      ],
+      "register": "manga",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Manga use this stage's marks for emotion. Original teaching examples, not quoted from any manga.",
+          "zh": "漫画用本阶段的符号来表达情绪。以下为原创教学例子，并非引用任何漫画。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Mark · 符号",
+            "Effect in manga · 漫画中的效果",
+            "Example"
+          ],
+          "rows": [
+            [
+              "final っ",
+              "a sudden stop: surprise, a sharp breath",
+              "あっ"
+            ],
+            [
+              "ー",
+              "stretching a feeling or a cry",
+              "キャー"
+            ],
+            [
+              "っ inside",
+              "a tight, punchy rhythm",
+              "やった"
+            ],
+            [
+              "combined sound",
+              "cute or animal sounds",
+              "ニャー"
+            ]
+          ]
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "yatta",
+            "shimatta",
+            "bikkuri",
+            "ah-small-tsu"
+          ],
+          "title": "Reactions · 反应"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "kyaa",
+            "jaan",
+            "gyutto",
+            "nyaa"
+          ],
+          "title": "Sound effects · 音效"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "sugoi"
+          ],
+          "title": "Stretch it · 拉长"
+        },
+        {
+          "type": "callout",
+          "text": "Register: やった, しまった, すごい and びっくり are casual everyday speech. キャー and ジャーン are sound effects or playful interjections. Stretching with ー in hiragana (すごーい) is informal writing, fine in manga and messages, not in an essay.",
+          "zh": "语域：やった、しまった、すごい、びっくり 是随意的日常口语。キャー、ジャーン 是音效或俏皮的感叹。在平假名里用 ー 拉长（すごーい）属于非正式写法，漫画和聊天可以，作文里不行。"
+        },
+        {
+          "type": "callout",
+          "text": "A final small っ has no consonant after it, so it simply cuts the voice off. That is why あっ reads as a sharp gasp rather than a long あ.",
+          "zh": "词尾的小 っ 后面没有辅音，所以只是把声音截断。因此 あっ 读起来是短促的惊呼，而不是拉长的 あ。"
+        }
+      ]
+    },
+    {
+      "id": "j01-s004-w3-01",
+      "stage_id": "j01-s004",
+      "kind": "world",
+      "world": 3,
+      "sequence": 1,
+      "display_code": "W3.1",
+      "core": true,
+      "title": {
+        "en": "Breathing out",
+        "zh": "深呼吸"
+      },
+      "summary": "Slowly, relieved, nervous, together, it can't be helped, more.",
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02",
+      "vocabulary_ids": [
+        "nervous",
+        "relieved",
+        "slowly",
+        "together",
+        "cant-be-helped",
+        "more",
+        "a-little"
+      ],
+      "register": "casual",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Words for the moments before and after something stressful. Small っ and combined sounds are everywhere in them.",
+          "zh": "紧张时刻前后会用到的词，里面到处是小 っ 和拗音。"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "nervous",
+            "relieved",
+            "slowly"
+          ],
+          "title": "Before and after · 之前与之后"
+        },
+        {
+          "type": "vocab",
+          "ids": [
+            "together",
+            "cant-be-helped",
+            "more",
+            "a-little"
+          ],
+          "title": "Self-talk · 自言自语"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Japanese",
+            "Meaning",
+            "When you might think it · 什么时候会这样想"
+          ],
+          "rows": [
+            [
+              "きんちょう",
+              "nervousness",
+              "before speaking Japanese to someone · 开口说日语前"
+            ],
+            [
+              "ほっと",
+              "with relief",
+              "they understood you · 对方听懂了"
+            ],
+            [
+              "しょうがない",
+              "it can't be helped",
+              "you missed the last train · 错过了末班车"
+            ],
+            [
+              "ゆっくり",
+              "slowly",
+              "a quiet evening at home · 在家的安静夜晚"
+            ],
+            [
+              "もっと",
+              "more",
+              "you want to keep learning · 还想继续学"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "text": "Register: しょうがない is casual; the neutral form is しかたがない. Both express calm acceptance, a very common attitude in Japanese self-talk.",
+          "zh": "语域：しょうがない 较随意，中性说法是 しかたがない。两者都表达平静地接受，这是日语自言自语中很常见的态度。"
         }
       ]
     },
@@ -4725,6 +6145,11 @@
       "description": "Explore kana by consonant and vowel."
     },
     {
+      "id": "mora-counter",
+      "title": "Mora counter",
+      "description": "Split a kana word into equal beats, including small っ, ー and ん."
+    },
+    {
       "id": "sentence-builder",
       "title": "Sentence builder",
       "description": "Arrange phrases and particles into sentences."
@@ -4890,8 +6315,14 @@
       "recommended_prerequisites": [
         "j01-s003"
       ],
-      "related_knowledge_ids": [],
-      "related_lab_ids": []
+      "related_knowledge_ids": [
+        "mora-rhythm",
+        "kana-writing-matrix"
+      ],
+      "related_lab_ids": [
+        "mora-counter",
+        "kana-matrix"
+      ]
     },
     {
       "id": "j01-s005",

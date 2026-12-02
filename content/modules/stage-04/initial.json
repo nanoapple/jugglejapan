@@ -1,0 +1,123 @@
+{
+  "id": "j01-s004-initial",
+  "stage_id": "j01-s004",
+  "kind": "initial",
+  "core": true,
+  "title": {
+    "en": "Small kana, long sounds, steady beats",
+    "zh": "小假名、长音与节拍"
+  },
+  "summary": "Combined sounds, small っ, long vowels and the mora beat.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "vocabulary_ids": [
+    "beauty-salon",
+    "hospital",
+    "come-te",
+    "stamp",
+    "sound",
+    "husband",
+    "aunt",
+    "grandmother"
+  ],
+  "related_knowledge_ids": [
+    "mora-rhythm"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Stage 04 completes the sound system. Three new things, all about size and length: small ゃ／ゅ／ょ make combined sounds, small っ adds a held pause, and long vowels add an extra beat.",
+      "zh": "第 04 阶段把发音系统补齐。三样新东西都与大小和长短有关：小 ゃ／ゅ／ょ 组成拗音，小 っ 加入一拍停顿，长音多出一拍。"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Name · 名称",
+        "What it does · 作用",
+        "Example"
+      ],
+      "rows": [
+        [
+          "拗音 combined sound",
+          "i-column kana + small ゃ／ゅ／ょ, one beat",
+          "でんしゃ"
+        ],
+        [
+          "促音 small っ",
+          "a held silence before the next consonant",
+          "きって"
+        ],
+        [
+          "長音 long vowel",
+          "the vowel lasts one extra beat",
+          "おかあさん"
+        ],
+        [
+          "撥音 ん",
+          "a beat of its own",
+          "コンビニ"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Combined sounds · 拗音"
+    },
+    {
+      "type": "paragraph",
+      "text": "Take a kana from the i column (き, し, ち, に, ひ, み, り and their voiced forms) and add a small ゃ, ゅ or ょ. The two kana blend into one beat: き + ゃ → きゃ (kya), not ki-ya.",
+      "zh": "取 i 段的假名（き、し、ち、に、ひ、み、り 及其浊音），加上小 ゃ、ゅ、ょ，两个假名合成一拍：き + ゃ → きゃ（kya），不是 ki-ya。"
+    },
+    {
+      "type": "kana-grid",
+      "script": "hiragana",
+      "set": "youon",
+      "controls": false
+    },
+    {
+      "type": "callout",
+      "text": "Size matters: きや (ki-ya, two beats) and きゃ (kya, one beat) are different. In handwriting, make the small kana clearly smaller and sit it low in the box.",
+      "zh": "大小很重要：きや（ki-ya，两拍）和 きゃ（kya，一拍）不同。手写时小假名要明显写小，并靠下放。"
+    },
+    {
+      "type": "heading",
+      "text": "Size and length change words"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "beauty-salon",
+        "hospital"
+      ],
+      "title": "よ or ょ"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "come-te",
+        "stamp",
+        "sound",
+        "husband"
+      ],
+      "title": "With or without っ"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "aunt",
+        "grandmother"
+      ],
+      "title": "Short or long"
+    },
+    {
+      "type": "callout",
+      "text": "Tell the pairs apart by counting beats: び・よ・う・い・ん is five, びょ・う・い・ん is four. Telling a taxi driver びよういん when you need a hospital is a classic learner mix-up.",
+      "zh": "数拍子来区分：び・よ・う・い・ん 是五拍，びょ・う・い・ん 是四拍。想去医院却跟出租车司机说 びよういん，是经典的学习者口误。"
+    },
+    {
+      "type": "callout",
+      "text": "In katakana the same rules apply, and long vowels use the bar ー: コーヒー, メニュー, チョコレート.",
+      "zh": "片假名规则相同，长音用 ー 表示：コーヒー、メニュー、チョコレート。"
+    }
+  ]
+}

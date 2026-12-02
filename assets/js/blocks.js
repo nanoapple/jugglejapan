@@ -1,6 +1,6 @@
 // Renderers for the structured blocks that make up stage modules and notes.
 import { el, sentence, speech, annotated, japaneseVoice, speakText, KANJI } from './components.js';
-import { renderLab, kanaRows, voicedKanaRows } from './labs.js';
+import { renderLab, kanaRows, voicedKanaRows, youonRows, splitMorae } from './labs.js';
 import { renderCompatibility } from './compatibility.js';
 import { renderBuilderModel } from './builder-model.js';
 import { icon } from './icons.js';
@@ -64,11 +64,11 @@ export function vocabGrid(ids, stageNumber) {
 
 // ---- Kana -----------------------------------------------------------------
 const VOWELS = ['a', 'i', 'u', 'e', 'o'];
-const KANA_SETS = { basic: () => kanaRows, voiced: () => voicedKanaRows, all: () => [...kanaRows, ...voicedKanaRows] };
+const KANA_SETS = { basic: () => kanaRows, voiced: () => voicedKanaRows, all: () => [...kanaRows, ...voicedKanaRows], youon: () => youonRows };
 const kanaSet = name => (KANA_SETS[name] || KANA_SETS.basic)();
 const toKana = rows => rows.flatMap(([, ...cells]) => cells.filter(Boolean)).map(([hiragana, katakana, romaji]) => ({ hiragana, katakana, romaji }));
 export const basicKana = () => toKana(kanaRows);
-export const allKana = () => toKana(kanaSet('all'));
+export const allKana = () => toKana([...kanaSet('all'), ...youonRows]);
 // The basic kana each voiced row is built from, for "add ゛ / ゜" questions.
 const VOICE_SOURCE = { G: ['K', '゛'], Z: ['S', '゛'], D: ['T', '゛'], B: ['H', '゛'], P: ['H', '゜'] };
 function voicePairs() {
@@ -85,15 +85,16 @@ export function kanaGrid(block) {
   const both = block.script === 'both';
   const index = block.script === 'katakana' ? 1 : 0;
   const rows = kanaSet(block.set).filter(([name]) => !block.rows || block.rows.includes(name));
+  const columns = block.set === 'youon' ? ['ya', 'yu', 'yo'] : VOWELS;
   const wrap = el('div', { className: `kana-matrix${block.hide_romaji ? ' hide-answers' : ''}` });
   const grid = el('table', { className: 'kana-table' },
     el('caption', { className: 'sr-only' }, `${both ? 'Hiragana and katakana' : block.script} matrix`),
-    el('thead', {}, el('tr', {}, el('th', { scope: 'col' }, ''), VOWELS.map(vowel => el('th', { scope: 'col', 'data-col': vowel }, vowel)))));
+    el('thead', {}, el('tr', {}, el('th', { scope: 'col' }, ''), columns.map(vowel => el('th', { scope: 'col', 'data-col': vowel }, vowel)))));
   const body = el('tbody', {});
   for (const [name, ...cells] of rows) {
     const tr = el('tr', { 'data-row': name }, el('th', { scope: 'row' }, name));
     cells.forEach((cell, column) => {
-      const td = el('td', { 'data-col': VOWELS[column] });
+      const td = el('td', { 'data-col': columns[column] });
       if (cell) {
         const [hiragana, katakana, romaji] = cell;
         if (both) td.append(el('span', { className: 'kana-pair' }, kanaTile(hiragana, romaji, 'hira'), kanaTile(katakana, romaji, 'kata')));
@@ -107,7 +108,7 @@ export function kanaGrid(block) {
   grid.append(body);
   if (block.controls) {
     const rowSelect = el('select', { 'aria-label': 'Highlight row' }, el('option', { value: '' }, 'All rows'), rows.map(([name]) => el('option', { value: name }, name)));
-    const colSelect = el('select', { 'aria-label': 'Highlight column' }, el('option', { value: '' }, 'All columns'), VOWELS.map(vowel => el('option', { value: vowel }, `${vowel}-column`)));
+    const colSelect = el('select', { 'aria-label': 'Highlight column' }, el('option', { value: '' }, 'All columns'), columns.map(vowel => el('option', { value: vowel }, `${vowel}-column`)));
     const hide = el('input', { type: 'checkbox' });
     hide.checked = Boolean(block.hide_romaji);
     const update = () => {
@@ -146,7 +147,7 @@ function kanaPairs(block) {
 // ---- Quizzes ----------------------------------------------------------------
 const QUIZ_HINT = {
   'kana-romaji': 'Choose the sound.', 'romaji-kana': 'Choose the kana.', 'listen-kana': 'Listen, then choose the kana.',
-  'hira-kata': 'Choose the matching katakana.', 'kata-hira': 'Choose the matching hiragana.', 'kana-voice': 'Add the mark, then choose the result.',
+  'hira-kata': 'Choose the matching katakana.', 'kata-hira': 'Choose the matching hiragana.', 'kana-voice': 'Add the mark, then choose the result.', 'mora-count': 'Count the beats (morae).',
   'word-meaning': 'Choose the English meaning.', 'meaning-word': 'Choose the Japanese word.', 'listen-word': 'Listen, then choose the word.',
 };
 function buildQuestions(block, ctx) {
@@ -157,6 +158,15 @@ function buildQuestions(block, ctx) {
     const distractors = shuffle(items.map(answer).filter(value => value !== correct)).filter((value, i, list) => list.indexOf(value) === i).slice(0, 3);
     return { prompt: prompt(item), answer: correct, options: shuffle([correct, ...distractors]), item, ...extra };
   });
+  if (mode === 'mora-count') {
+    const ids = block.ids?.length ? block.ids : ctx.pool || (ctx.stage ? stageVocabulary([ctx.stage]) : []);
+    const words = ids.map(id => byId('vocabulary', id)).filter(word => word && /^[\u3040-\u30ff]+$/.test(word.japanese));
+    return shuffle(words).slice(0, count).map(word => {
+      const n = splitMorae(word.japanese).length;
+      const options = [n - 1, n, n + 1, n + 2].filter(value => value > 0).map(String);
+      return { prompt: word.japanese, answer: String(n), options, item: word, promptLang: 'ja', sub: w => w.english };
+    });
+  }
   if (mode === 'kana-voice') {
     const script = block.script === 'katakana' ? 1 : 0;
     return make(voicePairs(), p => `${p.base[script]} ＋ ${p.mark}`, p => p.cell[script], { promptLang: 'ja', optionLang: 'ja' });

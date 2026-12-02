@@ -1,0 +1,92 @@
+{
+  "id": "j01-s004-w3-01",
+  "stage_id": "j01-s004",
+  "kind": "world",
+  "world": 3,
+  "sequence": 1,
+  "display_code": "W3.1",
+  "core": true,
+  "title": {
+    "en": "Breathing out",
+    "zh": "深呼吸"
+  },
+  "summary": "Slowly, relieved, nervous, together, it can't be helped, more.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "vocabulary_ids": [
+    "nervous",
+    "relieved",
+    "slowly",
+    "together",
+    "cant-be-helped",
+    "more",
+    "a-little"
+  ],
+  "register": "casual",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Words for the moments before and after something stressful. Small っ and combined sounds are everywhere in them.",
+      "zh": "紧张时刻前后会用到的词，里面到处是小 っ 和拗音。"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "nervous",
+        "relieved",
+        "slowly"
+      ],
+      "title": "Before and after · 之前与之后"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "together",
+        "cant-be-helped",
+        "more",
+        "a-little"
+      ],
+      "title": "Self-talk · 自言自语"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Japanese",
+        "Meaning",
+        "When you might think it · 什么时候会这样想"
+      ],
+      "rows": [
+        [
+          "きんちょう",
+          "nervousness",
+          "before speaking Japanese to someone · 开口说日语前"
+        ],
+        [
+          "ほっと",
+          "with relief",
+          "they understood you · 对方听懂了"
+        ],
+        [
+          "しょうがない",
+          "it can't be helped",
+          "you missed the last train · 错过了末班车"
+        ],
+        [
+          "ゆっくり",
+          "slowly",
+          "a quiet evening at home · 在家的安静夜晚"
+        ],
+        [
+          "もっと",
+          "more",
+          "you want to keep learning · 还想继续学"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "text": "Register: しょうがない is casual; the neutral form is しかたがない. Both express calm acceptance, a very common attitude in Japanese self-talk.",
+      "zh": "语域：しょうがない 较随意，中性说法是 しかたがない。两者都表达平静地接受，这是日语自言自语中很常见的态度。"
+    }
+  ]
+}

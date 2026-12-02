@@ -76,6 +76,82 @@ export const voicedKanaRows = [
   ["B", ["ば", "バ", "ba"], ["び", "ビ", "bi"], ["ぶ", "ブ", "bu"], ["べ", "ベ", "be"], ["ぼ", "ボ", "bo"]],
   ["P", ["ぱ", "パ", "pa"], ["ぴ", "ピ", "pi"], ["ぷ", "プ", "pu"], ["ぺ", "ペ", "pe"], ["ぽ", "ポ", "po"]],
 ];
+// Combined sounds (拗音): an i-column kana plus a small ゃ, ゅ or ょ, one mora each.
+// ぢゃ／ぢゅ／ぢょ are left out: they sound like じゃ／じゅ／じょ and are very rare.
+export const youonRows = [
+  ["K", ["きゃ", "キャ", "kya"], ["きゅ", "キュ", "kyu"], ["きょ", "キョ", "kyo"]],
+  ["S", ["しゃ", "シャ", "sha"], ["しゅ", "シュ", "shu"], ["しょ", "ショ", "sho"]],
+  ["T", ["ちゃ", "チャ", "cha"], ["ちゅ", "チュ", "chu"], ["ちょ", "チョ", "cho"]],
+  ["N", ["にゃ", "ニャ", "nya"], ["にゅ", "ニュ", "nyu"], ["にょ", "ニョ", "nyo"]],
+  ["H", ["ひゃ", "ヒャ", "hya"], ["ひゅ", "ヒュ", "hyu"], ["ひょ", "ヒョ", "hyo"]],
+  ["M", ["みゃ", "ミャ", "mya"], ["みゅ", "ミュ", "myu"], ["みょ", "ミョ", "myo"]],
+  ["R", ["りゃ", "リャ", "rya"], ["りゅ", "リュ", "ryu"], ["りょ", "リョ", "ryo"]],
+  ["G", ["ぎゃ", "ギャ", "gya"], ["ぎゅ", "ギュ", "gyu"], ["ぎょ", "ギョ", "gyo"]],
+  ["J", ["じゃ", "ジャ", "ja"], ["じゅ", "ジュ", "ju"], ["じょ", "ジョ", "jo"]],
+  ["B", ["びゃ", "ビャ", "bya"], ["びゅ", "ビュ", "byu"], ["びょ", "ビョ", "byo"]],
+  ["P", ["ぴゃ", "ピャ", "pya"], ["ぴゅ", "ピュ", "pyu"], ["ぴょ", "ピョ", "pyo"]],
+];
+
+// ---- Mora counting (a simplified teaching model) ----
+const SMALL_GLIDES = /[ゃゅょぁぃぅぇぉゎャュョァィゥェォヮ]/;
+const MORA_TYPES = {
+  basic: ["Basic", "基本音"], combined: ["Combined 拗音", "拗音"], sokuon: ["Small っ 促音", "促音"],
+  long: ["Long ー 長音", "长音"], n: ["ん 撥音", "拨音"],
+};
+const MORA_NOTES = {
+  sokuon: "A held silence before the next consonant: one full beat with no vowel.",
+  long: "Stretches the previous vowel for one more beat.",
+  n: "ん is a beat of its own, never part of the kana before it.",
+  combined: "Two kana, one beat: the small ゃ／ゅ／ょ joins the kana before it.",
+};
+/** Splits kana text into morae: small ゃゅょ (and small vowels) join the kana before them. */
+export function splitMorae(text) {
+  const morae = [];
+  for (const char of text.replace(/[\s、。！？!?・]/g, "")) {
+    if (SMALL_GLIDES.test(char) && morae.length) { const last = morae[morae.length - 1]; last.text += char; last.type = "combined"; continue; }
+    const type = /[っッ]/.test(char) ? "sokuon" : char === "ー" ? "long" : /[んン]/.test(char) ? "n" : "basic";
+    morae.push({ text: char, type });
+  }
+  return morae;
+}
+const moraPresets = [
+  ["びよういん", "beauty salon"], ["びょういん", "hospital"], ["きって", "stamp"], ["にっぽん", "Japan"],
+  ["おかあさん", "mother"], ["せんせい", "teacher"], ["コーヒー", "coffee"], ["とうきょう", "Tokyo"],
+  ["チョコレート", "chocolate"], ["がっこう", "school"],
+];
+function renderMora(root, { el, speech }) {
+  const input = el("input", { type: "text", lang: "ja", value: "とうきょう", "aria-label": "Kana to count", className: "mora-input" });
+  const presets = el("div", { className: "mora-presets" }, ...moraPresets.map(([word, en]) => {
+    const button = el("button", { type: "button", className: "small-button", lang: "ja", title: en }, word);
+    button.addEventListener("click", () => { input.value = word; update(); });
+    return button;
+  }));
+  const output = el("div", { className: "mora-output", "aria-live": "polite" });
+  const update = () => {
+    const text = input.value.trim();
+    const morae = splitMorae(text);
+    if (!morae.length) { output.replaceChildren(el("p", { className: "meta" }, "Type some hiragana or katakana.")); return; }
+    if (/[^\u3040-\u30ff\s、。！？!?・]/.test(text)) {
+      output.replaceChildren(el("p", { className: "notice" }, "The counter reads kana only. Write kanji or romaji words in hiragana or katakana first."));
+      return;
+    }
+    const tiles = morae.map((mora, i) => el("button", {
+      type: "button", className: `mora-tile mora-${mora.type}`, lang: "ja", "data-speak": mora.type === "basic" || mora.type === "combined" ? mora.text : null,
+      "data-meaning": MORA_TYPES[mora.type][0], "data-explanation": MORA_NOTES[mora.type] || null, "aria-label": `Beat ${i + 1}: ${mora.text}, ${MORA_TYPES[mora.type][0]}`,
+    }, el("span", { className: "mora-text" }, mora.text), el("span", { className: "mora-beat" }, String(i + 1))));
+    const used = [...new Set(morae.map(mora => mora.type))];
+    output.replaceChildren(
+      el("div", { className: "mora-row" }, ...tiles, speech(text)),
+      el("p", { className: "mora-count" }, `${morae.length} morae · ${morae.length} 拍`),
+      el("p", { className: "meta" }, ...used.map((type, i) => el("span", { className: `mora-key mora-${type}` }, `${i ? " " : ""}${MORA_TYPES[type][0]}`))),
+      el("p", { className: "meta" }, "Each box is one beat of equal length. Clap once per box while saying the word. Tap a box to hear it; small っ and ー have no sound of their own, they hold the beat."));
+  };
+  input.addEventListener("input", update);
+  root.append(el("p", { className: "meta" }, "Type a word in kana, or pick one. A simplified model: it counts written kana, so it treats every long vowel written with a vowel kana as its own beat, which matches standard speech."),
+    el("div", { className: "lab-controls" }, el("label", {}, "Word", input)), presets, output);
+  update();
+}
+
 const voicingRules = [
   { from: "K", to: "G", mark: "゛", rule: "k → g", note: "Same mouth position as k; the vocal cords vibrate.", zh: "口型与 k 相同，声带振动。" },
   { from: "S", to: "Z", mark: "゛", rule: "s → z", note: "し becomes じ (ji), not zi.", zh: "し 变成 じ（ji），不是 zi。" },
@@ -358,6 +434,7 @@ export function renderLab(id, root, helpers) {
     "verb-matrix": renderVerbMatrix,
     "grammar-operators": renderOperators,
     "dakuten-transform": renderDakuten,
+    "mora-counter": renderMora,
   };
   const renderer = Object.hasOwn(renderers, id) ? renderers[id] : undefined;
   if (!renderer) return false;

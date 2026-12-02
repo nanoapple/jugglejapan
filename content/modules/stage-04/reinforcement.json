@@ -1,0 +1,202 @@
+{
+  "id": "j01-s004-reinforcement",
+  "stage_id": "j01-s004",
+  "kind": "reinforcement",
+  "core": true,
+  "title": {
+    "en": "Building words from beats",
+    "zh": "用音拍拼出词"
+  },
+  "summary": "Mora composition, long-vowel spelling, small っ and the mora counter.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "vocabulary_ids": [
+    "mother",
+    "older-brother",
+    "air",
+    "older-sister",
+    "teacher",
+    "father",
+    "big",
+    "japan",
+    "school-kana",
+    "tokyo",
+    "chocolate",
+    "coffee"
+  ],
+  "related_knowledge_ids": [
+    "mora-rhythm",
+    "kana-writing-matrix"
+  ],
+  "lab_ids": [
+    "mora-counter"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Think of a word as a row of equal boxes. Each box holds exactly one mora: a basic kana, a combined sound, a small っ, a long-vowel beat or ん.",
+      "zh": "把一个词想成一排等大的格子，每格正好装一个音拍：一个基本假名、一个拗音、一个小 っ、一个长音拍或 ん。"
+    },
+    {
+      "type": "formula",
+      "text": "word = m₁ + m₂ + … + mₙ,   each mᵢ ∈ { kana, combined sound, っ, long beat, ん }\n きって = き + っ + て (3)      でんしゃ = で + ん + しゃ (3)"
+    },
+    {
+      "type": "lab",
+      "id": "mora-counter"
+    },
+    {
+      "type": "heading",
+      "text": "Spelling long vowels · 长音的写法"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Vowel",
+        "Hiragana spelling",
+        "Example",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "long a",
+          "+ あ",
+          "おかあさん",
+          "mother"
+        ],
+        [
+          "long i",
+          "+ い",
+          "おにいさん",
+          "older brother"
+        ],
+        [
+          "long u",
+          "+ う",
+          "くうき",
+          "air"
+        ],
+        [
+          "long e",
+          "+ い (usually) or + え",
+          "せんせい",
+          "teacher"
+        ],
+        [
+          "long o",
+          "+ う (usually) or + お",
+          "おとうさん",
+          "father"
+        ],
+        [
+          "katakana",
+          "ー for every vowel",
+          "コーヒー",
+          "coffee"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "text": "Read what is written, say what is meant: えい and おう are written that way but usually pronounced as long e and long o (せんせい sounds like se-n-se-e). A handful of words use お for long o, such as おおきい (big) and とおい (far).",
+      "zh": "照写法读，按习惯说：えい、おう 虽然这样写，通常读作长 e、长 o（せんせい 听起来像 se-n-se-e）。少数词用 お 表示长 o，如 おおきい（大）、とおい（远）。"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "mother",
+        "older-brother",
+        "air",
+        "older-sister",
+        "teacher",
+        "father",
+        "big"
+      ],
+      "title": "Long vowels · 长音"
+    },
+    {
+      "type": "heading",
+      "text": "Small っ · 促音"
+    },
+    {
+      "type": "paragraph",
+      "text": "Small っ doubles the next consonant. Your mouth gets ready for that consonant and holds still for one beat: きって is ki-(hold)-te. In romaji it is written by doubling the letter: kitte, gakkou, nippon. Before ch it becomes t: まっちゃ is matcha.",
+      "zh": "小 っ 让后面的辅音成双：嘴先摆好下一个辅音的口型，停住一拍：きって 是 ki-（停）-te。罗马字用双写表示：kitte、gakkou、nippon。在 ch 前写作 t：まっちゃ 是 matcha。"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "japan",
+        "school-kana",
+        "tokyo",
+        "chocolate"
+      ],
+      "title": "Count the beats · 数拍子"
+    },
+    {
+      "type": "heading",
+      "text": "Both scripts side by side"
+    },
+    {
+      "type": "kana-grid",
+      "script": "both",
+      "set": "youon",
+      "controls": true
+    },
+    {
+      "type": "heading",
+      "text": "Tricky pairs · 易混淆"
+    },
+    {
+      "type": "kana-pairs",
+      "pairs": [
+        {
+          "chars": [
+            "や",
+            "ゃ"
+          ],
+          "note": "Full-size や is its own beat (きや, ki-ya); small ゃ joins the kana before it (きゃ, kya).",
+          "zh": "大 や 自成一拍（きや，ki-ya）；小 ゃ 与前一个假名合为一拍（きゃ，kya）。"
+        },
+        {
+          "chars": [
+            "つ",
+            "っ"
+          ],
+          "note": "Full-size つ says tsu; small っ is silent and holds a beat (かつて vs かって).",
+          "zh": "大 つ 读 tsu；小 っ 不发音，只占一拍（かつて 与 かって）。"
+        },
+        {
+          "chars": [
+            "ー",
+            "一"
+          ],
+          "note": "The long bar ー in katakana looks like the kanji 一 (one). In vertical text ー turns vertical.",
+          "zh": "片假名长音 ー 看起来像汉字 一。竖排时 ー 会变成竖线。"
+        }
+      ]
+    },
+    {
+      "type": "knowledge",
+      "id": "mora-rhythm"
+    },
+    {
+      "type": "heading",
+      "text": "Quick recall"
+    },
+    {
+      "type": "quiz",
+      "mode": "kana-romaji",
+      "title": "Read the combined sound",
+      "count": 10,
+      "script": "hiragana",
+      "set": "youon"
+    },
+    {
+      "type": "quiz",
+      "mode": "mora-count",
+      "title": "How many beats?",
+      "count": 8
+    }
+  ]
+}
