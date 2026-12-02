@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add `wrangler.jsonc` and `.assetsignore` to deploy the static site on Cloudflare Workers.
+
 ## 0.2.0 — Kawaii look and slower voice
 
 - Restyle the site with a soft, rounded, kawaii Japanese theme (sakura, matcha,

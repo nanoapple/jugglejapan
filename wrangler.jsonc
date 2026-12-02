@@ -1,0 +1,10 @@
+// Cloudflare Workers deployment: serves this repository as a static site.
+// There is no build step; data/index.json is committed. After changing
+// content/*.json, run scripts/build_index.py and commit the new index.
+{
+  "name": "jugglejapan",
+  "compatibility_date": "2025-12-01",
+  "assets": {
+    "directory": "./"
+  }
+}

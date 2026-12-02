@@ -23,6 +23,14 @@ Use an HTTP server rather than opening `index.html` directly: browsers generally
 block local-file fetches. Hash links work under a static hosting subpath and
 survive refresh. This project does not deploy itself.
 
+## Deploy to Cloudflare
+
+`wrangler.jsonc` publishes the repository as static assets on Cloudflare
+Workers (no build command; deploy command `npx wrangler deploy`).
+`.assetsignore` keeps sources such as `content/`, `scripts/` and `docs/` out of
+the published site. There is no build step on Cloudflare, so after changing
+content run `python3 scripts/build_index.py` and commit `data/index.json`.
+
 ## Add a discovery
 
 Read [the content guide](docs/CONTENT_GUIDE.md), search the existing records,

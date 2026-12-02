@@ -1,0 +1,14 @@
+# Files in the repository that should not be published as part of the site.
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+node_modules
+.wrangler
+__pycache__
+*.py[cod]
+.DS_Store
+*.md
+content
+scripts
+docs
