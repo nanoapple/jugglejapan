@@ -1374,5 +1374,552 @@
       "inner-voice"
     ],
     "note": "ぼんやりする: to space out. Also a blurry view or vague memory."
+  },
+  {
+    "id": "beauty-salon",
+    "japanese": "びよういん",
+    "reading": "びよういん",
+    "romaji": "biyouin",
+    "english": "Beauty salon; hair salon",
+    "chinese": "美容院",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "美容院",
+    "note": "び・よ・う・い・ん: big よ, five beats. Compare びょういん (hospital)."
+  },
+  {
+    "id": "hospital",
+    "japanese": "びょういん",
+    "reading": "びょういん",
+    "romaji": "byouin",
+    "english": "Hospital; clinic",
+    "chinese": "医院",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "病院",
+    "note": "びょ・う・い・ん: small ょ, four beats. Compare びよういん (beauty salon)."
+  },
+  {
+    "id": "come-te",
+    "japanese": "きて",
+    "reading": "きて",
+    "romaji": "kite",
+    "english": "Come (te-form, as in “come here”)",
+    "chinese": "来（て形）",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "来て",
+    "note": "A verb form you will build in Stage 19. Compare きって (stamp)."
+  },
+  {
+    "id": "stamp",
+    "japanese": "きって",
+    "reading": "きって",
+    "romaji": "kitte",
+    "english": "Postage stamp",
+    "chinese": "邮票",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "切手",
+    "note": "The small っ holds a beat before て. Compare きて."
+  },
+  {
+    "id": "aunt",
+    "japanese": "おばさん",
+    "reading": "おばさん",
+    "romaji": "obasan",
+    "english": "Aunt; middle-aged woman",
+    "chinese": "阿姨；姑姑",
+    "worlds": [
+      "explorer"
+    ],
+    "note": "Compare おばあさん (grandmother): one extra beat changes the generation."
+  },
+  {
+    "id": "grandmother",
+    "japanese": "おばあさん",
+    "reading": "おばあさん",
+    "romaji": "obaasan",
+    "english": "Grandmother; elderly woman",
+    "chinese": "奶奶；外婆；老奶奶",
+    "worlds": [
+      "explorer"
+    ],
+    "note": "The long あ is written with an extra あ."
+  },
+  {
+    "id": "sound",
+    "japanese": "おと",
+    "reading": "おと",
+    "romaji": "oto",
+    "english": "Sound",
+    "chinese": "声音",
+    "worlds": [
+      "explorer",
+      "manga"
+    ],
+    "kanji": "音",
+    "note": "Compare おっと (husband)."
+  },
+  {
+    "id": "husband",
+    "japanese": "おっと",
+    "reading": "おっと",
+    "romaji": "otto",
+    "english": "(My) husband",
+    "chinese": "丈夫",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "夫",
+    "note": "Used for your own husband. Compare おと (sound)."
+  },
+  {
+    "id": "mother",
+    "japanese": "おかあさん",
+    "reading": "おかあさん",
+    "romaji": "okaasan",
+    "english": "Mother",
+    "chinese": "妈妈",
+    "worlds": [
+      "explorer",
+      "inner-voice"
+    ],
+    "kanji": "お母さん",
+    "note": "Long あ: か + あ."
+  },
+  {
+    "id": "older-brother",
+    "japanese": "おにいさん",
+    "reading": "おにいさん",
+    "romaji": "oniisan",
+    "english": "Older brother",
+    "chinese": "哥哥",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "お兄さん",
+    "note": "Long い: に + い."
+  },
+  {
+    "id": "air",
+    "japanese": "くうき",
+    "reading": "くうき",
+    "romaji": "kuuki",
+    "english": "Air; atmosphere",
+    "chinese": "空气",
+    "worlds": [
+      "explorer",
+      "inner-voice"
+    ],
+    "kanji": "空気",
+    "note": "Long う: く + う. くうきを よむ (read the air) means sensing the mood of a situation."
+  },
+  {
+    "id": "older-sister",
+    "japanese": "おねえさん",
+    "reading": "おねえさん",
+    "romaji": "oneesan",
+    "english": "Older sister",
+    "chinese": "姐姐",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "お姉さん",
+    "note": "Long え written with え: ね + え. Rarer than えい."
+  },
+  {
+    "id": "teacher",
+    "japanese": "せんせい",
+    "reading": "せんせい",
+    "romaji": "sensei",
+    "english": "Teacher",
+    "chinese": "老师",
+    "worlds": [
+      "explorer",
+      "manga"
+    ],
+    "kanji": "先生",
+    "note": "Written えい but usually pronounced as a long e: se-n-se-e."
+  },
+  {
+    "id": "father",
+    "japanese": "おとうさん",
+    "reading": "おとうさん",
+    "romaji": "otousan",
+    "english": "Father",
+    "chinese": "爸爸",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "お父さん",
+    "note": "Written おう, pronounced as a long o: o-to-o-sa-n."
+  },
+  {
+    "id": "big",
+    "japanese": "おおきい",
+    "reading": "おおきい",
+    "romaji": "ookii",
+    "english": "Big",
+    "chinese": "大",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "大きい",
+    "note": "A few words write the long o with お instead of う: おおきい, とおい (far). Learn them as exceptions."
+  },
+  {
+    "id": "japan",
+    "japanese": "にっぽん",
+    "reading": "にっぽん",
+    "romaji": "nippon",
+    "english": "Japan",
+    "chinese": "日本",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "日本",
+    "note": "Also にほん. にっぽん sounds more formal or emphatic, as at sports events."
+  },
+  {
+    "id": "tokyo",
+    "japanese": "とうきょう",
+    "reading": "とうきょう",
+    "romaji": "toukyou",
+    "english": "Tokyo",
+    "chinese": "东京",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "東京",
+    "note": "と・う・きょ・う: four beats, though romaji often writes it Tokyo without long vowels."
+  },
+  {
+    "id": "school-kana",
+    "japanese": "がっこう",
+    "reading": "がっこう",
+    "romaji": "gakkou",
+    "english": "School",
+    "chinese": "学校",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "学校",
+    "note": "Small っ plus long おう: が・っ・こ・う, four beats."
+  },
+  {
+    "id": "chocolate",
+    "japanese": "チョコレート",
+    "reading": "チョコレート",
+    "romaji": "chokoreeto",
+    "english": "Chocolate",
+    "chinese": "巧克力",
+    "worlds": [
+      "explorer",
+      "inner-voice"
+    ]
+  },
+  {
+    "id": "train",
+    "japanese": "でんしゃ",
+    "reading": "でんしゃ",
+    "romaji": "densha",
+    "english": "Train (electric)",
+    "chinese": "电车；火车",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "電車"
+  },
+  {
+    "id": "ticket",
+    "japanese": "きっぷ",
+    "reading": "きっぷ",
+    "romaji": "kippu",
+    "english": "Ticket (train, bus)",
+    "chinese": "车票",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "切符",
+    "note": "For trains and buses; concert or event tickets are usually チケット."
+  },
+  {
+    "id": "trip",
+    "japanese": "りょこう",
+    "reading": "りょこう",
+    "romaji": "ryokou",
+    "english": "Trip; travel",
+    "chinese": "旅行",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "旅行"
+  },
+  {
+    "id": "photo",
+    "japanese": "しゃしん",
+    "reading": "しゃしん",
+    "romaji": "shashin",
+    "english": "Photo",
+    "chinese": "照片",
+    "worlds": [
+      "explorer"
+    ],
+    "kanji": "写真"
+  },
+  {
+    "id": "a-little",
+    "japanese": "ちょっと",
+    "reading": "ちょっと",
+    "romaji": "chotto",
+    "english": "A little; a moment",
+    "chinese": "一点儿；稍微",
+    "worlds": [
+      "explorer",
+      "inner-voice"
+    ],
+    "note": "Also a soft way to say no: ちょっと… (that's a bit…) trails off instead of refusing directly."
+  },
+  {
+    "id": "menu",
+    "japanese": "メニュー",
+    "reading": "メニュー",
+    "romaji": "menyuu",
+    "english": "Menu",
+    "chinese": "菜单",
+    "worlds": [
+      "explorer"
+    ]
+  },
+  {
+    "id": "event-ticket",
+    "japanese": "チケット",
+    "reading": "チケット",
+    "romaji": "chiketto",
+    "english": "Ticket (concert, event, flight)",
+    "chinese": "票（演唱会、活动、机票）",
+    "worlds": [
+      "explorer"
+    ]
+  },
+  {
+    "id": "beer",
+    "japanese": "ビール",
+    "reading": "ビール",
+    "romaji": "biiru",
+    "english": "Beer",
+    "chinese": "啤酒",
+    "worlds": [
+      "explorer"
+    ],
+    "note": "Compare ビル (building): the long ー makes the difference."
+  },
+  {
+    "id": "convenience-store",
+    "japanese": "コンビニ",
+    "reading": "コンビニ",
+    "romaji": "konbini",
+    "english": "Convenience store",
+    "chinese": "便利店",
+    "worlds": [
+      "explorer"
+    ],
+    "note": "Short for コンビニエンスストア. ん is a beat: コ・ン・ビ・ニ."
+  },
+  {
+    "id": "yatta",
+    "japanese": "やった",
+    "reading": "やった",
+    "romaji": "yatta",
+    "english": "I did it! / Yes!",
+    "chinese": "太好了！成功了！",
+    "worlds": [
+      "manga",
+      "inner-voice"
+    ],
+    "note": "Casual exclamation of success (past form of やる, to do)."
+  },
+  {
+    "id": "shimatta",
+    "japanese": "しまった",
+    "reading": "しまった",
+    "romaji": "shimatta",
+    "english": "Oh no! / Dang!",
+    "chinese": "糟了！",
+    "worlds": [
+      "manga",
+      "inner-voice"
+    ],
+    "note": "Casual: said the moment you realise a mistake."
+  },
+  {
+    "id": "bikkuri",
+    "japanese": "びっくり",
+    "reading": "びっくり",
+    "romaji": "bikkuri",
+    "english": "Surprised; startled",
+    "chinese": "吓一跳",
+    "worlds": [
+      "manga",
+      "inner-voice"
+    ],
+    "note": "びっくりする: to be surprised. Everyday word."
+  },
+  {
+    "id": "kyaa",
+    "japanese": "キャー",
+    "reading": "キャー",
+    "romaji": "kyaa",
+    "english": "Eek! (a scream)",
+    "chinese": "呀——！（尖叫）",
+    "worlds": [
+      "manga"
+    ],
+    "note": "Sound effect / interjection for a scream of fear or excitement."
+  },
+  {
+    "id": "jaan",
+    "japanese": "ジャーン",
+    "reading": "ジャーン",
+    "romaji": "jaan",
+    "english": "Ta-da!",
+    "chinese": "锵锵！（登场）",
+    "worlds": [
+      "manga"
+    ],
+    "note": "Sound effect for a reveal or entrance; playful in speech."
+  },
+  {
+    "id": "gyutto",
+    "japanese": "ぎゅっ",
+    "reading": "ぎゅっ",
+    "romaji": "gyu",
+    "english": "Squeeze! (a tight hug or grip)",
+    "chinese": "紧紧地（抱、握）",
+    "worlds": [
+      "manga",
+      "inner-voice"
+    ],
+    "note": "Mimetic word. The final small っ marks a sudden stop. ぎゅっと だきしめる: to hug tightly."
+  },
+  {
+    "id": "nyaa",
+    "japanese": "ニャー",
+    "reading": "ニャー",
+    "romaji": "nyaa",
+    "english": "Meow",
+    "chinese": "喵",
+    "worlds": [
+      "manga"
+    ],
+    "note": "A cat's cry. にゃ is a combined sound; ー stretches it."
+  },
+  {
+    "id": "sugoi",
+    "japanese": "すごい",
+    "reading": "すごい",
+    "romaji": "sugoi",
+    "english": "Amazing; awesome",
+    "chinese": "厉害；了不起",
+    "worlds": [
+      "manga",
+      "inner-voice"
+    ],
+    "kanji": "凄い",
+    "note": "Casual speech often stretches it for feeling: すごーい. The ー in hiragana is informal."
+  },
+  {
+    "id": "ah-small-tsu",
+    "japanese": "あっ",
+    "reading": "あっ",
+    "romaji": "a",
+    "english": "Ah! / Oh! (a sudden realisation)",
+    "chinese": "啊！（突然想到）",
+    "worlds": [
+      "manga",
+      "inner-voice"
+    ],
+    "note": "A final small っ cuts the sound off abruptly, showing surprise."
+  },
+  {
+    "id": "slowly",
+    "japanese": "ゆっくり",
+    "reading": "ゆっくり",
+    "romaji": "yukkuri",
+    "english": "Slowly; taking it easy",
+    "chinese": "慢慢地；悠闲地",
+    "worlds": [
+      "inner-voice"
+    ],
+    "note": "ゆっくり して ください: make yourself at home / take your time."
+  },
+  {
+    "id": "relieved",
+    "japanese": "ほっと",
+    "reading": "ほっと",
+    "romaji": "hotto",
+    "english": "With relief",
+    "chinese": "松了一口气",
+    "worlds": [
+      "inner-voice"
+    ],
+    "note": "ほっとする: to feel relieved."
+  },
+  {
+    "id": "nervous",
+    "japanese": "きんちょう",
+    "reading": "きんちょう",
+    "romaji": "kinchou",
+    "english": "Nervousness; tension",
+    "chinese": "紧张",
+    "worlds": [
+      "inner-voice"
+    ],
+    "kanji": "緊張",
+    "note": "きんちょうする: to be nervous."
+  },
+  {
+    "id": "together",
+    "japanese": "いっしょ",
+    "reading": "いっしょ",
+    "romaji": "issho",
+    "english": "Together; the same",
+    "chinese": "一起；一样",
+    "worlds": [
+      "inner-voice",
+      "explorer"
+    ],
+    "kanji": "一緒",
+    "note": "いっしょに: together (with)."
+  },
+  {
+    "id": "cant-be-helped",
+    "japanese": "しょうがない",
+    "reading": "しょうがない",
+    "romaji": "shouganai",
+    "english": "It can't be helped",
+    "chinese": "没办法",
+    "worlds": [
+      "inner-voice"
+    ],
+    "kanji": "仕様がない",
+    "note": "Casual. A small sigh of acceptance; more formal is しかたがない."
+  },
+  {
+    "id": "more",
+    "japanese": "もっと",
+    "reading": "もっと",
+    "romaji": "motto",
+    "english": "More",
+    "chinese": "更；更加",
+    "worlds": [
+      "inner-voice",
+      "manga"
+    ]
   }
 ]

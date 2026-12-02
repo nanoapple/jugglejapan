@@ -6,7 +6,7 @@ import { journeyHome, stagePage, worldsPage, toolboxPage, reviewPage } from './j
 
 const app = document.getElementById('app');
 const search = document.getElementById('search');
-const labIcons = { 'kana-matrix': 'fan', 'sentence-builder': 'bento', 'verb-matrix': 'dango', 'grammar-operators': 'lantern', 'dakuten-transform': 'sakura' };
+const labIcons = { 'kana-matrix': 'fan', 'sentence-builder': 'bento', 'verb-matrix': 'dango', 'grammar-operators': 'lantern', 'dakuten-transform': 'sakura', 'mora-counter': 'furin' };
 const pageTitle = (text, name) => el('h1', { className: 'page-title' }, icon(name, { size: 46 }), el('span', {}, text));
 const section = (heading, content, more, name) => el('section', { className: 'section' },
   el('div', { className: 'section-heading' }, el('h2', {}, name ? icon(name, { size: 30 }) : '', heading), more || ''), content);

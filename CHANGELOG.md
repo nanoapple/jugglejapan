@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Build Stage 04 Combined Sounds & Morae (拗音・促音・長音): all six core modules, a
+  Mora counter tool, a mora-rhythm knowledge note and 43 vocabulary records.
+- Kana grids and quizzes accept `set: "youon"` (combined sounds, ya/yu/yo columns); new
+  quiz mode `mora-count`.
 - Build Stage 03 Voiced & Semi-voiced Sounds (濁音・半濁音): all six core modules, a
   Dakuten transformer tool, a rendaku knowledge note and 41 vocabulary records
   (minimal pairs, station signs, voiced manga sound effects, self-talk words).

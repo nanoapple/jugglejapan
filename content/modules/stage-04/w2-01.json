@@ -1,0 +1,102 @@
+{
+  "id": "j01-s004-w2-01",
+  "stage_id": "j01-s004",
+  "kind": "world",
+  "world": 2,
+  "sequence": 1,
+  "display_code": "W2.1",
+  "core": true,
+  "title": {
+    "en": "Shouts, gasps and stretched sounds",
+    "zh": "喊叫、惊呼与拉长音"
+  },
+  "summary": "Small っ cuts a sound off; ー stretches a feeling.",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "vocabulary_ids": [
+    "yatta",
+    "shimatta",
+    "bikkuri",
+    "ah-small-tsu",
+    "kyaa",
+    "jaan",
+    "gyutto",
+    "nyaa",
+    "sugoi"
+  ],
+  "register": "manga",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Manga use this stage's marks for emotion. Original teaching examples, not quoted from any manga.",
+      "zh": "漫画用本阶段的符号来表达情绪。以下为原创教学例子，并非引用任何漫画。"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Mark · 符号",
+        "Effect in manga · 漫画中的效果",
+        "Example"
+      ],
+      "rows": [
+        [
+          "final っ",
+          "a sudden stop: surprise, a sharp breath",
+          "あっ"
+        ],
+        [
+          "ー",
+          "stretching a feeling or a cry",
+          "キャー"
+        ],
+        [
+          "っ inside",
+          "a tight, punchy rhythm",
+          "やった"
+        ],
+        [
+          "combined sound",
+          "cute or animal sounds",
+          "ニャー"
+        ]
+      ]
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "yatta",
+        "shimatta",
+        "bikkuri",
+        "ah-small-tsu"
+      ],
+      "title": "Reactions · 反应"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "kyaa",
+        "jaan",
+        "gyutto",
+        "nyaa"
+      ],
+      "title": "Sound effects · 音效"
+    },
+    {
+      "type": "vocab",
+      "ids": [
+        "sugoi"
+      ],
+      "title": "Stretch it · 拉长"
+    },
+    {
+      "type": "callout",
+      "text": "Register: やった, しまった, すごい and びっくり are casual everyday speech. キャー and ジャーン are sound effects or playful interjections. Stretching with ー in hiragana (すごーい) is informal writing, fine in manga and messages, not in an essay.",
+      "zh": "语域：やった、しまった、すごい、びっくり 是随意的日常口语。キャー、ジャーン 是音效或俏皮的感叹。在平假名里用 ー 拉长（すごーい）属于非正式写法，漫画和聊天可以，作文里不行。"
+    },
+    {
+      "type": "callout",
+      "text": "A final small っ has no consonant after it, so it simply cuts the voice off. That is why あっ reads as a sharp gasp rather than a long あ.",
+      "zh": "词尾的小 っ 后面没有辅音，所以只是把声音截断。因此 あっ 读起来是短促的惊呼，而不是拉长的 あ。"
+    }
+  ]
+}

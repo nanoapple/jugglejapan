@@ -889,5 +889,114 @@
       "dakuten-transform"
     ],
     "references": []
+  },
+  {
+    "id": "mora-rhythm",
+    "title": {
+      "en": "Morae: the beat of Japanese",
+      "zh": "音拍：日语的节奏"
+    },
+    "created_at": "2026-12-02",
+    "updated_at": "2026-12-02",
+    "categories": [
+      "writing"
+    ],
+    "tags": [
+      "kana",
+      "mora",
+      "rhythm",
+      "pronunciation"
+    ],
+    "worlds": [
+      "explorer",
+      "manga",
+      "inner-voice"
+    ],
+    "summary": "Japanese timing is counted in morae: equal beats that include small っ, long vowels and ん.",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "A mora (拍, はく) is a unit of timing. Each mora takes roughly the same time, so the number of morae sets how long a word lasts. This is why きて and きって, or びよういん and びょういん, are different words: they have a different number of beats.",
+        "zh": "音拍（拍）是时长单位。每个音拍时长大致相同，音拍数决定一个词有多长。所以 きて 和 きって、びよういん 和 びょういん 是不同的词：它们的拍数不同。"
+      },
+      {
+        "type": "formula",
+        "text": "morae(word) = number of kana − number of small ゃ／ゅ／ょ\n とうきょう: と・う・きょ・う → 4     にっぽん: に・っ・ぽ・ん → 4"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Mora type",
+          "Example",
+          "Beats",
+          "Note"
+        ],
+        "rows": [
+          [
+            "basic kana",
+            "さくら",
+            "3",
+            "さ・く・ら"
+          ],
+          [
+            "combined (拗音)",
+            "きょう",
+            "2",
+            "きょ・う: small ょ shares a beat"
+          ],
+          [
+            "small っ (促音)",
+            "きって",
+            "3",
+            "き・っ・て: a held silence"
+          ],
+          [
+            "long vowel (長音)",
+            "おかあさん",
+            "5",
+            "お・か・あ・さ・ん"
+          ],
+          [
+            "katakana ー",
+            "コーヒー",
+            "4",
+            "コ・ー・ヒ・ー"
+          ],
+          [
+            "ん (撥音)",
+            "にほん",
+            "3",
+            "に・ほ・ん"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "A simplified teaching model. Morae are not syllables: English speakers hear とうきょう as two syllables (Tō-kyō), but it has four morae. Pitch accent, devoiced vowels (す in です often sounds like s) and fast speech add detail this model ignores.",
+        "zh": "简化教学模型。音拍不等于音节：英语母语者把 とうきょう 听成两个音节（Tō-kyō），但它有四拍。音高重音、元音清化（です 的 す 常只发 s）和快速口语中的变化，这个模型都没有涉及。"
+      },
+      {
+        "type": "paragraph",
+        "text": "Haiku count morae, not syllables: 5・7・5 beats. Counting morae is also how you check that you wrote a long vowel or small っ correctly.",
+        "zh": "俳句数的是音拍而不是音节：5・7・5 拍。数拍子也能帮你检查长音和小 っ 有没有写对。"
+      }
+    ],
+    "related_ids": [
+      "kana-writing-matrix"
+    ],
+    "vocabulary_ids": [
+      "stamp",
+      "beauty-salon",
+      "hospital",
+      "mother",
+      "coffee",
+      "tokyo",
+      "japan"
+    ],
+    "example_ids": [],
+    "lab_ids": [
+      "mora-counter"
+    ],
+    "references": []
   }
 ]
